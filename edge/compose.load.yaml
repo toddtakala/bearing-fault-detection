@@ -1,0 +1,5 @@
+# On top of compose.yaml for scripts/capacity.py: settings for thousands of made-up machines, and no restart after running out of memory
+services:
+  detector:
+    restart: "no"
+    volumes: [./load-machines.json:/config/machines.json:ro]

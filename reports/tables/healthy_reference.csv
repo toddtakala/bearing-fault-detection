@@ -1,0 +1,17 @@
+model,classes,bearings,balanced,lo,hi,healthy,inner,outer,bearings_right,race_right,damage,reference
+"Boosting, lines",3,17,0.6458,0.556,0.7419,0.5466,0.4441,0.9466,12.1,0.776,machined,with
+"Logistic, lines",3,17,0.7689,0.6837,0.8518,0.8809,0.5394,0.8865,14.7,0.8771,machined,with
+"Rule, 2-5.5 kHz",3,17,0.8329,0.7657,0.9005,0.906,0.6146,0.978,15.05,0.9354,machined,with
+"Rule, strongest band",3,17,0.8095,0.7252,0.893,0.9212,0.5316,0.9755,14.8,0.9216,machined,with
+"Boosting, lines",3,17,0.6809,0.6114,0.7581,0.6458,0.412,0.985,12,0.7602,machined,without
+"Logistic, lines",3,17,0.8073,0.7317,0.8856,0.9783,0.528,0.9157,15,0.9119,machined,without
+"Rule, 2-5.5 kHz",3,17,0.766,0.6832,0.8625,0.9875,0.349,0.9616,13,0.9354,machined,without
+"Rule, strongest band",3,17,0.5842,0.4619,0.7167,1,0.2,0.5525,10,0.9216,machined,without
+"Boosting, lines",3,17,0.5787,0.4679,0.6942,0.5466,0.5457,0.6438,11,0.6473,real,with
+"Logistic, lines",3,17,0.669,0.5748,0.7596,0.8809,0.6903,0.4358,11.95,0.7305,real,with
+"Rule, 2-5.5 kHz",3,17,0.6863,0.5562,0.8204,0.906,0.6745,0.4783,13,0.7923,real,with
+"Rule, strongest band",3,17,0.7567,0.6489,0.8698,0.9212,0.8448,0.5041,13.8,0.8998,real,with
+"Boosting, lines",3,17,0.5553,0.4494,0.6623,0.6458,0.38,0.64,10,0.5732,real,without
+"Logistic, lines",3,17,0.6704,0.5368,0.8057,0.9783,0.5658,0.467,12,0.7793,real,without
+"Rule, 2-5.5 kHz",3,17,0.6041,0.463,0.756,0.9875,0.4292,0.3955,10,0.7923,real,without
+"Rule, strongest band",3,17,0.6031,0.4506,0.7667,1,0.4092,0.4,10,0.8998,real,without

@@ -1,0 +1,65 @@
+baseline_xjtu,baseline_ims,target_per_1000,detector,rig,caught,failures,median_share,false_per_1000
+10,144,1,RMS,XJTU,14,15,0.463,2.35
+10,144,1,RMS,IMS,4,4,0.14,0.197
+10,144,1,"Defect line, 2-6 kHz",XJTU,13,15,0.358,1.56
+10,144,1,"Defect line, 2-6 kHz",IMS,4,4,0.0251,0.0658
+10,144,1,T2 chart,XJTU,14,15,0.405,3.91
+10,144,1,T2 chart,IMS,4,4,0.112,0.197
+10,144,1,Isolation forest,XJTU,14,15,0.463,1.56
+10,144,1,Isolation forest,IMS,4,4,0.112,0.0658
+5,144,1,RMS,XJTU,14,15,0.463,1.7
+5,144,1,RMS,IMS,4,4,0.14,0.362
+5,144,1,"Defect line, 2-6 kHz",XJTU,13,15,0.358,1.55
+5,144,1,"Defect line, 2-6 kHz",IMS,4,4,0.0251,0.0658
+5,144,1,T2 chart,XJTU,14,15,0.426,1.7
+5,144,1,T2 chart,IMS,4,4,0.112,0.197
+5,144,1,Isolation forest,XJTU,14,15,0.46,1.86
+5,144,1,Isolation forest,IMS,4,4,0.112,0.0658
+20,144,1,RMS,XJTU,14,15,0.407,1.92
+20,144,1,RMS,IMS,4,4,0.14,0.263
+20,144,1,"Defect line, 2-6 kHz",XJTU,14,15,0.358,0.958
+20,144,1,"Defect line, 2-6 kHz",IMS,4,4,0.0336,0.0987
+20,144,1,T2 chart,XJTU,14,15,0.428,4.15
+20,144,1,T2 chart,IMS,4,4,0.112,0.23
+20,144,1,Isolation forest,XJTU,13,15,0.231,1.12
+20,144,1,Isolation forest,IMS,4,4,0.112,0.132
+10,72,1,RMS,XJTU,14,15,0.463,2.35
+10,72,1,RMS,IMS,4,4,0.14,0.256
+10,72,1,"Defect line, 2-6 kHz",XJTU,13,15,0.358,1.56
+10,72,1,"Defect line, 2-6 kHz",IMS,4,4,0.0251,0.064
+10,72,1,T2 chart,XJTU,14,15,0.405,3.91
+10,72,1,T2 chart,IMS,4,4,0.112,0.224
+10,72,1,Isolation forest,XJTU,14,15,0.463,1.56
+10,72,1,Isolation forest,IMS,4,4,0.112,0.128
+10,288,1,RMS,XJTU,14,15,0.463,2.35
+10,288,1,RMS,IMS,4,4,0.111,0.14
+10,288,1,"Defect line, 2-6 kHz",XJTU,13,15,0.358,1.56
+10,288,1,"Defect line, 2-6 kHz",IMS,4,4,0.0251,0.0698
+10,288,1,T2 chart,XJTU,14,15,0.405,3.91
+10,288,1,T2 chart,IMS,4,4,0.112,0.209
+10,288,1,Isolation forest,XJTU,14,15,0.463,1.56
+10,288,1,Isolation forest,IMS,4,4,0.112,0.105
+10,144,0.5,RMS,XJTU,14,15,0.463,0.625
+10,144,0.5,RMS,IMS,4,4,0.136,0.0987
+10,144,0.5,"Defect line, 2-6 kHz",XJTU,13,15,0.358,0.782
+10,144,0.5,"Defect line, 2-6 kHz",IMS,4,4,0.0251,0.0658
+10,144,0.5,T2 chart,XJTU,14,15,0.405,3.28
+10,144,0.5,T2 chart,IMS,4,4,0.112,0.197
+10,144,0.5,Isolation forest,XJTU,14,15,0.398,1.25
+10,144,0.5,Isolation forest,IMS,4,4,0.111,0.0987
+10,144,3,RMS,XJTU,14,15,0.467,3.28
+10,144,3,RMS,IMS,4,4,0.153,0.79
+10,144,3,"Defect line, 2-6 kHz",XJTU,14,15,0.398,5.16
+10,144,3,"Defect line, 2-6 kHz",IMS,4,4,0.0436,0.132
+10,144,3,T2 chart,XJTU,14,15,0.467,2.19
+10,144,3,T2 chart,IMS,4,4,0.112,0.625
+10,144,3,Isolation forest,XJTU,14,15,0.467,1.56
+10,144,3,Isolation forest,IMS,4,4,0.155,7.83
+10,144,10,RMS,XJTU,14,15,0.467,7.04
+10,144,10,RMS,IMS,4,4,0.155,3.13
+10,144,10,"Defect line, 2-6 kHz",XJTU,14,15,0.415,13.6
+10,144,10,"Defect line, 2-6 kHz",IMS,4,4,0.155,4.18
+10,144,10,T2 chart,XJTU,14,15,0.467,2.97
+10,144,10,T2 chart,IMS,4,4,0.155,7.11
+10,144,10,Isolation forest,XJTU,14,15,0.467,3.75
+10,144,10,Isolation forest,IMS,4,4,0.155,10.2

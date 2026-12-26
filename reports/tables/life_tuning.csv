@@ -1,0 +1,23 @@
+rig,model,case,loss,off_by,within_2x
+IMS,Bayesian,as published,0.6489,4.039,0.1875
+IMS,Bayesian,chosen on the others,0.3937,2.335,0.3063
+IMS,Bayesian,"hindsight, lowest loss",0.3808,2.335,0.3313
+IMS,Bayesian,"hindsight, closest median",0.3924,2.15,0.3812
+IMS,Bayesian,told the true rate,0.3337,2.397,0.4
+IMS,Bayesian,told the true level,0.3691,2.486,0.4125
+IMS,Bayesian,told the true rate and level,0.1335,1.277,0.8688
+IMS,Boosting,as published,1.042,10.28,0.01875
+IMS,Boosting,chosen on the others,1,8.207,0.01875
+IMS,Boosting,"hindsight, lowest loss",1,8.207,0.01875
+IMS,Boosting,"hindsight, closest median",1.032,7.144,0.03125
+XJTU,Bayesian,as published,0.2879,2.235,0.4668
+XJTU,Bayesian,chosen on the others,0.2572,2.08,0.4715
+XJTU,Bayesian,"hindsight, lowest loss",0.2525,2.08,0.481
+XJTU,Bayesian,"hindsight, closest median",0.3291,1.926,0.4307
+XJTU,Bayesian,told the true rate,0.2101,1.708,0.6307
+XJTU,Bayesian,told the true level,0.3792,3.441,0.3293
+XJTU,Bayesian,told the true rate and level,0.2622,1.762,0.5839
+XJTU,Boosting,as published,0.3466,2.486,0.4206
+XJTU,Boosting,chosen on the others,0.3649,2.387,0.3641
+XJTU,Boosting,"hindsight, lowest loss",0.3293,2.37,0.3981
+XJTU,Boosting,"hindsight, closest median",0.3313,1.996,0.425

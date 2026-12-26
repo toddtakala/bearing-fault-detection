@@ -1,0 +1,16 @@
+at_s,who,what
+10.2,test,detector's network cut
+16.3,test,detector's network restored
+17.0,detector,stream stopped
+17.1,detector,stream is back (recording 26)
+17.1,detector,caution (recording 37)
+20.3,detector,caution (recording 59)
+20.7,test,detector killed
+20.7,broker,detector offline
+23.9,test,detector started
+24.8,broker,detector online
+26.1,detector,alarm (recording 78)
+29.7,test,sender's network cut
+32.3,detector,stream stopped
+36.0,test,sender's network restored
+37.1,detector,stream is back (recording 92)

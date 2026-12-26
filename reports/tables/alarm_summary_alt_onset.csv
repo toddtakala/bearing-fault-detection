@@ -1,0 +1,19 @@
+detector,rig,failures,caught,median_warning_h,median_share,false_alarms,bearings_with_false,healthy_n,healthy_time_in_alarm_pct,median_bearing_in_alarm_pct,false_per_1000
+RMS,XJTU,15,14,1.567,0.347,13,1,6862,6.5,0,1.894
+RMS,IMS,4,4,45.9,0.106,0,0,30629,0,0,0
+Kurtosis,XJTU,15,10,0.5667,0.06925,5,4,6862,2.113,0,0.7287
+Kurtosis,IMS,4,4,65.69,0.1705,20,3,30629,1.27,0,0.653
+"Defect line, 2-6 kHz",XJTU,15,11,1.583,0.347,15,3,6862,3.804,0,2.186
+"Defect line, 2-6 kHz",IMS,4,4,24.27,0.02435,3,3,30629,0.5028,0,0.09795
+"Defect line, strongest band",XJTU,15,13,1.383,0.347,8,3,6862,9.545,0,1.166
+"Defect line, strongest band",IMS,4,3,23.94,0.02395,3,3,30629,0.3167,0,0.09795
+T2 chart,XJTU,15,14,1.617,0.347,8,4,6862,26.45,0,1.166
+T2 chart,IMS,4,4,70.36,0.1434,4,4,30629,0.4897,0,0.1306
+Isolation forest,XJTU,15,14,1.617,0.347,10,4,6862,26.11,0,1.457
+Isolation forest,IMS,4,4,69.61,0.1437,1,1,30629,0.1077,0,0.03265
+Cage line,XJTU,15,2,0,0,5,4,6862,1.632,0,0.7287
+Cage line,IMS,4,1,0,0,9,3,30629,0.8946,0,0.2938
+ISO-style 4.5 mm/s,XJTU,15,14,1.433,0.347,10,9,6862,65.99,100,1.457
+ISO-style 4.5 mm/s,IMS,4,0,0,0,0,0,30629,0,0,0
+ISO-style 1.8 mm/s,XJTU,15,14,1.617,0.347,15,14,6862,99.74,100,2.186
+ISO-style 1.8 mm/s,IMS,4,1,0,0,0,0,30629,0,0,0

@@ -1,0 +1,70 @@
+rig,origin,feature,question,auc
+CWRU,machined,f_bpfi,inner against outer,0.828
+CWRU,machined,f_bpfi_side,inner against outer,0.863
+CWRU,machined,inner_minus_outer,inner against outer,0.958
+CWRU,machined,f_bpfi_side,inner against healthy,0.819
+CWRU,machined,f_bpfi_side,outer against healthy,0.467
+CWRU,machined,wav_kurtosis,inner against healthy,0.973
+CWRU,machined,wav_kurtosis,outer against healthy,0.946
+CWRU,machined,wav_share1,inner against healthy,0.804
+CWRU,machined,wav_share1,outer against healthy,0.750
+CWRU,machined,wav_share2,inner against healthy,0.589
+CWRU,machined,wav_share2,outer against healthy,0.600
+CWRU,machined,wav_share3,inner against healthy,0.087
+CWRU,machined,wav_share3,outer against healthy,0.172
+CWRU,machined,wav_share4,inner against healthy,0.433
+CWRU,machined,wav_share4,outer against healthy,0.345
+CWRU,machined,share_2500_6000,inner against healthy,0.915
+CWRU,machined,share_2500_6000,outer against healthy,0.943
+CWRU,machined,shaft1,inner against healthy,0.221
+CWRU,machined,shaft1,outer against healthy,0.208
+Paderborn,machined,f_bpfi,inner against outer,0.891
+Paderborn,machined,f_bpfi_side,inner against outer,0.873
+Paderborn,machined,inner_minus_outer,inner against outer,0.990
+Paderborn,machined,f_bpfi_side,inner against healthy,0.643
+Paderborn,machined,f_bpfi_side,outer against healthy,0.257
+Paderborn,machined,wav_kurtosis,inner against healthy,0.897
+Paderborn,machined,wav_kurtosis,outer against healthy,0.834
+Paderborn,machined,wav_share1,inner against healthy,0.247
+Paderborn,machined,wav_share1,outer against healthy,0.199
+Paderborn,machined,wav_share2,inner against healthy,0.498
+Paderborn,machined,wav_share2,outer against healthy,0.332
+Paderborn,machined,wav_share3,inner against healthy,0.536
+Paderborn,machined,wav_share3,outer against healthy,0.751
+Paderborn,machined,wav_share4,inner against healthy,0.732
+Paderborn,machined,wav_share4,outer against healthy,0.772
+Paderborn,machined,share_2500_6000,inner against healthy,0.656
+Paderborn,machined,share_2500_6000,outer against healthy,0.790
+Paderborn,machined,shaft1,inner against healthy,0.298
+Paderborn,machined,shaft1,outer against healthy,0.178
+Paderborn,real,f_bpfi,inner against outer,0.956
+Paderborn,real,f_bpfi_side,inner against outer,0.902
+Paderborn,real,inner_minus_outer,inner against outer,0.905
+Paderborn,real,f_bpfi_side,inner against healthy,0.628
+Paderborn,real,f_bpfi_side,outer against healthy,0.210
+Paderborn,real,wav_kurtosis,inner against healthy,0.814
+Paderborn,real,wav_kurtosis,outer against healthy,0.789
+Paderborn,real,wav_share1,inner against healthy,0.086
+Paderborn,real,wav_share1,outer against healthy,0.084
+Paderborn,real,wav_share2,inner against healthy,0.407
+Paderborn,real,wav_share2,outer against healthy,0.430
+Paderborn,real,wav_share3,inner against healthy,0.745
+Paderborn,real,wav_share3,outer against healthy,0.624
+Paderborn,real,wav_share4,inner against healthy,0.908
+Paderborn,real,wav_share4,outer against healthy,0.817
+Paderborn,real,share_2500_6000,inner against healthy,0.854
+Paderborn,real,share_2500_6000,outer against healthy,0.769
+Paderborn,real,shaft1,inner against healthy,0.117
+Paderborn,real,shaft1,outer against healthy,0.314
+CWRU,machined,f_bsf2,ball against healthy,0.379
+CWRU DE,machined,f_bsf2,ball against healthy,0.812
+CWRU FE,machined,f_bsf2,ball against healthy,0.000
+CWRU,machined,f_bsf2_side,ball against healthy,0.420
+CWRU DE,machined,f_bsf2_side,ball against healthy,0.625
+CWRU FE,machined,f_bsf2_side,ball against healthy,0.208
+CWRU,machined,f_bsf,ball against healthy,0.415
+CWRU DE,machined,f_bsf,ball against healthy,0.938
+CWRU FE,machined,f_bsf,ball against healthy,0.000
+CWRU,machined,f_ftf,ball against healthy,0.804
+CWRU DE,machined,f_ftf,ball against healthy,0.930
+CWRU FE,machined,f_ftf,ball against healthy,0.667

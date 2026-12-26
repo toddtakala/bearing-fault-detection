@@ -1,0 +1,5 @@
+recording,line,predicted,measured,difference_pct,resolution,times_median
+"CWRU, machined inner race fault (0.007 in)",BPFI,5.415,5.404,-0.2157,0.006574,168.5
+"Paderborn, real inner race damage from a life test",BPFI,4.946,4.911,-0.6988,0.01,11.27
+"IMS test 2, bearing 1: outer race failure",BPFO,7.092,7.009,-1.169,0.0297,30.26
+XJTU-SY Bearing1_1: outer race failure,BPFO,3.083,3.103,0.6361,0.02232,30.87

@@ -1,0 +1,49 @@
+rig,policy,ratio,cost_vs_failure,lo,hi,changes,failures,preparations
+XJTU,"RMS alone, 60 min",2,1.003,0.6906,1.939,10,5,0
+XJTU,"RMS alone, 60 min",3,0.8358,0.5451,1.626,10,5,0
+XJTU,"RMS alone, 60 min",5,0.7021,0.4146,1.394,10,5,0
+XJTU,"RMS alone, 60 min",10,0.6018,0.3127,1.226,10,5,0
+XJTU,"RMS alone, 60 min",20,0.5516,0.264,1.147,10,5,0
+XJTU,"RMS alone, 60 min",50,0.5215,0.2325,1.1,10,5,0
+XJTU,"Both, 60 min",2,0.899,0.7119,1.211,9,6,0
+XJTU,"Both, 60 min",3,0.7706,0.5742,1.073,9,6,0
+XJTU,"Both, 60 min",5,0.6678,0.4526,0.9641,9,6,0
+XJTU,"Both, 60 min",10,0.5908,0.3629,0.8971,9,6,0
+XJTU,"Both, 60 min",20,0.5522,0.316,0.8636,9,6,0
+XJTU,"Both, 60 min",50,0.5291,0.2837,0.8445,9,6,0
+XJTU,"Caution on RMS, act on both",2,0.9198,0.7183,1.266,10,5,25
+XJTU,"Caution on RMS, act on both",3,0.7575,0.5571,1.061,10,5,25
+XJTU,"Caution on RMS, act on both",5,0.6276,0.4144,0.9201,10,5,25
+XJTU,"Caution on RMS, act on both",10,0.5303,0.3055,0.8191,10,5,25
+XJTU,"Caution on RMS, act on both",20,0.4816,0.2527,0.7736,10,5,25
+XJTU,"Caution on RMS, act on both",50,0.4523,0.212,0.7489,10,5,25
+XJTU,"Both, 15 min (always ready)",2,0.8679,0.6798,1.21,11,4,0
+XJTU,"Both, 15 min (always ready)",3,0.7004,0.5068,1.009,11,4,0
+XJTU,"Both, 15 min (always ready)",5,0.5664,0.358,0.8621,11,4,0
+XJTU,"Both, 15 min (always ready)",10,0.4659,0.2444,0.761,11,4,0
+XJTU,"Both, 15 min (always ready)",20,0.4157,0.1833,0.7143,11,4,0
+XJTU,"Both, 15 min (always ready)",50,0.3855,0.138,0.6862,11,4,0
+IMS,"RMS alone, 60 min",2,1.991,1.137,7.042,12,0,0
+IMS,"RMS alone, 60 min",3,1.327,0.7577,4.695,12,0,0
+IMS,"RMS alone, 60 min",5,0.7965,0.4546,2.817,12,0,0
+IMS,"RMS alone, 60 min",10,0.3982,0.2273,1.408,12,0,0
+IMS,"RMS alone, 60 min",20,0.1991,0.1137,0.7042,12,0,0
+IMS,"RMS alone, 60 min",50,0.07965,0.04546,0.2817,12,0,0
+IMS,"Both, 60 min",2,1.407,0.848,4.589,11,0,0
+IMS,"Both, 60 min",3,0.9381,0.5653,3.059,11,0,0
+IMS,"Both, 60 min",5,0.5629,0.3392,1.836,11,0,0
+IMS,"Both, 60 min",10,0.2814,0.1696,0.9178,11,0,0
+IMS,"Both, 60 min",20,0.1407,0.0848,0.4589,11,0,0
+IMS,"Both, 60 min",50,0.05629,0.03392,0.1836,11,0,0
+IMS,"Caution on RMS, act on both",2,1.529,0.931,5.052,11,0,19
+IMS,"Caution on RMS, act on both",3,1.02,0.6207,3.368,11,0,19
+IMS,"Caution on RMS, act on both",5,0.6117,0.3724,2.021,11,0,19
+IMS,"Caution on RMS, act on both",10,0.3059,0.1862,1.01,11,0,19
+IMS,"Caution on RMS, act on both",20,0.1529,0.0931,0.5052,11,0,19
+IMS,"Caution on RMS, act on both",50,0.06117,0.03724,0.2021,11,0,19
+IMS,"Both, 15 min (always ready)",2,1.409,0.8487,4.593,11,0,0
+IMS,"Both, 15 min (always ready)",3,0.9391,0.5658,3.062,11,0,0
+IMS,"Both, 15 min (always ready)",5,0.5635,0.3395,1.837,11,0,0
+IMS,"Both, 15 min (always ready)",10,0.2817,0.1697,0.9185,11,0,0
+IMS,"Both, 15 min (always ready)",20,0.1409,0.08487,0.4593,11,0,0
+IMS,"Both, 15 min (always ready)",50,0.05635,0.03395,0.1837,11,0,0

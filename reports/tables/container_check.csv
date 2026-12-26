@@ -1,0 +1,17 @@
+at_s,who,what
+9.2,test,detector's network cut
+15.4,test,detector's network restored
+16.1,detector,stream stopped
+16.1,detector,stream is back (recording 26)
+16.1,detector,caution (recording 37)
+19.4,detector,caution (recording 59)
+19.7,test,detector killed
+19.8,broker,detector offline
+23.0,test,detector started
+23.9,broker,detector online
+24.0,detector,drift: normal running is now 1.24 times the baseline (recording 65)
+25.1,detector,alarm (recording 78)
+28.7,test,sender paused
+30.9,detector,stream stopped
+33.8,test,sender resumed
+33.8,detector,stream is back (recording 91)

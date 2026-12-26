@@ -1,0 +1,9 @@
+version,level,rms_limit,line_limit_db,bearings,alarmed_before_end,warned_15_min,median_warning_min,mean_share_of_life,false_alarms,bearings_with_false,false_per_1000,healthy_time_in_alarm_pct,failures_left,changed_before_damage,cost_pct_at_10,cost_lo,cost_hi
+Frozen,caution,1.291,5.317,17,17,6,8.167,0.2075,66,11,3.388,17.39,3,11,96.27,49.48,160.6
+Frozen,alarm,1.291,5.317,17,5,0,0,0.007918,2,2,0.1027,0.01027,16,1,98.94,95.69,100
+Limits for the length,caution,1.338,3.143,17,17,6,8.167,0.2061,55,10,2.824,15.13,3,10,67.55,35.1,117.9
+Limits for the length,alarm,1.338,3.143,17,11,2,2.833,0.04721,33,2,1.694,1.53,13,2,87.2,71.61,100.6
+One value a minute,caution,1.291,5.317,17,11,6,5,0.1672,7,6,2.249,11.98,6,6,63.24,40.4,85.09
+One value a minute,alarm,1.291,5.317,17,1,0,0,0.002245,0,0,0,0,17,0,100,100,100
+Learned on FEMTO,caution,2.249,4.359,17,17,6,4.333,0.1764,26,3,1.335,1.71,8,3,75.7,56.76,93.72
+Learned on FEMTO,alarm,2.249,4.359,17,6,1,0,0.02272,0,0,0,0,16,0,95.56,86.49,100

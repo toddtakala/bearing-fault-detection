@@ -1,0 +1,265 @@
+lead_min,ratio,policy,cost_vs_failure,lo,hi,failures,changes,life_used,ims_cost,ims_failures,ims_changes
+0,1.5,Run to failure,1,1,1,15,0,1,1,4,0
+0,1.5,Change at a fixed age,0.9954,0.9712,1.003,14,1,0.9823,34.77,0,12
+0,1.5,"RMS alarm, watched all the time",1.113,0.7819,2.262,1,14,0.6191,2.245,0,12
+0,1.5,"RMS alarm, Phase 2 setting",1.167,0.7963,2.665,1,14,0.5904,2.66,0,12
+0,1.5,"RMS alarm, inspection rounds",1.07,0.9095,1.364,7.5,7.5,0.8,6.771,0,11.88
+0,1.5,"Confirmed alarm, watched all the time",0.935,0.7968,1.186,2,13,0.7605,1.873,0,11
+0,1.5,"Confirmed alarm, Phase 2 setting",1.001,0.8082,1.404,2,13,0.7105,1.879,0,11
+0,1.5,"Confirmed alarm, inspection rounds",1.291,0.9624,2.331,11.12,3.875,0.7169,8.674,0,10.5
+0,2,Run to failure,1,1,1,15,0,1,1,4,0
+0,2,Change at a fixed age,0.9631,0.9007,1,13,2,0.9691,26.08,0,12
+0,2,"RMS alarm, watched all the time",0.9143,0.6056,2.177,1,14,0.5833,1.684,0,12
+0,2,"RMS alarm, Phase 2 setting",0.9034,0.6076,2.024,1,14,0.5904,1.995,0,12
+0,2,"RMS alarm, inspection rounds",0.8838,0.7385,1.14,4,11,0.76,12.01,0,12
+0,2,"Confirmed alarm, watched all the time",0.9209,0.6211,2.003,2,13,0.6153,1.405,0,11
+0,2,"Confirmed alarm, Phase 2 setting",0.7976,0.6293,1.12,2,13,0.7105,1.409,0,11
+0,2,"Confirmed alarm, inspection rounds",1.181,0.8493,2.255,7.5,7.5,0.6674,15.17,0,11
+0,3,Run to failure,1,1,1,15,0,1,1,4,0
+0,3,Change at a fixed age,0.9402,0.8545,1,13,2,0.9691,17.39,0,12
+0,3,"RMS alarm, watched all the time",0.6628,0.4187,1.656,1,14,0.57,1.527,0,12
+0,3,"RMS alarm, Phase 2 setting",0.6399,0.4114,1.427,1,14,0.5904,1.33,0,12
+0,3,"RMS alarm, inspection rounds",0.8364,0.5761,1.682,3.375,11.62,0.6269,14.89,0,12
+0,3,"Confirmed alarm, watched all the time",0.6862,0.4391,1.481,2,13,0.6153,0.9366,0,11
+0,3,"Confirmed alarm, Phase 2 setting",0.5943,0.4394,0.854,2,13,0.7105,0.9394,0,11
+0,3,"Confirmed alarm, inspection rounds",0.9507,0.6304,1.926,5.25,9.75,0.6282,10.11,0,11
+0,5,Run to failure,1,1,1,15,0,1,1,4,0
+0,5,Change at a fixed age,0.9218,0.8176,1,13,2,0.9691,10.43,0,12
+0,5,"RMS alarm, watched all the time",0.4456,0.2529,1.137,1,14,0.5685,0.9162,0,12
+0,5,"RMS alarm, Phase 2 setting",0.4291,0.2471,1,1,14,0.5904,0.798,0,12
+0,5,"RMS alarm, inspection rounds",0.5793,0.3644,1.206,2.25,12.75,0.6192,13.06,0,12
+0,5,"Confirmed alarm, watched all the time",0.5413,0.3041,1.389,2,13,0.5665,0.7452,0,12
+0,5,"Confirmed alarm, Phase 2 setting",0.4316,0.2783,0.6652,2,13,0.7105,0.5637,0,11
+0,5,"Confirmed alarm, inspection rounds",0.5261,0.3435,1.143,1.375,13.62,0.5901,13.13,0,12
+0,7,Run to failure,1,1,1,15,0,1,1,4,0
+0,7,Change at a fixed age,0.914,0.8017,1,13,2,0.9691,7.451,0,12
+0,7,"RMS alarm, watched all the time",0.3518,0.1806,0.9095,1,14,0.5685,0.6544,0,12
+0,7,"RMS alarm, Phase 2 setting",0.3388,0.1765,0.8043,1,14,0.5904,0.57,0,12
+0,7,"RMS alarm, inspection rounds",0.4373,0.2609,0.9391,1.75,13.25,0.6189,9.33,0,12
+0,7,"Confirmed alarm, watched all the time",0.3557,0.1813,0.9557,1,14,0.5623,0.5323,0,12
+0,7,"Confirmed alarm, Phase 2 setting",0.3619,0.1999,0.592,2,13,0.7105,0.4026,0,11
+0,7,"Confirmed alarm, inspection rounds",0.5061,0.3166,1.077,1.375,13.62,0.5209,9.381,0,12
+0,10,Run to failure,1,1,1,15,0,1,1,4,0
+0,10,Change at a fixed age,0.9081,0.7899,1,13,2,0.9691,5.216,0,12
+0,10,"RMS alarm, watched all the time",0.2815,0.1264,0.7514,1,14,0.5685,0.4581,0,12
+0,10,"RMS alarm, Phase 2 setting",0.271,0.1235,0.6719,1,14,0.5904,0.399,0,12
+0,10,"RMS alarm, inspection rounds",0.6479,0.2632,1.757,1.75,13.25,0.3335,6.531,0,12
+0,10,"Confirmed alarm, watched all the time",0.2846,0.1269,0.7851,1,14,0.5623,0.3726,0,12
+0,10,"Confirmed alarm, Phase 2 setting",0.3096,0.14,0.5434,2,13,0.7105,0.2818,0,11
+0,10,"Confirmed alarm, inspection rounds",0.4029,0.2358,0.8965,1.25,13.75,0.5127,12.76,0,12
+0,15,Run to failure,1,1,1,15,0,1,1,4,0
+0,15,Change at a fixed age,1.894,1,3.518,13,2,0.4622,3.477,0,12
+0,15,"RMS alarm, watched all the time",0.2267,0.08429,0.6373,1,14,0.5685,0.3054,0,12
+0,15,"RMS alarm, Phase 2 setting",0.2183,0.08236,0.5713,1,14,0.5904,0.266,0,12
+0,15,"RMS alarm, inspection rounds",0.6552,0.2489,1.829,1.75,13.25,0.2859,5.811,0,12
+0,15,"Confirmed alarm, watched all the time",0.2292,0.08461,0.6701,1,14,0.5623,0.2484,0,12
+0,15,"Confirmed alarm, Phase 2 setting",0.269,0.09331,0.5045,2,13,0.7105,0.1879,0,11
+0,15,"Confirmed alarm, inspection rounds",0.4447,0.1977,0.9996,1,14,0.3198,8.506,0,12
+0,20,Run to failure,1,1,1,15,0,1,1,4,0
+0,20,Change at a fixed age,2.714,0.7469,5.09,2,13,0.06509,159.1,0,12
+0,20,"RMS alarm, watched all the time",0.1994,0.06322,0.5851,1,14,0.5685,0.2291,0,12
+0,20,"RMS alarm, Phase 2 setting",0.192,0.06177,0.5239,1,14,0.5904,0.1995,0,12
+0,20,"RMS alarm, inspection rounds",0.5934,0.2069,1.677,1.75,13.25,0.2859,6.423,0,12
+0,20,"Confirmed alarm, watched all the time",0.2016,0.06346,0.6028,1,14,0.5623,0.1863,0,12
+0,20,"Confirmed alarm, Phase 2 setting",0.2486,0.06998,0.4862,2,13,0.7105,0.1409,0,11
+0,20,"Confirmed alarm, inspection rounds",0.292,0.1267,0.665,0.5,14.5,0.3173,6.38,0,12
+0,30,Run to failure,1,1,1,15,0,1,1,4,0
+0,30,Change at a fixed age,1.536,0.3556,3.44,1,14,0.06366,106.1,0,12
+0,30,"RMS alarm, watched all the time",0.172,0.04215,0.5291,1,14,0.5685,0.1527,0,12
+0,30,"RMS alarm, Phase 2 setting",0.1656,0.04118,0.4804,1,14,0.5904,0.133,0,12
+0,30,"RMS alarm, inspection rounds",0.5028,0.1305,1.706,1.375,13.62,0.2518,2.249,0,12
+0,30,"Confirmed alarm, watched all the time",0.1739,0.04231,0.5516,1,14,0.5623,0.1242,0,12
+0,30,"Confirmed alarm, Phase 2 setting",0.2283,0.04665,0.4666,2,13,0.7105,0.09394,0,11
+0,30,"Confirmed alarm, inspection rounds",0.2514,0.09675,0.5696,0.5,14.5,0.2978,4.253,0,12
+0,50,Run to failure,1,1,1,15,0,1,1,4,0
+0,50,Change at a fixed age,1.34,0.2133,3.254,1,14,0.06366,63.66,0,12
+0,50,"RMS alarm, watched all the time",0.1501,0.02529,0.4914,1,14,0.5685,0.09162,0,12
+0,50,"RMS alarm, Phase 2 setting",0.1445,0.02471,0.4462,1,14,0.5904,0.0798,0,12
+0,50,"RMS alarm, inspection rounds",0.5763,0.1232,1.63,1.375,13.62,0.2004,1.349,0,12
+0,50,"Confirmed alarm, watched all the time",0.1518,0.02538,0.5122,1,14,0.5623,0.07452,0,12
+0,50,"Confirmed alarm, Phase 2 setting",0.2121,0.02799,0.4533,2,13,0.7105,0.05637,0,11
+0,50,"Confirmed alarm, inspection rounds",0.2416,0.07475,0.6528,0.5,14.5,0.2424,5.029,0,12
+0,100,Run to failure,1,1,1,15,0,1,1,4,0
+0,100,Change at a fixed age,1.194,0.1067,3.105,1,14,0.06366,31.83,0,12
+0,100,"RMS alarm, watched all the time",0.1337,0.01264,0.4632,1,14,0.5685,0.04581,0,12
+0,100,"RMS alarm, Phase 2 setting",0.1287,0.01235,0.4214,1,14,0.5904,0.0399,0,12
+0,100,"RMS alarm, inspection rounds",0.5168,0.06438,1.542,1.375,13.62,0.2004,0.6747,0,12
+0,100,"Confirmed alarm, watched all the time",0.1352,0.01269,0.478,1,14,0.5623,0.03726,0,12
+0,100,"Confirmed alarm, Phase 2 setting",0.1999,0.014,0.4403,2,13,0.7105,0.02818,0,11
+0,100,"Confirmed alarm, inspection rounds",0.2984,0.05613,0.7125,0.5,14.5,0.1495,2.529,0,12
+15,1.5,Run to failure,1,1,1,15,0,1,1,4,0
+15,1.5,Change at a fixed age,0.9954,0.9712,1.003,14,1,0.9823,34.77,0,12
+15,1.5,"RMS alarm, watched all the time",1.144,0.8083,2.235,3,12,0.6413,2.244,0,12
+15,1.5,"RMS alarm, Phase 2 setting",1.197,0.8222,2.557,3,12,0.6125,2.659,0,12
+15,1.5,"RMS alarm, inspection rounds",1.089,0.9331,1.372,8.875,6.125,0.8124,6.746,0,11.75
+15,1.5,"Confirmed alarm, watched all the time",1.191,0.8258,2.498,4,11,0.6344,1.873,0,11
+15,1.5,"Confirmed alarm, Phase 2 setting",1.035,0.8348,1.428,4,11,0.7297,1.878,0,11
+15,1.5,"Confirmed alarm, inspection rounds",1.293,0.9712,2.291,12.12,2.875,0.7305,4.327,0,9.25
+15,2,Run to failure,1,1,1,15,0,1,1,4,0
+15,2,Change at a fixed age,0.9631,0.9007,1,13,2,0.9691,26.08,0,12
+15,2,"RMS alarm, watched all the time",0.991,0.6539,2.241,3,12,0.6055,1.683,0,12
+15,2,"RMS alarm, Phase 2 setting",0.9796,0.6563,2.119,3,12,0.6125,1.994,0,12
+15,2,"RMS alarm, inspection rounds",0.923,0.7677,1.187,5.375,9.625,0.7772,12.03,0,12
+15,2,"Confirmed alarm, watched all the time",0.9983,0.6758,2.086,4,11,0.6344,1.404,0,11
+15,2,"Confirmed alarm, Phase 2 setting",0.8679,0.6798,1.21,4,11,0.7297,1.409,0,11
+15,2,"Confirmed alarm, inspection rounds",1.119,0.8248,1.91,7.5,7.5,0.7003,11.71,0,10.88
+15,3,Run to failure,1,1,1,15,0,1,1,4,0
+15,3,Change at a fixed age,0.9402,0.8545,1,13,2,0.9691,17.39,0,12
+15,3,"RMS alarm, watched all the time",0.7858,0.4891,1.85,3,12,0.5939,1.526,0,12
+15,3,"RMS alarm, Phase 2 setting",0.7619,0.4831,1.655,3,12,0.6125,1.329,0,12
+15,3,"RMS alarm, inspection rounds",0.7702,0.5921,1.048,5.125,9.875,0.7686,8.02,0,12
+15,3,"Confirmed alarm, watched all the time",0.8668,0.5413,2.056,4,11,0.5896,1.241,0,12
+15,3,"Confirmed alarm, Phase 2 setting",0.7004,0.5068,1.009,4,11,0.7297,0.9391,0,11
+15,3,"Confirmed alarm, inspection rounds",0.9593,0.6603,1.825,5.75,9.25,0.6604,14.7,0,11
+15,5,Run to failure,1,1,1,15,0,1,1,4,0
+15,5,Change at a fixed age,0.9218,0.8176,1,13,2,0.9691,10.43,0,12
+15,5,"RMS alarm, watched all the time",1.073,0.4505,2.919,3,12,0.3354,0.9157,0,12
+15,5,"RMS alarm, Phase 2 setting",0.5877,0.3331,1.325,3,12,0.6125,0.7976,0,12
+15,5,"RMS alarm, inspection rounds",0.7311,0.4622,1.466,4.625,10.38,0.6456,8.93,0,12
+15,5,"Confirmed alarm, watched all the time",0.433,0.245,1.045,1,14,0.5851,0.7449,0,12
+15,5,"Confirmed alarm, Phase 2 setting",0.5664,0.358,0.8621,4,11,0.7297,0.5635,0,11
+15,5,"Confirmed alarm, inspection rounds",0.7661,0.4786,1.525,5.125,9.875,0.653,8.818,0,11
+15,7,Run to failure,1,1,1,15,0,1,1,4,0
+15,7,Change at a fixed age,0.914,0.8017,1,13,2,0.9691,7.451,0,12
+15,7,"RMS alarm, watched all the time",0.9371,0.3715,2.592,3,12,0.3354,0.6541,0,12
+15,7,"RMS alarm, Phase 2 setting",0.5131,0.2585,1.181,3,12,0.6125,0.5697,0,12
+15,7,"RMS alarm, inspection rounds",0.6245,0.3678,1.302,4,11,0.6372,9.326,0,12
+15,7,"Confirmed alarm, watched all the time",0.3418,0.175,0.8595,1,14,0.5851,0.532,0,12
+15,7,"Confirmed alarm, Phase 2 setting",0.509,0.294,0.8019,4,11,0.7297,0.4025,0,11
+15,7,"Confirmed alarm, inspection rounds",0.697,0.4082,1.411,5.125,9.875,0.653,6.299,0,11
+15,10,Run to failure,1,1,1,15,0,1,1,4,0
+15,10,Change at a fixed age,0.9081,0.7899,1,13,2,0.9691,5.216,0,12
+15,10,"RMS alarm, watched all the time",0.8348,0.3031,2.374,3,12,0.3354,0.4578,0,12
+15,10,"RMS alarm, Phase 2 setting",0.4571,0.2003,1.083,3,12,0.6125,0.3988,0,12
+15,10,"RMS alarm, inspection rounds",1.001,0.4383,2.548,3.75,11.25,0.3358,12.84,0,12
+15,10,"Confirmed alarm, watched all the time",0.2735,0.1225,0.7072,1,14,0.5851,0.3724,0,12
+15,10,"Confirmed alarm, Phase 2 setting",0.4659,0.2444,0.761,4,11,0.7297,0.2817,0,11
+15,10,"Confirmed alarm, inspection rounds",0.6834,0.39,1.553,4.875,10.12,0.6034,6.564,0,12
+15,15,Run to failure,1,1,1,15,0,1,1,4,0
+15,15,Change at a fixed age,1.894,1,3.518,13,2,0.4622,3.477,0,12
+15,15,"RMS alarm, watched all the time",0.6883,0.2002,2.569,2,13,0.2777,0.368,0,12
+15,15,"RMS alarm, Phase 2 setting",0.4136,0.1564,1.001,3,12,0.6125,0.2659,0,12
+15,15,"RMS alarm, inspection rounds",0.8849,0.3566,2.235,3.125,11.88,0.3078,8.559,0,12
+15,15,"Confirmed alarm, watched all the time",0.2203,0.08167,0.6021,1,14,0.5851,0.2483,0,12
+15,15,"Confirmed alarm, Phase 2 setting",0.4324,0.2063,0.7299,4,11,0.7297,0.1878,0,11
+15,15,"Confirmed alarm, inspection rounds",1.053,0.4864,2.182,4.375,10.62,0.3331,8.502,0,12
+15,20,Run to failure,1,1,1,15,0,1,1,4,0
+15,20,Change at a fixed age,2.714,0.7469,5.09,2,13,0.06509,159.1,0,12
+15,20,"RMS alarm, watched all the time",0.7601,0.1945,2.424,2,13,0.2324,0.276,0,12
+15,20,"RMS alarm, Phase 2 setting",0.3918,0.136,0.9595,3,12,0.6125,0.1994,0,12
+15,20,"RMS alarm, inspection rounds",1.833,0.5667,4.265,2.625,12.38,0.1202,12.65,0,12
+15,20,"Confirmed alarm, watched all the time",0.1937,0.06126,0.5522,1,14,0.5851,0.1862,0,12
+15,20,"Confirmed alarm, Phase 2 setting",0.4157,0.1833,0.7143,4,11,0.7297,0.1409,0,11
+15,20,"Confirmed alarm, inspection rounds",1.586,0.7334,2.579,4.25,10.75,0.2046,6.377,0,12
+15,30,Run to failure,1,1,1,15,0,1,1,4,0
+15,30,Change at a fixed age,1.536,0.3556,3.44,1,14,0.06366,106.1,0,12
+15,30,"RMS alarm, watched all the time",0.1454,0.06448,0.4446,0,15,0.2293,0.184,0,12
+15,30,"RMS alarm, Phase 2 setting",0.3701,0.1165,0.918,3,12,0.6125,0.1329,0,12
+15,30,"RMS alarm, inspection rounds",1.115,0.2951,2.572,1.375,13.62,0.1123,8.436,0,12
+15,30,"Confirmed alarm, watched all the time",0.2971,0.05946,0.977,1,14,0.3291,0.1241,0,12
+15,30,"Confirmed alarm, Phase 2 setting",0.3989,0.1581,0.6988,4,11,0.7297,0.09391,0,11
+15,30,"Confirmed alarm, inspection rounds",1.184,0.2836,2.478,1.75,13.25,0.1278,8.477,0,12
+15,50,Run to failure,1,1,1,15,0,1,1,4,0
+15,50,Change at a fixed age,1.34,0.2133,3.254,1,14,0.06366,63.66,0,12
+15,50,"RMS alarm, watched all the time",0.08723,0.03869,0.2667,0,15,0.2293,0.1104,0,12
+15,50,"RMS alarm, Phase 2 setting",0.3526,0.101,0.8916,3,12,0.6125,0.07976,0,12
+15,50,"RMS alarm, inspection rounds",0.5009,0.1232,1.355,0.5,14.5,0.1091,5.062,0,12
+15,50,"Confirmed alarm, watched all the time",0.4772,0.06336,1.413,1,14,0.1788,0.07449,0,12
+15,50,"Confirmed alarm, Phase 2 setting",0.3855,0.138,0.6862,4,11,0.7297,0.05635,0,11
+15,50,"Confirmed alarm, inspection rounds",0.6993,0.1188,1.698,1,14,0.1265,5.086,0,12
+15,100,Run to failure,1,1,1,15,0,1,1,4,0
+15,100,Change at a fixed age,1.194,0.1067,3.105,1,14,0.06366,31.83,0,12
+15,100,"RMS alarm, watched all the time",0.04362,0.01934,0.1334,0,15,0.2293,0.0552,0,12
+15,100,"RMS alarm, Phase 2 setting",0.3396,0.08988,0.8693,3,12,0.6125,0.03988,0,12
+15,100,"RMS alarm, inspection rounds",0.4032,0.06203,1.201,0.5,14.5,0.1091,2.531,0,12
+15,100,"Confirmed alarm, watched all the time",0.6085,0.04583,1.889,1,14,0.1249,0.06775,0,12
+15,100,"Confirmed alarm, Phase 2 setting",0.3755,0.1229,0.6766,4,11,0.7297,0.02817,0,11
+15,100,"Confirmed alarm, inspection rounds",0.6131,0.05939,1.598,1,14,0.1265,2.543,0,12
+60,1.5,Run to failure,1,1,1,15,0,1,1,4,0
+60,1.5,Change at a fixed age,0.9954,0.9712,1.003,14,1,0.9823,34.77,0,12
+60,1.5,"RMS alarm, watched all the time",1.169,0.8458,2.11,6,9,0.6846,2.272,0,12
+60,1.5,"RMS alarm, Phase 2 setting",1.17,0.8266,2.263,5,10,0.6647,2.655,0,12
+60,1.5,"RMS alarm, inspection rounds",1.114,0.9805,1.34,11.5,3.5,0.8532,5.018,0,12
+60,1.5,"Confirmed alarm, watched all the time",0.9669,0.828,1.176,6,9,0.8274,1.871,0,11
+60,1.5,"Confirmed alarm, Phase 2 setting",1.027,0.8406,1.36,6,9,0.7786,1.876,0,11
+60,1.5,"Confirmed alarm, inspection rounds",1.13,0.9979,1.363,13.5,1.5,0.8731,4.239,0,8.75
+60,2,Run to failure,1,1,1,15,0,1,1,4,0
+60,2,Change at a fixed age,0.9631,0.9007,1,13,2,0.9691,26.08,0,12
+60,2,"RMS alarm, watched all the time",1.023,0.7212,1.85,6,9,0.6846,1.704,0,12
+60,2,"RMS alarm, Phase 2 setting",1.003,0.6906,1.939,5,10,0.6647,1.991,0,12
+60,2,"RMS alarm, inspection rounds",1.126,0.8102,2.045,7.5,7.5,0.6968,11.99,0,12
+60,2,"Confirmed alarm, watched all the time",0.8461,0.6968,1.055,6,9,0.8274,1.403,0,11
+60,2,"Confirmed alarm, Phase 2 setting",0.899,0.7119,1.211,6,9,0.7786,1.407,0,11
+60,2,"Confirmed alarm, inspection rounds",0.9537,0.8041,1.161,7.5,7.5,0.8446,15.04,0,10.12
+60,3,Run to failure,1,1,1,15,0,1,1,4,0
+60,3,Change at a fixed age,0.9402,0.8545,1,13,2,0.9691,17.39,0,12
+60,3,"RMS alarm, watched all the time",0.8765,0.5871,1.593,6,9,0.6846,1.136,0,12
+60,3,"RMS alarm, Phase 2 setting",0.8358,0.5451,1.626,5,10,0.6647,1.327,0,12
+60,3,"RMS alarm, inspection rounds",0.9927,0.6883,1.804,7,8,0.6873,14.88,0,12
+60,3,"Confirmed alarm, watched all the time",0.7252,0.5531,0.9456,6,9,0.8274,0.9353,0,11
+60,3,"Confirmed alarm, Phase 2 setting",0.7706,0.5742,1.073,6,9,0.7786,0.9381,0,11
+60,3,"Confirmed alarm, inspection rounds",0.8561,0.7018,1.06,7.625,7.375,0.8407,14.63,0,10.38
+60,5,Run to failure,1,1,1,15,0,1,1,4,0
+60,5,Change at a fixed age,0.9218,0.8176,1,13,2,0.9691,10.43,0,12
+60,5,"RMS alarm, watched all the time",0.7596,0.473,1.404,6,9,0.6846,0.6817,0,12
+60,5,"RMS alarm, Phase 2 setting",0.7021,0.4146,1.394,5,10,0.6647,0.7965,0,12
+60,5,"RMS alarm, inspection rounds",0.7978,0.5108,1.507,6,9,0.6845,8.928,0,12
+60,5,"Confirmed alarm, watched all the time",0.6285,0.4381,0.8631,6,9,0.8274,0.5612,0,11
+60,5,"Confirmed alarm, Phase 2 setting",0.6678,0.4526,0.9641,6,9,0.7786,0.5629,0,11
+60,5,"Confirmed alarm, inspection rounds",0.8554,0.5678,1.521,7.125,7.875,0.7103,8.777,0,10.38
+60,7,Run to failure,1,1,1,15,0,1,1,4,0
+60,7,Change at a fixed age,0.914,0.8017,1,13,2,0.9691,7.451,0,12
+60,7,"RMS alarm, watched all the time",0.7095,0.4187,1.327,6,9,0.6846,0.4869,0,12
+60,7,"RMS alarm, Phase 2 setting",0.6447,0.3556,1.303,5,10,0.6647,0.5689,0,12
+60,7,"RMS alarm, inspection rounds",0.7392,0.4527,1.427,6,9,0.6845,6.377,0,12
+60,7,"Confirmed alarm, watched all the time",0.5871,0.3872,0.8279,6,9,0.8274,0.4008,0,11
+60,7,"Confirmed alarm, Phase 2 setting",0.6238,0.4024,0.9248,6,9,0.7786,0.4021,0,11
+60,7,"Confirmed alarm, inspection rounds",0.802,0.515,1.448,7.125,7.875,0.7103,6.27,0,10.38
+60,10,Run to failure,1,1,1,15,0,1,1,4,0
+60,10,Change at a fixed age,0.9081,0.7899,1,13,2,0.9691,5.216,0,12
+60,10,"RMS alarm, watched all the time",0.672,0.3784,1.277,6,9,0.6846,0.3408,0,12
+60,10,"RMS alarm, Phase 2 setting",0.6018,0.3127,1.226,5,10,0.6647,0.3982,0,12
+60,10,"RMS alarm, inspection rounds",0.7257,0.4265,1.407,6.25,8.75,0.6809,6.525,0,12
+60,10,"Confirmed alarm, watched all the time",0.556,0.3442,0.802,6,9,0.8274,0.2806,0,11
+60,10,"Confirmed alarm, Phase 2 setting",0.5908,0.3629,0.8971,6,9,0.7786,0.2814,0,11
+60,10,"Confirmed alarm, inspection rounds",0.7607,0.4663,1.395,6.875,8.125,0.6994,4.389,0,10.38
+60,15,Run to failure,1,1,1,15,0,1,1,4,0
+60,15,Change at a fixed age,1.894,1,3.518,13,2,0.4622,3.477,0,12
+60,15,"RMS alarm, watched all the time",0.6427,0.3484,1.235,6,9,0.6846,0.2272,0,12
+60,15,"RMS alarm, Phase 2 setting",0.5683,0.2799,1.166,5,10,0.6647,0.2655,0,12
+60,15,"RMS alarm, inspection rounds",0.6878,0.3869,1.352,6.25,8.75,0.6809,4.35,0,12
+60,15,"Confirmed alarm, watched all the time",0.5318,0.3107,0.7843,6,9,0.8274,0.1871,0,11
+60,15,"Confirmed alarm, Phase 2 setting",0.5651,0.3323,0.876,6,9,0.7786,0.1876,0,11
+60,15,"Confirmed alarm, inspection rounds",0.7262,0.4284,1.357,6.875,8.125,0.6989,4.303,0,10.5
+60,20,Run to failure,1,1,1,15,0,1,1,4,0
+60,20,Change at a fixed age,2.714,0.7469,5.09,2,13,0.06509,159.1,0,12
+60,20,"RMS alarm, watched all the time",0.6281,0.3337,1.219,6,9,0.6846,0.1704,0,12
+60,20,"RMS alarm, Phase 2 setting",0.5516,0.264,1.147,5,10,0.6647,0.1991,0,12
+60,20,"RMS alarm, inspection rounds",0.6688,0.3684,1.325,6.25,8.75,0.6809,3.262,0,12
+60,20,"Confirmed alarm, watched all the time",0.5197,0.2944,0.7759,6,9,0.8274,0.1403,0,11
+60,20,"Confirmed alarm, Phase 2 setting",0.5522,0.316,0.8636,6,9,0.7786,0.1407,0,11
+60,20,"Confirmed alarm, inspection rounds",0.7086,0.4085,1.334,6.875,8.125,0.6989,3.227,0,10.5
+60,30,Run to failure,1,1,1,15,0,1,1,4,0
+60,30,Change at a fixed age,1.536,0.3556,3.44,1,14,0.06366,106.1,0,12
+60,30,"RMS alarm, watched all the time",0.6135,0.3185,1.203,6,9,0.6846,0.1136,0,12
+60,30,"RMS alarm, Phase 2 setting",0.5349,0.2473,1.119,5,10,0.6647,0.1327,0,12
+60,30,"RMS alarm, inspection rounds",0.6498,0.3451,1.305,6.25,8.75,0.6809,2.175,0,12
+60,30,"Confirmed alarm, watched all the time",0.5076,0.278,0.7671,6,9,0.8274,0.09353,0,11
+60,30,"Confirmed alarm, Phase 2 setting",0.5394,0.298,0.8541,6,9,0.7786,0.09381,0,11
+60,30,"Confirmed alarm, inspection rounds",0.6815,0.3797,1.301,6.75,8.25,0.6968,2.151,0,10.5
+60,50,Run to failure,1,1,1,15,0,1,1,4,0
+60,50,Change at a fixed age,1.34,0.2133,3.254,1,14,0.06366,63.66,0,12
+60,50,"RMS alarm, watched all the time",0.6018,0.3073,1.188,6,9,0.6846,0.06817,0,12
+60,50,"RMS alarm, Phase 2 setting",0.5215,0.2325,1.1,5,10,0.6647,0.07965,0,12
+60,50,"RMS alarm, inspection rounds",0.6339,0.3295,1.281,6.25,8.75,0.6817,1.305,0,12
+60,50,"Confirmed alarm, watched all the time",0.498,0.2649,0.7608,6,9,0.8274,0.05612,0,11
+60,50,"Confirmed alarm, Phase 2 setting",0.5291,0.2837,0.8445,6,9,0.7786,0.05629,0,11
+60,50,"Confirmed alarm, inspection rounds",0.729,0.3985,1.311,6.625,8.375,0.6311,1.291,0,10.5
+60,100,Run to failure,1,1,1,15,0,1,1,4,0
+60,100,Change at a fixed age,1.194,0.1067,3.105,1,14,0.06366,31.83,0,12
+60,100,"RMS alarm, watched all the time",0.5931,0.2988,1.18,6,9,0.6846,0.03408,0,12
+60,100,"RMS alarm, Phase 2 setting",0.5115,0.2225,1.087,5,10,0.6647,0.03982,0,12
+60,100,"RMS alarm, inspection rounds",0.6226,0.3174,1.267,6.25,8.75,0.6817,0.6525,0,12
+60,100,"Confirmed alarm, watched all the time",0.4907,0.2551,0.7548,6,9,0.8274,0.02806,0,11
+60,100,"Confirmed alarm, Phase 2 setting",0.5214,0.2729,0.8351,6,9,0.7786,0.02814,0,11
+60,100,"Confirmed alarm, inspection rounds",0.7144,0.3839,1.293,6.625,8.375,0.6311,0.6454,0,10.5

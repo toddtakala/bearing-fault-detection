@@ -1,0 +1,10 @@
+**
+!src/bvib/*.py
+!edge/*.py
+!edge/machines.json
+!edge/requirements.txt
+!edge/Dockerfile
+!pyproject.toml
+!tests/*.py
+!scripts/*.py
+!data/gate/indicators.parquet

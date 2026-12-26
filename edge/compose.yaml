@@ -1,0 +1,73 @@
+# First: edge/make_secrets.sh <this machine's network address>
+# LISTEN=<that address> docker compose -f edge/compose.yaml up -d --build     (without LISTEN, this machine only)
+# docker compose -f edge/compose.yaml run --rm sender xjtu-1_1 --period 0.5
+name: bvib
+services:
+  broker:
+    image: eclipse-mosquitto:2
+    volumes:
+      - ./mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - ./acl:/mosquitto/config/acl:ro
+      - ./secrets/ca.crt:/mosquitto/secrets/ca.crt:ro
+      - ./secrets/server.crt:/mosquitto/secrets/server.crt:ro
+      - ./secrets/server.key:/mosquitto/secrets/server.key:ro
+      - ./secrets/passwords:/mosquitto/secrets/passwords:ro
+      - broker:/mosquitto/data
+    restart: unless-stopped
+    ports: ["${LISTEN:-127.0.0.1}:8883:8883"]
+  # Introduces the detector and the recorder to a new broker before anything is sent, because the broker keeps messages only for a client it has met.
+  # Once per broker (the marker lives with the broker's own data): done again, it would take the messages that are waiting for the real client.
+  session:
+    image: eclipse-mosquitto:2
+    depends_on: [broker]
+    volumes: [broker:/mosquitto/data, ./secrets/ca.crt:/secrets/ca.crt:ro, ./secrets/detector.password:/secrets/detector.password:ro, ./secrets/watcher.password:/secrets/watcher.password:ro]
+    command: >-
+      sh -c 'test -e /mosquitto/data/introduced && exit 0;
+      until mosquitto_sub -h broker -p 8883 --cafile /secrets/ca.crt -u detector -P "$$(cat /secrets/detector.password)" -i detector -c -q 1 -t "bvib/+/raw" -E; do sleep 0.2; done;
+      until mosquitto_sub -h broker -p 8883 --cafile /secrets/ca.crt -u watcher -P "$$(cat /secrets/watcher.password)" -i recorder -c -q 1 -t "bvib/+/state" -t "bvib/+/event" -t "bvib/detector/+" -E; do sleep 0.2; done;
+      touch /mosquitto/data/introduced'
+  detector:
+    build: {context: .., dockerfile: edge/Dockerfile, target: detector}
+    image: bvib-detector
+    depends_on: {session: {condition: service_completed_successfully}}
+    restart: unless-stopped
+    cpus: "${CPUS:-1}"
+    mem_limit: "${MEMORY:-1g}"
+    memswap_limit: "${MEMORY:-1g}"   # no swap on top
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    volumes: [state:/state, ./secrets/ca.crt:/secrets/ca.crt:ro, ./secrets/detector.password:/secrets/detector.password:ro]
+  recorder:
+    build: {context: .., dockerfile: edge/Dockerfile, target: recorder}
+    image: bvib-recorder
+    depends_on: {session: {condition: service_completed_successfully}, influxdb: {condition: service_started}}
+    restart: unless-stopped
+    environment: {NOTIFY_URL: "${NOTIFY_URL:-http://inbox:8080}"}
+    read_only: true
+    cap_drop: [ALL]
+    volumes: [./secrets/ca.crt:/secrets/ca.crt:ro, ./secrets/watcher.password:/secrets/watcher.password:ro, ./secrets/influx.token:/secrets/influx.token:ro]
+  inbox:                       # a stand-in for a phone or chat service; set NOTIFY_URL to use a real one
+    image: bvib-recorder
+    depends_on: [recorder]
+    command: [python, inbox.py]
+  influxdb:
+    image: influxdb:2.7
+    restart: unless-stopped
+    environment: {DOCKER_INFLUXDB_INIT_MODE: setup, DOCKER_INFLUXDB_INIT_USERNAME: admin, DOCKER_INFLUXDB_INIT_PASSWORD_FILE: /secrets/influx.password, DOCKER_INFLUXDB_INIT_ADMIN_TOKEN_FILE: /secrets/influx.token,
+                  DOCKER_INFLUXDB_INIT_ORG: bvib, DOCKER_INFLUXDB_INIT_BUCKET: bvib, DOCKER_INFLUXDB_INIT_RETENTION: 30d}
+    volumes: [influx:/var/lib/influxdb2, ./secrets/influx.password:/secrets/influx.password:ro, ./secrets/influx.token:/secrets/influx.token:ro]
+  grafana:                     # http://localhost:3000, user admin, password in edge/secrets/grafana.password
+    image: grafana/grafana:12.3.0
+    depends_on: [influxdb]
+    restart: unless-stopped
+    ports: ["127.0.0.1:3000:3000"]
+    dns: [127.0.0.1]           # it finds the database by name, but nothing on the internet
+    environment: {GF_SECURITY_ADMIN_PASSWORD__FILE: /secrets/grafana.password, GF_ANALYTICS_REPORTING_ENABLED: "false", GF_ANALYTICS_CHECK_FOR_UPDATES: "false", GF_ANALYTICS_CHECK_FOR_PLUGIN_UPDATES: "false", GF_NEWS_NEWS_FEED_ENABLED: "false", GF_SECURITY_DISABLE_GRAVATAR: "true", GF_PLUGINS_PREINSTALL_DISABLED: "true"}
+    volumes: [./grafana:/etc/grafana/provisioning:ro, ./secrets/grafana.password:/secrets/grafana.password:ro, ./secrets/influx.token:/secrets/influx.token:ro]
+  sender:
+    build: {context: .., dockerfile: edge/Dockerfile, target: sender}
+    image: bvib-sender
+    profiles: [tools]
+    volumes: [../data/raw:/app/data/raw:ro, ./secrets/ca.crt:/secrets/ca.crt:ro, ./secrets/sender.password:/secrets/sender.password:ro]
+volumes: {broker: {}, state: {}, influx: {}}

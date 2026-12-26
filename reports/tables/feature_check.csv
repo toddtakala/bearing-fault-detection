@@ -1,0 +1,78 @@
+rig,origin,fault,bearings,way,auc,line_db,healthy_db,strongest
+CWRU,machined,ball,7,band with the strongest line,0.301,7.294,11.895,0.446
+CWRU,machined,ball,7,fixed 2-6 kHz,0.379,3.853,12.820,0.554
+CWRU,machined,ball,7,kurtogram below 6 kHz,0.656,3.429,2.668,0.554
+CWRU,machined,ball,7,"kurtogram, full spectrum",0.652,2.257,1.782,0.482
+CWRU,machined,ball,7,"fixed 2-6 kHz, whole record",0.295,10.035,21.208,0.500
+CWRU,machined,ball,7,kurtosis,0.973,,,
+CWRU,machined,ball,7,crest,0.906,,,
+CWRU,machined,ball,7,rms,1.000,,,
+CWRU,machined,ball,7,ku_sk,0.328,,,
+CWRU,machined,ball,7,k_sk,0.940,,,
+CWRU,machined,ball,7,wav_kurtosis,0.924,,,
+CWRU,machined,inner,7,band with the strongest line,0.837,22.884,12.515,0.946
+CWRU,machined,inner,7,fixed 2-6 kHz,0.987,21.712,3.231,0.893
+CWRU,machined,inner,7,kurtogram below 6 kHz,0.855,19.868,5.220,0.786
+CWRU,machined,inner,7,"kurtogram, full spectrum",0.886,17.468,1.266,0.750
+CWRU,machined,inner,7,"fixed 2-6 kHz, whole record",0.920,34.742,11.442,0.821
+CWRU,machined,inner,7,kurtosis,1.000,,,
+CWRU,machined,inner,7,crest,0.953,,,
+CWRU,machined,inner,7,rms,1.000,,,
+CWRU,machined,inner,7,ku_sk,0.319,,,
+CWRU,machined,inner,7,k_sk,1.000,,,
+CWRU,machined,inner,7,wav_kurtosis,0.973,,,
+CWRU,machined,outer,14,band with the strongest line,0.892,24.325,8.251,0.830
+CWRU,machined,outer,14,fixed 2-6 kHz,0.959,20.286,3.004,0.812
+CWRU,machined,outer,14,kurtogram below 6 kHz,0.906,18.919,4.434,0.866
+CWRU,machined,outer,14,"kurtogram, full spectrum",0.961,15.900,1.590,0.830
+CWRU,machined,outer,14,"fixed 2-6 kHz, whole record",0.959,34.115,8.700,0.786
+CWRU,machined,outer,14,kurtosis,0.984,,,
+CWRU,machined,outer,14,crest,0.904,,,
+CWRU,machined,outer,14,rms,1.000,,,
+CWRU,machined,outer,14,ku_sk,0.355,,,
+CWRU,machined,outer,14,k_sk,0.984,,,
+CWRU,machined,outer,14,wav_kurtosis,0.946,,,
+Paderborn,machined,inner,5,band with the strongest line,0.882,8.644,3.912,0.735
+Paderborn,machined,inner,5,fixed 2-6 kHz,0.929,8.688,3.666,0.713
+Paderborn,machined,inner,5,kurtogram below 6 kHz,0.577,2.515,2.645,0.357
+Paderborn,machined,inner,5,"kurtogram, full spectrum",0.795,6.403,5.079,0.380
+Paderborn,machined,inner,5,"fixed 2-6 kHz, whole record",0.927,13.125,8.545,0.740
+Paderborn,machined,inner,5,kurtosis,0.459,,,
+Paderborn,machined,inner,5,crest,0.591,,,
+Paderborn,machined,inner,5,rms,0.519,,,
+Paderborn,machined,inner,5,ku_sk,0.888,,,
+Paderborn,machined,inner,5,k_sk,0.738,,,
+Paderborn,machined,inner,5,wav_kurtosis,0.897,,,
+Paderborn,machined,outer,6,band with the strongest line,0.997,17.084,5.656,0.996
+Paderborn,machined,outer,6,fixed 2-6 kHz,0.974,14.161,4.150,0.958
+Paderborn,machined,outer,6,kurtogram below 6 kHz,0.705,7.096,3.423,0.542
+Paderborn,machined,outer,6,"kurtogram, full spectrum",0.711,7.073,6.199,0.246
+Paderborn,machined,outer,6,"fixed 2-6 kHz, whole record",0.961,19.744,8.735,0.965
+Paderborn,machined,outer,6,kurtosis,0.384,,,
+Paderborn,machined,outer,6,crest,0.413,,,
+Paderborn,machined,outer,6,rms,0.477,,,
+Paderborn,machined,outer,6,ku_sk,0.831,,,
+Paderborn,machined,outer,6,k_sk,0.603,,,
+Paderborn,machined,outer,6,wav_kurtosis,0.834,,,
+Paderborn,real,inner,6,band with the strongest line,0.987,13.236,3.912,0.733
+Paderborn,real,inner,6,fixed 2-6 kHz,0.952,8.245,3.666,0.677
+Paderborn,real,inner,6,kurtogram below 6 kHz,0.811,10.244,2.645,0.560
+Paderborn,real,inner,6,"kurtogram, full spectrum",0.794,6.850,5.079,0.454
+Paderborn,real,inner,6,"fixed 2-6 kHz, whole record",0.940,13.605,8.545,0.679
+Paderborn,real,inner,6,kurtosis,0.172,,,
+Paderborn,real,inner,6,crest,0.197,,,
+Paderborn,real,inner,6,rms,0.483,,,
+Paderborn,real,inner,6,ku_sk,0.828,,,
+Paderborn,real,inner,6,k_sk,0.695,,,
+Paderborn,real,inner,6,wav_kurtosis,0.814,,,
+Paderborn,real,outer,5,band with the strongest line,0.844,8.323,5.656,0.732
+Paderborn,real,outer,5,fixed 2-6 kHz,0.805,6.359,4.150,0.833
+Paderborn,real,outer,5,kurtogram below 6 kHz,0.660,3.318,3.423,0.585
+Paderborn,real,outer,5,"kurtogram, full spectrum",0.779,7.539,6.199,0.461
+Paderborn,real,outer,5,"fixed 2-6 kHz, whole record",0.789,10.890,8.735,0.802
+Paderborn,real,outer,5,kurtosis,0.240,,,
+Paderborn,real,outer,5,crest,0.181,,,
+Paderborn,real,outer,5,rms,0.551,,,
+Paderborn,real,outer,5,ku_sk,0.828,,,
+Paderborn,real,outer,5,k_sk,0.512,,,
+Paderborn,real,outer,5,wav_kurtosis,0.789,,,

@@ -1,0 +1,19 @@
+rig,model,loss,covered,above,below,within_2x,log_error,width,stretch
+IMS,"Bayesian, own rate",0.62,0.4816,0.04371,0.4746,0.1796,1.726,2.761,1
+IMS,"Bayesian, own rate, calibrated",0.594,0.5739,0.03672,0.3893,0.1796,1.726,3.324,1.204
+IMS,"Bayesian, two signals",0.4461,0.4356,0.0584,0.506,0.2538,1.303,2.46,1
+IMS,Boosting,1.037,0.07015,0.9253,0.00451,0.01974,2.611,3.374,1
+IMS,"Boosting, calibrated",0.7977,0.817,0.183,0,0.01974,2.611,11.65,3.452
+IMS,Brownian motion with drift,1.003,0.05166,0.9341,0.01428,0.02303,2.391,1.749,1
+IMS,"Brownian motion with drift, calibrated",0.7355,0.641,0.359,0,0.02303,2.391,5.118,2.927
+IMS,"No vibration, survival only",0.4258,0.8159,0.155,0.02908,0.3922,1.299,5.193,1
+IMS,"No vibration, survival only, calibrated",0.4503,0.99,0.008451,0.001571,0.3922,1.299,8.684,1.672
+XJTU,"Bayesian, own rate",0.283,0.8809,0.04795,0.0712,0.4643,0.8923,4.2,1
+XJTU,"Bayesian, own rate, calibrated",0.291,0.9707,0.008123,0.02122,0.4643,0.8923,5.15,1.235
+XJTU,"Bayesian, two signals",0.2799,0.8798,0.08259,0.03763,0.4377,0.8679,4.09,1
+XJTU,Boosting,0.3411,0.686,0.1574,0.1566,0.4242,0.9599,2.472,1
+XJTU,"Boosting, calibrated",0.3979,0.9608,0.01652,0.02269,0.4242,0.9599,9.189,3.748
+XJTU,Brownian motion with drift,0.3531,0.6498,0.08399,0.2662,0.3674,1.06,2.619,1
+XJTU,"Brownian motion with drift, calibrated",0.399,0.951,0.04412,0.004885,0.3674,1.06,8.126,3.072
+XJTU,"No vibration, survival only",0.4722,0.8156,0.01057,0.1739,0.3276,1.477,5.066,1
+XJTU,"No vibration, survival only, calibrated",0.481,0.9869,0,0.01305,0.3276,1.477,8.654,1.709

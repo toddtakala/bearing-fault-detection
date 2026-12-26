@@ -1,0 +1,65 @@
+experiment,model,classes,bearings,balanced,lo,hi,healthy,inner,outer,bearings_right,race_right,ball
+"CWRU to Paderborn, machined","Boosting, lines",3,17,0.6809,0.6122,0.7622,0.6458,0.412,0.985,12,0.7602,
+"CWRU to Paderborn, machined","Boosting, lines + shape",3,17,0.3529,0.2322,0.4781,0.015,0.227,0.8167,6,0.6062,
+"CWRU to Paderborn, machined","Boosting, shape only",3,17,0.2466,0.1642,0.3163,0,0.044,0.6958,5,0.4735,
+"CWRU to Paderborn, machined","Logistic, lines",3,17,0.8073,0.7299,0.8842,0.9783,0.528,0.9157,15,0.9119,
+"CWRU to Paderborn, machined","Rule, 2-5.5 kHz",3,17,0.766,0.685,0.8562,0.9875,0.349,0.9616,13,0.9354,
+"CWRU to Paderborn, machined","Rule, strongest band",3,17,0.5842,0.4617,0.7222,1,0.2,0.5525,10,0.9216,
+"CWRU to Paderborn, real damage","Boosting, lines",3,17,0.5553,0.4519,0.66,0.6458,0.38,0.64,10,0.5732,
+"CWRU to Paderborn, real damage","Boosting, lines + shape",3,17,0.3076,0.191,0.4224,0.015,0.2133,0.6943,5,0.6658,
+"CWRU to Paderborn, real damage","Boosting, shape only",3,17,0.2384,0.1166,0.3589,0,0.1442,0.5711,3,0.5405,
+"CWRU to Paderborn, real damage","Logistic, lines",3,17,0.6704,0.5394,0.7983,0.9783,0.5658,0.467,12,0.7793,
+"CWRU to Paderborn, real damage","Rule, 2-5.5 kHz",3,17,0.6041,0.4569,0.7596,0.9875,0.4292,0.3955,10,0.7923,
+"CWRU to Paderborn, real damage","Rule, strongest band",3,17,0.6031,0.45,0.7611,1,0.4092,0.4,10,0.8998,
+CWRU: new bearings,"Boosting, lines",4,30,0.5086,0.427,0.5886,0,0.7002,0.7847,20,0.806,0.5497
+CWRU: new bearings,"Boosting, lines + shape",4,30,0.5943,0.4629,0.7306,0.3448,0.7016,0.8327,21,0.8227,0.498
+CWRU: new bearings,"Boosting, shape only",4,30,0.4644,0.3795,0.5495,0.8103,0.2844,0.4018,12,0.4641,0.3609
+CWRU: new bearings,"Logistic, lines",4,30,0.5415,0.466,0.6151,0,0.7911,0.7729,22,0.8345,0.6021
+CWRU: new bearings,"Rule, 2-5.5 kHz",4,30,0.6076,0.4465,0.7717,0.5,0.8495,0.8073,19,0.8591,0.2737
+CWRU: new bearings,"Rule, strongest band",4,30,0.6123,0.5319,0.6918,0.8793,0.7831,0.7571,19,0.9028,0.02975
+"CWRU: new load or speed, same bearings","Boosting, lines",4,30,0.7703,0.643,0.8989,0.5345,0.8766,0.8744,27,0.9421,0.7956
+"CWRU: new load or speed, same bearings","Boosting, lines + shape",4,30,0.8715,0.838,0.9005,0.7241,0.9561,0.9101,29,0.9628,0.8957
+"CWRU: new load or speed, same bearings","Boosting, shape only",4,30,0.7783,0.7299,0.8242,0.6552,0.8607,0.7694,28,0.9015,0.8277
+"CWRU: new load or speed, same bearings","Logistic, lines",4,30,0.721,0.6149,0.8296,0.5517,0.8133,0.8106,25,0.8968,0.7086
+"CWRU: new load or speed, same bearings","Rule, 2-5.5 kHz",4,30,0.6055,0.4484,0.7611,0.4828,0.8663,0.8073,19,0.8591,0.2655
+"CWRU: new load or speed, same bearings","Rule, strongest band",4,30,0.6,0.5255,0.6682,0.7414,0.8087,0.7887,19,0.9028,0.06106
+CWRU: windows shuffled,"Boosting, lines",4,30,0.8249,0.7202,0.93,0.6207,0.9076,0.914,28,0.9689,0.8571
+CWRU: windows shuffled,"Boosting, lines + shape",4,30,0.9819,0.9723,0.9905,0.9828,0.9823,0.9778,30,0.9922,0.9849
+CWRU: windows shuffled,"Boosting, shape only",4,30,0.9745,0.9649,0.9829,1,0.9802,0.9695,30,0.9872,0.9481
+CWRU: windows shuffled,"Logistic, lines",4,30,0.7654,0.6513,0.8774,0.7069,0.8176,0.8206,24,0.9074,0.7165
+CWRU: windows shuffled,"Rule, 2-5.5 kHz",4,30,0.6042,0.4446,0.7606,0.4828,0.8596,0.8073,19,0.8591,0.2674
+CWRU: windows shuffled,"Rule, strongest band",4,30,0.6149,0.5391,0.6851,0.7931,0.8077,0.7981,19,0.9028,0.06085
+Paderborn to CWRU,"Boosting, lines",3,23,0.7708,0.6838,0.8548,0.6034,0.9129,0.796,20,0.868,
+Paderborn to CWRU,"Boosting, lines + shape",3,23,0.6408,0.547,0.7325,0.1897,0.9433,0.7894,18,0.8726,
+Paderborn to CWRU,"Boosting, shape only",3,23,0.391,0.2953,0.4918,0,0.4008,0.772,13,0.6071,
+Paderborn to CWRU,"Logistic, lines",3,23,0.7373,0.6351,0.8366,0.6897,0.9471,0.5751,16,0.7788,
+Paderborn to CWRU,"Rule, 2-5.5 kHz",3,23,0.8615,0.7706,0.9416,0.9483,0.8302,0.8059,19,0.8591,
+Paderborn to CWRU,"Rule, strongest band",3,23,0.7438,0.6823,0.7963,0.4655,0.9184,0.8475,21,0.9028,
+Paderborn: machined to real damage,"Boosting, lines",3,17,0.6759,0.5551,0.8048,0.662,0.9046,0.461,12.2,0.7052,
+Paderborn: machined to real damage,"Boosting, lines + shape",3,17,0.5787,0.4277,0.7334,0.5178,0.7944,0.4238,9.9,0.6497,
+Paderborn: machined to real damage,"Boosting, shape only",3,17,0.3981,0.2606,0.5412,0.3976,0.2864,0.5104,5.8,0.4168,
+Paderborn: machined to real damage,"Boosting, unfiltered shape",3,17,0.5323,0.4354,0.6268,0.5142,0.4287,0.654,10.35,0.5737,
+Paderborn: machined to real damage,"Logistic, lines",3,17,0.7367,0.6274,0.8563,0.7613,0.9721,0.4767,13.3,0.7812,
+Paderborn: machined to real damage,"Rule, 2-5.5 kHz",3,17,0.6795,0.5535,0.8115,0.8998,0.6567,0.482,12.9,0.7923,
+Paderborn: machined to real damage,"Rule, strongest band",3,17,0.7692,0.6667,0.8746,0.8857,0.8571,0.5648,14.6,0.8998,
+Paderborn: new bearings,"Boosting, lines",3,28,0.7979,0.7109,0.8804,0.7558,0.8459,0.7918,24,0.8943,
+Paderborn: new bearings,"Boosting, lines + shape",3,28,0.6745,0.5489,0.7948,0.5292,0.7295,0.7649,21,0.8204,
+Paderborn: new bearings,"Boosting, shape only",3,28,0.4364,0.3122,0.5629,0.4867,0.415,0.4075,11,0.4766,
+Paderborn: new bearings,"Boosting, unfiltered shape",3,28,0.4688,0.3589,0.5761,0.5275,0.3845,0.4944,15,0.5204,
+Paderborn: new bearings,"Logistic, lines",3,28,0.8212,0.7329,0.8988,0.7892,0.845,0.8295,24,0.9236,
+Paderborn: new bearings,"Rule, 2-5.5 kHz",3,28,0.7528,0.6598,0.835,0.8825,0.6241,0.7518,22,0.8655,
+Paderborn: new bearings,"Rule, strongest band",3,28,0.7972,0.7156,0.8753,0.8817,0.7168,0.7932,24,0.9177,
+"Paderborn: new load or speed, same bearings","Boosting, lines",3,28,0.8612,0.8015,0.914,0.8208,0.8745,0.8882,27,0.9452,
+"Paderborn: new load or speed, same bearings","Boosting, lines + shape",3,28,0.8956,0.8439,0.9397,0.9208,0.8927,0.8731,28,0.9375,
+"Paderborn: new load or speed, same bearings","Boosting, shape only",3,28,0.8231,0.7724,0.8696,0.8658,0.8418,0.7617,28,0.8402,
+"Paderborn: new load or speed, same bearings","Boosting, unfiltered shape",3,28,0.6623,0.6062,0.716,0.7625,0.5636,0.6607,22,0.7067,
+"Paderborn: new load or speed, same bearings","Logistic, lines",3,28,0.8628,0.8028,0.9187,0.8483,0.8655,0.8745,27,0.9445,
+"Paderborn: new load or speed, same bearings","Rule, 2-5.5 kHz",3,28,0.7614,0.6732,0.8409,0.8975,0.6318,0.755,22,0.8655,
+"Paderborn: new load or speed, same bearings","Rule, strongest band",3,28,0.8062,0.7243,0.8816,0.895,0.7236,0.8,24,0.9177,
+Paderborn: windows shuffled,"Boosting, lines",3,28,0.8837,0.8312,0.9315,0.8725,0.8845,0.8941,28,0.9514,
+Paderborn: windows shuffled,"Boosting, lines + shape",3,28,0.9831,0.9749,0.9903,0.9842,0.9809,0.9841,28,0.99,
+Paderborn: windows shuffled,"Boosting, shape only",3,28,0.9736,0.9637,0.9828,0.9817,0.9705,0.9686,28,0.9814,
+Paderborn: windows shuffled,"Boosting, unfiltered shape",3,28,0.7905,0.7441,0.8344,0.9183,0.6582,0.7951,24,0.8178,
+Paderborn: windows shuffled,"Logistic, lines",3,28,0.871,0.8143,0.9235,0.8667,0.8673,0.8791,28,0.9464,
+Paderborn: windows shuffled,"Rule, 2-5.5 kHz",3,28,0.762,0.675,0.8417,0.9092,0.6236,0.7532,22,0.8655,
+Paderborn: windows shuffled,"Rule, strongest band",3,28,0.807,0.7287,0.8828,0.91,0.7168,0.7941,24,0.9177,

@@ -1,0 +1,22 @@
+ratio,case,best_every_min,cost_vs_failure,within_5pct
+3,"theory, perfect inspection",30,0.6627,15-45
+3,"simulation, perfect inspection",30,0.6626,15-45
+3,"simulation, RMS alarm errors",120,0.9362,60-300
+3,"replay, RMS alarm",90,0.7364,20-120
+3,"simulation, Confirmed alarm errors",45,0.8458,20-90
+3,"replay, Confirmed alarm",30,0.7642,20-60
+3,"replay, perfect inspection",30,0.6223,20-60
+10,"theory, perfect inspection",10,0.2847,10-15
+10,"simulation, perfect inspection",10,0.2828,10-15
+10,"simulation, RMS alarm errors",30,0.5844,20-45
+10,"replay, RMS alarm",10,0.3619,10-20
+10,"simulation, Confirmed alarm errors",10,0.4747,10-15
+10,"replay, Confirmed alarm",20,0.502,5-30
+10,"replay, perfect inspection",20,0.2515,20-20
+50,"theory, perfect inspection",5,0.1069,5-5
+50,"simulation, perfect inspection",5,0.1049,5-5
+50,"simulation, RMS alarm errors",10,0.3083,5-10
+50,"replay, RMS alarm",10,0.1722,10-10
+50,"simulation, Confirmed alarm errors",5,0.2348,2-5
+50,"replay, Confirmed alarm",5,0.3105,5-5
+50,"replay, perfect inspection",2,0.1177,2-10

@@ -1,0 +1,27 @@
+# conda env create -f environment.yml && conda activate bvib
+# Then run from the repository root with PYTHONPATH=src (or `pip install -e .`).
+name: bvib
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - pandas
+  - pyarrow
+  - python-duckdb>=1.0
+  - matplotlib
+  - scikit-learn
+  - statsmodels
+  - lifelines
+  - pywavelets
+  - libarchive   # bsdtar, which unpacks the IMS and Paderborn files
+  - 7zip         # unpacks the multi-part XJTU-SY RAR (Debian's own 7-Zip has no RAR support)
+  - jupyter
+  - nbconvert
+  - ipykernel
+  - pytest
+  - pip
+  - pip:
+    - --extra-index-url https://download.pytorch.org/whl/cpu
+    - torch==2.16.0+cpu   # CPU build; only scripts/diagnose_network.py needs it

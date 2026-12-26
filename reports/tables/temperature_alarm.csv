@@ -1,0 +1,5 @@
+version,runs,vibration_limit,warned_15_min,median_warning_min,false_per_1000,healthy_time_in_alarm_pct,changed_before_damage,failures_left,cost_pct_at_10,cost_change,cost_change_lo,cost_change_hi
+"No correction, frozen limits",11,1.291,4,8.167,2.402,20.83,8,1,60.01,0,0,0
+"No correction, limits from the other runs",11,1.778,4,7,1.238,3.342,2,5,72.43,0,0,0
+"Corrected for temperature, frozen limits",11,1.291,4,8.167,2.33,43.18,8,1,63.72,3.709,-1.25,18.27
+"Corrected for temperature, limits from the other runs",11,1.878,4,7,1.529,5.802,4,3,63.78,-8.647,-29.12,8.902

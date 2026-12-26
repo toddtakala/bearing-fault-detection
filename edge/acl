@@ -1,0 +1,11 @@
+user sender
+topic write bvib/+/raw
+
+user detector
+topic read bvib/+/raw
+topic write bvib/+/state
+topic write bvib/+/event
+topic write bvib/detector/+
+
+user watcher
+topic read bvib/#

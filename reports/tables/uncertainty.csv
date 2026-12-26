@@ -1,0 +1,5 @@
+indicator,rig,bearings,bearings_for_drift,limit,limit_if_no_drift,one_recording_sd,median_of_5_sd,baseline_error,drift_median,drift_p90,combined_sd,limit_over_random_sd,limit_over_combined_sd,seen_95pct_of_the_time
+Vibration (log RMS),XJTU,10,8,0.2551,0.09549,0.0175,0.01154,0.006934,0.1714,0.2098,0.172,22.11,1.483,0.274
+Vibration (log RMS),IMS,12,12,0.2551,0.09549,0.01117,0.007159,0.001166,0.03906,0.1746,0.03973,35.63,6.42,0.2668
+"Fault line, dB",XJTU,10,8,5.317,2.528,0.9195,0.5065,0.3644,1.338,4.3,1.476,10.5,3.601,6.15
+"Fault line, dB",IMS,12,12,5.317,2.528,0.8969,0.473,0.09368,0.1527,0.3407,0.5058,11.24,10.51,6.095

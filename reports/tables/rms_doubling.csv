@@ -1,0 +1,20 @@
+rig,bearing,life_h,warning_h,final,share_pct
+XJTU-SY,Bearing1_1,2.05,0.75,12.25,36.59
+XJTU-SY,Bearing1_2,2.683,1.733,11.46,64.6
+XJTU-SY,Bearing1_3,2.633,0.85,7.979,32.28
+XJTU-SY,Bearing1_4,2.033,0,4.701,0
+XJTU-SY,Bearing1_5,0.8667,0.2,9.491,23.08
+XJTU-SY,Bearing2_1,8.183,0.6,17.13,7.332
+XJTU-SY,Bearing2_2,2.683,1.617,15.19,60.25
+XJTU-SY,Bearing2_3,8.883,3.483,11.6,39.21
+XJTU-SY,Bearing2_4,0.7,0.1833,12.03,26.19
+XJTU-SY,Bearing2_5,5.65,2.6,7.499,46.02
+XJTU-SY,Bearing3_1,42.3,2.083,18.76,4.925
+XJTU-SY,Bearing3_2,41.6,4.783,6.268,11.5
+XJTU-SY,Bearing3_3,6.183,0.45,8.062,7.278
+XJTU-SY,Bearing3_4,25.25,1.267,7.774,5.017
+XJTU-SY,Bearing3_5,1.9,1.717,9.855,90.35
+IMS,"test 1, bearing 3 (inner)",827.6,12.21,6.256,1.475
+IMS,"test 1, bearing 4 (ball)",827.6,107.7,3.121,13.01
+IMS,"test 2, bearing 1 (outer)",163.5,46.5,6.179,28.44
+IMS,"test 3, bearing 3 (outer)",1073,24.67,11.28,2.299

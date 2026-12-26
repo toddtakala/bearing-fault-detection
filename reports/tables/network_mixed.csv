@@ -1,0 +1,7 @@
+model,bearing,healthy,inner,outer
+Network,KB23,0,0.122,0.878
+Network,KB24,0.09,0.91,0
+Network,KB27,0,0.368,0.632
+"Network, scrambled",KB23,0,0.967,0.0333
+"Network, scrambled",KB24,0.427,0.503,0.07
+"Network, scrambled",KB27,0,0.368,0.632

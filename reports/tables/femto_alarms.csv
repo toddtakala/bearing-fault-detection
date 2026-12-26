@@ -1,0 +1,137 @@
+detector,rig,bearing,fault,life_h,onset_h,limit,alarm_h,warning_h,recordings_left,false_alarms,healthy_n,healthy_in_alarm,level,changes,failures,hours_run,rms_limit,line_limit_db,warning_min,share
+Frozen,FEMTO,1_1,unknown,7.783,3.467,0.5,3.664,4.119,1483,0,1238,0,caution,1,0,3.914,1.291,5.317,247.2,0.5293
+Frozen,FEMTO,1_1,unknown,7.783,3.467,0.5,,,,0,1238,0,alarm,0,1,7.783,1.291,5.317,0,0
+Frozen,FEMTO,1_2,unknown,2.417,2.25,0.5,2.297,0.1194,43,16,800,148,caution,1,0,0.4194,1.291,5.317,7.167,0.04943
+Frozen,FEMTO,1_2,unknown,2.417,2.25,0.5,,,,0,800,0,alarm,0,1,2.417,1.291,5.317,0,0
+Frozen,FEMTO,2_1,unknown,2.528,0.02778,0.5,0.3861,2.142,771,0,0,0,caution,1,0,0.6361,1.291,5.317,128.5,0.8473
+Frozen,FEMTO,2_1,unknown,2.528,0.02778,0.5,,,,0,0,0,alarm,0,1,2.528,1.291,5.317,0,0
+Frozen,FEMTO,2_2,unknown,2.211,0.02778,0.5,0.05278,2.158,777,0,0,0,caution,1,0,0.3028,1.291,5.317,129.5,0.9761
+Frozen,FEMTO,2_2,unknown,2.211,0.02778,0.5,2.069,0.1417,51,0,0,0,alarm,0,1,2.211,1.291,5.317,8.5,0.06407
+Frozen,FEMTO,3_1,unknown,1.428,1.336,0.5,1.369,0.05833,21,0,471,0,caution,0,1,1.428,1.291,5.317,3.5,0.04086
+Frozen,FEMTO,3_1,unknown,1.428,1.336,0.5,,,,0,471,0,alarm,0,1,1.428,1.291,5.317,0,0
+Frozen,FEMTO,3_2,unknown,4.544,4.4,0.5,4.4,0.1444,52,3,1574,154,caution,1,0,0.4306,1.291,5.317,8.667,0.03178
+Frozen,FEMTO,3_2,unknown,4.544,4.4,0.5,,,,0,1574,0,alarm,0,1,4.544,1.291,5.317,0,0
+Frozen,FEMTO,1_3,unknown,6.594,3.794,0.5,3.936,2.658,957,4,1356,23,caution,1,0,0.3583,1.291,5.317,159.5,0.4031
+Frozen,FEMTO,1_3,unknown,6.594,3.794,0.5,,,,0,1356,0,alarm,0,1,6.594,1.291,5.317,0,0
+Frozen,FEMTO,1_4,unknown,3.964,2.719,0.5,3.019,0.9444,340,4,969,63,caution,1,0,0.3944,1.291,5.317,56.67,0.2383
+Frozen,FEMTO,1_4,unknown,3.964,2.719,0.5,,,,0,969,0,alarm,0,1,3.964,1.291,5.317,0,0
+Frozen,FEMTO,1_5,unknown,6.839,6.683,0.5,6.703,0.1361,49,1,2396,302,caution,1,0,0.425,1.291,5.317,8.167,0.0199
+Frozen,FEMTO,1_5,unknown,6.839,6.683,0.5,6.722,0.1167,42,0,2396,0,alarm,0,1,6.839,1.291,5.317,7,0.01706
+Frozen,FEMTO,1_6,unknown,6.797,6.683,0.5,6.717,0.08056,29,4,2396,27,caution,1,0,4.789,1.291,5.317,4.833,0.01185
+Frozen,FEMTO,1_6,unknown,6.797,6.683,0.5,,,,0,2396,0,alarm,0,1,6.797,1.291,5.317,0,0
+Frozen,FEMTO,1_7,unknown,6.272,6.056,0.5,6.058,0.2139,77,2,2170,9,caution,1,0,0.2917,1.291,5.317,12.83,0.0341
+Frozen,FEMTO,1_7,unknown,6.272,6.056,0.5,,,,0,2170,0,alarm,0,1,6.272,1.291,5.317,0,0
+Frozen,FEMTO,2_3,unknown,5.428,5.392,0.5,5.411,0.01667,6,26,1931,350,caution,1,0,0.4417,1.291,5.317,1,0.003071
+Frozen,FEMTO,2_3,unknown,5.428,5.392,0.5,,,,0,1931,0,alarm,0,1,5.428,1.291,5.317,0,0
+Frozen,FEMTO,2_4,unknown,2.083,2.053,0.5,2.053,0.03056,11,3,729,7,caution,1,0,1.3,1.291,5.317,1.833,0.01467
+Frozen,FEMTO,2_4,unknown,2.083,2.053,0.5,2.053,0.03056,11,1,729,1,alarm,0,1,2.083,1.291,5.317,1.833,0.01467
+Frozen,FEMTO,2_5,unknown,6.417,6.383,0.5,6.383,0.03333,12,1,2288,2242,caution,1,0,0.4,1.291,5.317,2,0.005195
+Frozen,FEMTO,2_5,unknown,6.417,6.383,0.5,,,,1,2288,1,alarm,1,0,3.461,1.291,5.317,0,0
+Frozen,FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,caution,0,1,1.944,1.291,5.317,1.833,0.01571
+Frozen,FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,alarm,0,1,1.944,1.291,5.317,1.833,0.01571
+Frozen,FEMTO,2_7,unknown,0.6361,0.6139,0.5,0.625,0.01111,4,0,211,0,caution,0,1,0.6361,1.291,5.317,0.6667,0.01747
+Frozen,FEMTO,2_7,unknown,0.6361,0.6139,0.5,,,,0,211,0,alarm,0,1,0.6361,1.291,5.317,0,0
+Frozen,FEMTO,3_3,unknown,1.203,0.8028,0.5,0.8556,0.3472,125,2,279,63,caution,1,0,0.4639,1.291,5.317,20.83,0.2887
+Frozen,FEMTO,3_3,unknown,1.203,0.8028,0.5,1.175,0.02778,10,0,279,0,alarm,0,1,1.203,1.291,5.317,1.667,0.02309
+Limits for the length,FEMTO,1_1,unknown,7.783,3.467,0.5,3.664,4.119,1483,0,1238,0,caution,1,0,3.914,1.338,3.143,247.2,0.5293
+Limits for the length,FEMTO,1_1,unknown,7.783,3.467,0.5,7.647,0.1361,49,0,1238,0,alarm,0,1,7.783,1.338,3.143,8.167,0.01749
+Limits for the length,FEMTO,1_2,unknown,2.417,2.25,0.5,2.297,0.1194,43,15,800,137,caution,1,0,0.4389,1.338,3.143,7.167,0.04943
+Limits for the length,FEMTO,1_2,unknown,2.417,2.25,0.5,2.361,0.05556,20,0,800,0,alarm,0,1,2.417,1.338,3.143,3.333,0.02299
+Limits for the length,FEMTO,2_1,unknown,2.528,0.02778,0.5,0.3944,2.133,768,0,0,0,caution,1,0,0.6444,1.338,3.143,128,0.844
+Limits for the length,FEMTO,2_1,unknown,2.528,0.02778,0.5,1.714,0.8139,293,0,0,0,alarm,1,0,1.964,1.338,3.143,48.83,0.322
+Limits for the length,FEMTO,2_2,unknown,2.211,0.02778,0.5,0.06111,2.15,774,0,0,0,caution,1,0,0.3111,1.338,3.143,129,0.9724
+Limits for the length,FEMTO,2_2,unknown,2.211,0.02778,0.5,2.061,0.15,54,0,0,0,alarm,0,1,2.211,1.338,3.143,9,0.06784
+Limits for the length,FEMTO,3_1,unknown,1.428,1.336,0.5,1.369,0.05833,21,0,471,0,caution,0,1,1.428,1.338,3.143,3.5,0.04086
+Limits for the length,FEMTO,3_1,unknown,1.428,1.336,0.5,1.381,0.04722,17,0,471,0,alarm,0,1,1.428,1.338,3.143,2.833,0.03307
+Limits for the length,FEMTO,3_2,unknown,4.544,4.4,0.5,4.4,0.1444,52,2,1574,91,caution,1,0,4.239,1.338,3.143,8.667,0.03178
+Limits for the length,FEMTO,3_2,unknown,4.544,4.4,0.5,,,,1,1574,2,alarm,1,0,4.306,1.338,3.143,0,0
+Limits for the length,FEMTO,1_3,unknown,6.594,3.794,0.5,3.953,2.642,951,0,1356,0,caution,1,0,4.203,1.338,3.143,158.5,0.4006
+Limits for the length,FEMTO,1_3,unknown,6.594,3.794,0.5,,,,0,1356,0,alarm,0,1,6.594,1.338,3.143,0,0
+Limits for the length,FEMTO,1_4,unknown,3.964,2.719,0.5,3.025,0.9389,338,1,969,9,caution,1,0,0.4694,1.338,3.143,56.33,0.2369
+Limits for the length,FEMTO,1_4,unknown,3.964,2.719,0.5,3.078,0.8861,319,0,969,0,alarm,1,0,3.328,1.338,3.143,53.17,0.2235
+Limits for the length,FEMTO,1_5,unknown,6.839,6.683,0.5,6.703,0.1361,49,6,2396,122,caution,1,0,0.4417,1.338,3.143,8.167,0.0199
+Limits for the length,FEMTO,1_5,unknown,6.839,6.683,0.5,6.708,0.1306,47,0,2396,0,alarm,0,1,6.839,1.338,3.143,7.833,0.01909
+Limits for the length,FEMTO,1_6,unknown,6.797,6.683,0.5,6.717,0.08056,29,2,2396,25,caution,1,0,4.789,1.338,3.143,4.833,0.01185
+Limits for the length,FEMTO,1_6,unknown,6.797,6.683,0.5,,,,0,2396,0,alarm,0,1,6.797,1.338,3.143,0,0
+Limits for the length,FEMTO,1_7,unknown,6.272,6.056,0.5,6.111,0.1611,58,1,2170,3,caution,1,0,0.2917,1.338,3.143,9.667,0.02569
+Limits for the length,FEMTO,1_7,unknown,6.272,6.056,0.5,6.139,0.1333,48,0,2170,0,alarm,0,1,6.272,1.338,3.143,8,0.02126
+Limits for the length,FEMTO,2_3,unknown,5.428,5.392,0.5,5.411,0.01667,6,25,1931,279,caution,1,0,0.4806,1.338,3.143,1,0.003071
+Limits for the length,FEMTO,2_3,unknown,5.428,5.392,0.5,,,,0,1931,0,alarm,0,1,5.428,1.338,3.143,0,0
+Limits for the length,FEMTO,2_4,unknown,2.083,2.053,0.5,2.056,0.02778,10,1,729,5,caution,1,0,1.336,1.338,3.143,1.667,0.01333
+Limits for the length,FEMTO,2_4,unknown,2.083,2.053,0.5,2.056,0.02778,10,0,729,0,alarm,0,1,2.083,1.338,3.143,1.667,0.01333
+Limits for the length,FEMTO,2_5,unknown,6.417,6.383,0.5,6.383,0.03333,12,1,2288,2230,caution,1,0,0.4389,1.338,3.143,2,0.005195
+Limits for the length,FEMTO,2_5,unknown,6.417,6.383,0.5,,,,32,2288,296,alarm,1,0,1.219,1.338,3.143,0,0
+Limits for the length,FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,caution,0,1,1.944,1.338,3.143,1.833,0.01571
+Limits for the length,FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,alarm,0,1,1.944,1.338,3.143,1.833,0.01571
+Limits for the length,FEMTO,2_7,unknown,0.6361,0.6139,0.5,0.625,0.01111,4,0,211,0,caution,0,1,0.6361,1.338,3.143,0.6667,0.01747
+Limits for the length,FEMTO,2_7,unknown,0.6361,0.6139,0.5,,,,0,211,0,alarm,0,1,0.6361,1.338,3.143,0,0
+Limits for the length,FEMTO,3_3,unknown,1.203,0.8028,0.5,0.8583,0.3444,124,1,279,47,caution,1,0,0.4667,1.338,3.143,20.67,0.2864
+Limits for the length,FEMTO,3_3,unknown,1.203,0.8028,0.5,1.147,0.05556,20,0,279,0,alarm,0,1,1.203,1.338,3.143,3.333,0.04619
+One value a minute,FEMTO,1_1,unknown,7.767,3.467,0.5,5.267,2.5,150,0,198,0,caution,1,0,5.517,1.291,5.317,150,0.3219
+One value a minute,FEMTO,1_1,unknown,7.767,3.467,0.5,,,,0,198,0,alarm,0,1,7.767,1.291,5.317,0,0
+One value a minute,FEMTO,1_2,unknown,2.4,2.233,0.5,2.333,0.06667,4,1,124,3,caution,1,0,0.6833,1.291,5.317,4,0.02778
+One value a minute,FEMTO,1_2,unknown,2.4,2.233,0.5,,,,0,124,0,alarm,0,1,2.4,1.291,5.317,0,0
+One value a minute,FEMTO,2_1,unknown,2.5,0.1667,0.5,0.4167,2.083,125,0,0,0,caution,1,0,0.6667,1.291,5.317,125,0.8333
+One value a minute,FEMTO,2_1,unknown,2.5,0.1667,0.5,,,,0,0,0,alarm,0,1,2.5,1.291,5.317,0,0
+One value a minute,FEMTO,2_2,unknown,2.183,0.1667,0.5,0.5667,1.617,97,0,0,0,caution,1,0,0.8167,1.291,5.317,97,0.7405
+One value a minute,FEMTO,2_2,unknown,2.183,0.1667,0.5,2.1,0.08333,5,0,0,0,alarm,0,1,2.183,1.291,5.317,5,0.03817
+One value a minute,FEMTO,3_1,unknown,1.4,1.333,0.5,1.4,0,0,0,70,0,caution,0,1,1.4,1.291,5.317,0,0
+One value a minute,FEMTO,3_1,unknown,1.4,1.333,0.5,,,,0,70,0,alarm,0,1,1.4,1.291,5.317,0,0
+One value a minute,FEMTO,3_2,unknown,4.517,4.383,0.5,4.433,0.08333,5,1,253,13,caution,1,0,4.267,1.291,5.317,5,0.01845
+One value a minute,FEMTO,3_2,unknown,4.517,4.383,0.5,,,,0,253,0,alarm,0,1,4.517,1.291,5.317,0,0
+One value a minute,FEMTO,1_3,unknown,6.567,3.767,0.5,4.017,2.55,153,0,216,0,caution,1,0,4.267,1.291,5.317,153,0.3883
+One value a minute,FEMTO,1_3,unknown,6.567,3.767,0.5,,,,0,216,0,alarm,0,1,6.567,1.291,5.317,0,0
+One value a minute,FEMTO,1_4,unknown,3.95,2.717,0.5,3.05,0.9,54,0,153,0,caution,1,0,3.3,1.291,5.317,54,0.2278
+One value a minute,FEMTO,1_4,unknown,3.95,2.717,0.5,,,,0,153,0,alarm,0,1,3.95,1.291,5.317,0,0
+One value a minute,FEMTO,1_5,unknown,6.817,6.683,0.5,6.733,0.08333,5,0,391,0,caution,0,1,6.817,1.291,5.317,5,0.01222
+One value a minute,FEMTO,1_5,unknown,6.817,6.683,0.5,,,,0,391,0,alarm,0,1,6.817,1.291,5.317,0,0
+One value a minute,FEMTO,1_6,unknown,6.783,6.667,0.5,6.75,0.03333,2,1,390,4,caution,1,0,4.817,1.291,5.317,2,0.004914
+One value a minute,FEMTO,1_6,unknown,6.783,6.667,0.5,,,,0,390,0,alarm,0,1,6.783,1.291,5.317,0,0
+One value a minute,FEMTO,1_7,unknown,6.25,6.05,0.5,6.167,0.08333,5,0,353,0,caution,0,1,6.25,1.291,5.317,5,0.01333
+One value a minute,FEMTO,1_7,unknown,6.25,6.05,0.5,,,,0,353,0,alarm,0,1,6.25,1.291,5.317,0,0
+One value a minute,FEMTO,2_3,unknown,5.4,5.383,0.5,,,,2,313,21,caution,1,0,1,1.291,5.317,0,0
+One value a minute,FEMTO,2_3,unknown,5.4,5.383,0.5,,,,0,313,0,alarm,0,1,5.4,1.291,5.317,0,0
+One value a minute,FEMTO,2_4,unknown,2.067,2.05,0.5,,,,0,113,0,caution,0,1,2.067,1.291,5.317,0,0
+One value a minute,FEMTO,2_4,unknown,2.067,2.05,0.5,,,,0,113,0,alarm,0,1,2.067,1.291,5.317,0,0
+One value a minute,FEMTO,2_5,unknown,6.4,6.367,0.5,,,,1,372,324,caution,1,0,0.4833,1.291,5.317,0,0
+One value a minute,FEMTO,2_5,unknown,6.4,6.367,0.5,,,,0,372,0,alarm,0,1,6.4,1.291,5.317,0,0
+One value a minute,FEMTO,2_6,unknown,1.917,1.883,0.5,,,,0,103,0,caution,0,1,1.917,1.291,5.317,0,0
+One value a minute,FEMTO,2_6,unknown,1.917,1.883,0.5,,,,0,103,0,alarm,0,1,1.917,1.291,5.317,0,0
+One value a minute,FEMTO,2_7,unknown,0.6167,0.6,0.5,,,,0,26,0,caution,0,1,0.6167,1.291,5.317,0,0
+One value a minute,FEMTO,2_7,unknown,0.6167,0.6,0.5,,,,0,26,0,alarm,0,1,0.6167,1.291,5.317,0,0
+One value a minute,FEMTO,3_3,unknown,1.183,0.8,0.5,0.8833,0.3,18,1,38,8,caution,1,0,0.5,1.291,5.317,18,0.2535
+One value a minute,FEMTO,3_3,unknown,1.183,0.8,0.5,,,,0,38,0,alarm,0,1,1.183,1.291,5.317,0,0
+Learned on FEMTO,FEMTO,1_1,unknown,7.783,3.467,0.5,3.667,4.117,1482,0,1238,0,caution,1,0,3.917,2.269,4.359,247,0.5289
+Learned on FEMTO,FEMTO,1_1,unknown,7.783,3.467,0.5,,,,0,1238,0,alarm,0,1,7.783,2.269,4.359,0,0
+Learned on FEMTO,FEMTO,1_2,unknown,2.417,2.25,0.5,2.3,0.1167,42,9,800,23,caution,1,0,0.6639,1.833,4.359,7,0.04828
+Learned on FEMTO,FEMTO,1_2,unknown,2.417,2.25,0.5,,,,0,800,0,alarm,0,1,2.417,1.833,4.359,0,0
+Learned on FEMTO,FEMTO,2_1,unknown,2.528,0.02778,0.5,0.4778,2.05,738,0,0,0,caution,1,0,0.7278,2.226,4.223,123,0.811
+Learned on FEMTO,FEMTO,2_1,unknown,2.528,0.02778,0.5,,,,0,0,0,alarm,0,1,2.528,2.226,4.223,0,0
+Learned on FEMTO,FEMTO,2_2,unknown,2.211,0.02778,0.5,0.5972,1.614,581,0,0,0,caution,1,0,0.8472,2.226,4.223,96.83,0.7299
+Learned on FEMTO,FEMTO,2_2,unknown,2.211,0.02778,0.5,2.067,0.1444,52,0,0,0,alarm,0,1,2.211,2.226,4.223,8.667,0.06533
+Learned on FEMTO,FEMTO,3_1,unknown,1.428,1.336,0.5,1.375,0.05278,19,0,471,0,caution,0,1,1.428,2.235,4.223,3.167,0.03696
+Learned on FEMTO,FEMTO,3_1,unknown,1.428,1.336,0.5,1.381,0.04722,17,0,471,0,alarm,0,1,1.428,2.235,4.223,2.833,0.03307
+Learned on FEMTO,FEMTO,3_2,unknown,4.544,4.4,0.5,4.472,0.07222,26,0,1574,0,caution,0,1,4.544,2.286,4.393,4.333,0.01589
+Learned on FEMTO,FEMTO,3_2,unknown,4.544,4.4,0.5,,,,0,1574,0,alarm,0,1,4.544,2.286,4.393,0,0
+Learned on FEMTO,FEMTO,1_3,unknown,6.594,3.794,0.5,4.689,1.906,686,0,1356,0,caution,1,0,4.939,2.269,4.359,114.3,0.289
+Learned on FEMTO,FEMTO,1_3,unknown,6.594,3.794,0.5,,,,0,1356,0,alarm,0,1,6.594,2.269,4.359,0,0
+Learned on FEMTO,FEMTO,1_4,unknown,3.964,2.719,0.5,3.028,0.9361,337,0,969,0,caution,1,0,3.278,2.263,4.359,56.17,0.2362
+Learned on FEMTO,FEMTO,1_4,unknown,3.964,2.719,0.5,3.094,0.8694,313,0,969,0,alarm,1,0,3.344,2.263,4.359,52.17,0.2193
+Learned on FEMTO,FEMTO,1_5,unknown,6.839,6.683,0.5,6.792,0.04722,17,0,2396,0,caution,0,1,6.839,2.324,4.393,2.833,0.006905
+Learned on FEMTO,FEMTO,1_5,unknown,6.839,6.683,0.5,,,,0,2396,0,alarm,0,1,6.839,2.324,4.393,0,0
+Learned on FEMTO,FEMTO,1_6,unknown,6.797,6.683,0.5,6.728,0.06944,25,0,2396,0,caution,0,1,6.797,2.324,4.393,4.167,0.01022
+Learned on FEMTO,FEMTO,1_6,unknown,6.797,6.683,0.5,,,,0,2396,0,alarm,0,1,6.797,2.324,4.393,0,0
+Learned on FEMTO,FEMTO,1_7,unknown,6.272,6.056,0.5,6.15,0.1222,44,0,2170,0,caution,0,1,6.272,2.304,4.393,7.333,0.01949
+Learned on FEMTO,FEMTO,1_7,unknown,6.272,6.056,0.5,,,,0,2170,0,alarm,0,1,6.272,2.304,4.393,0,0
+Learned on FEMTO,FEMTO,2_3,unknown,5.428,5.392,0.5,5.411,0.01667,6,15,1931,155,caution,1,0,0.9722,1.651,4.392,1,0.003071
+Learned on FEMTO,FEMTO,2_3,unknown,5.428,5.392,0.5,,,,0,1931,0,alarm,0,1,5.428,1.651,4.392,0,0
+Learned on FEMTO,FEMTO,2_4,unknown,2.083,2.053,0.5,2.069,0.01389,5,0,729,0,caution,0,1,2.083,2.249,4.223,0.8333,0.006667
+Learned on FEMTO,FEMTO,2_4,unknown,2.083,2.053,0.5,2.069,0.01389,5,0,729,0,alarm,0,1,2.083,2.249,4.223,0.8333,0.006667
+Learned on FEMTO,FEMTO,2_5,unknown,6.417,6.383,0.5,6.394,0.02222,8,2,2288,155,caution,1,0,0.7111,1.996,2.766,1.333,0.003463
+Learned on FEMTO,FEMTO,2_5,unknown,6.417,6.383,0.5,,,,0,2288,0,alarm,0,1,6.417,1.996,2.766,0,0
+Learned on FEMTO,FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,caution,0,1,1.944,2.249,4.223,1.833,0.01571
+Learned on FEMTO,FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,alarm,0,1,1.944,2.249,4.223,1.833,0.01571
+Learned on FEMTO,FEMTO,2_7,unknown,0.6361,0.6139,0.5,0.6306,0.005556,2,0,211,0,caution,0,1,0.6361,2.229,4.223,0.3333,0.008734
+Learned on FEMTO,FEMTO,2_7,unknown,0.6361,0.6139,0.5,,,,0,211,0,alarm,0,1,0.6361,2.229,4.223,0,0
+Learned on FEMTO,FEMTO,3_3,unknown,1.203,0.8028,0.5,0.9278,0.275,99,0,279,0,caution,1,0,1.178,2.232,4.223,16.5,0.2286
+Learned on FEMTO,FEMTO,3_3,unknown,1.203,0.8028,0.5,1.147,0.05556,20,0,279,0,alarm,0,1,1.203,2.232,4.223,3.333,0.04619

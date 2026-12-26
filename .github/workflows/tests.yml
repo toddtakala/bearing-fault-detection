@@ -1,0 +1,23 @@
+# Tests every change, then checks with scripts/gate.py that the detector still meets the Phase 2 targets.
+name: tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  checks:
+    name: tests and release gate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: docker build -q -f edge/Dockerfile --target checks -t bvib-checks .
+      - run: docker run --rm --cpus 2 --memory 4g bvib-checks
+  detector:
+    name: detector image at 1 CPU and 1 GB
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: docker build -q -f edge/Dockerfile --target detector-test -t bvib-detector-test .
+      - run: docker run --rm --cpus 1 --memory 1g bvib-detector-test

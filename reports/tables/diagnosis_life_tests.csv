@@ -1,0 +1,247 @@
+rig,bearing,fault,when,model,said
+XJTU,1_1,outer,RMS alarm,"Rule, 2-5.5 kHz",inner
+XJTU,1_1,outer,RMS alarm,"Rule, strongest band",outer
+XJTU,1_1,outer,RMS alarm,"Logistic, lines",outer
+XJTU,1_1,outer,RMS alarm,"Boosting, lines",outer
+XJTU,1_1,outer,RMS alarm,"Boosting, lines + shape",outer
+XJTU,1_1,outer,RMS alarm,Rise above own baseline (Phase 2),outer
+XJTU,1_1,outer,confirmed alarm,"Rule, 2-5.5 kHz",outer
+XJTU,1_1,outer,confirmed alarm,"Rule, strongest band",outer
+XJTU,1_1,outer,confirmed alarm,"Logistic, lines",outer
+XJTU,1_1,outer,confirmed alarm,"Boosting, lines",outer
+XJTU,1_1,outer,confirmed alarm,"Boosting, lines + shape",outer
+XJTU,1_1,outer,confirmed alarm,Rise above own baseline (Phase 2),outer
+XJTU,1_1,outer,end,"Rule, 2-5.5 kHz",outer
+XJTU,1_1,outer,end,"Rule, strongest band",outer
+XJTU,1_1,outer,end,"Logistic, lines",outer
+XJTU,1_1,outer,end,"Boosting, lines",outer
+XJTU,1_1,outer,end,"Boosting, lines + shape",outer
+XJTU,1_1,outer,end,Rise above own baseline (Phase 2),outer
+XJTU,1_2,outer,RMS alarm,"Rule, 2-5.5 kHz",inner
+XJTU,1_2,outer,RMS alarm,"Rule, strongest band",outer
+XJTU,1_2,outer,RMS alarm,"Logistic, lines",outer
+XJTU,1_2,outer,RMS alarm,"Boosting, lines",outer
+XJTU,1_2,outer,RMS alarm,"Boosting, lines + shape",outer
+XJTU,1_2,outer,RMS alarm,Rise above own baseline (Phase 2),inner
+XJTU,1_2,outer,confirmed alarm,"Rule, 2-5.5 kHz",outer
+XJTU,1_2,outer,confirmed alarm,"Rule, strongest band",outer
+XJTU,1_2,outer,confirmed alarm,"Logistic, lines",outer
+XJTU,1_2,outer,confirmed alarm,"Boosting, lines",outer
+XJTU,1_2,outer,confirmed alarm,"Boosting, lines + shape",outer
+XJTU,1_2,outer,confirmed alarm,Rise above own baseline (Phase 2),outer
+XJTU,1_2,outer,end,"Rule, 2-5.5 kHz",outer
+XJTU,1_2,outer,end,"Rule, strongest band",outer
+XJTU,1_2,outer,end,"Logistic, lines",outer
+XJTU,1_2,outer,end,"Boosting, lines",outer
+XJTU,1_2,outer,end,"Boosting, lines + shape",outer
+XJTU,1_2,outer,end,Rise above own baseline (Phase 2),outer
+XJTU,1_3,outer,RMS alarm,"Rule, 2-5.5 kHz",outer
+XJTU,1_3,outer,RMS alarm,"Rule, strongest band",outer
+XJTU,1_3,outer,RMS alarm,"Logistic, lines",outer
+XJTU,1_3,outer,RMS alarm,"Boosting, lines",outer
+XJTU,1_3,outer,RMS alarm,"Boosting, lines + shape",outer
+XJTU,1_3,outer,RMS alarm,Rise above own baseline (Phase 2),outer
+XJTU,1_3,outer,confirmed alarm,"Rule, 2-5.5 kHz",outer
+XJTU,1_3,outer,confirmed alarm,"Rule, strongest band",outer
+XJTU,1_3,outer,confirmed alarm,"Logistic, lines",outer
+XJTU,1_3,outer,confirmed alarm,"Boosting, lines",outer
+XJTU,1_3,outer,confirmed alarm,"Boosting, lines + shape",outer
+XJTU,1_3,outer,confirmed alarm,Rise above own baseline (Phase 2),outer
+XJTU,1_3,outer,end,"Rule, 2-5.5 kHz",outer
+XJTU,1_3,outer,end,"Rule, strongest band",outer
+XJTU,1_3,outer,end,"Logistic, lines",outer
+XJTU,1_3,outer,end,"Boosting, lines",outer
+XJTU,1_3,outer,end,"Boosting, lines + shape",outer
+XJTU,1_3,outer,end,Rise above own baseline (Phase 2),outer
+XJTU,2_1,inner,RMS alarm,"Rule, 2-5.5 kHz",outer
+XJTU,2_1,inner,RMS alarm,"Rule, strongest band",inner
+XJTU,2_1,inner,RMS alarm,"Logistic, lines",inner
+XJTU,2_1,inner,RMS alarm,"Boosting, lines",outer
+XJTU,2_1,inner,RMS alarm,"Boosting, lines + shape",outer
+XJTU,2_1,inner,RMS alarm,Rise above own baseline (Phase 2),outer
+XJTU,2_1,inner,confirmed alarm,"Rule, 2-5.5 kHz",outer
+XJTU,2_1,inner,confirmed alarm,"Rule, strongest band",inner
+XJTU,2_1,inner,confirmed alarm,"Logistic, lines",inner
+XJTU,2_1,inner,confirmed alarm,"Boosting, lines",outer
+XJTU,2_1,inner,confirmed alarm,"Boosting, lines + shape",inner
+XJTU,2_1,inner,confirmed alarm,Rise above own baseline (Phase 2),outer
+XJTU,2_1,inner,end,"Rule, 2-5.5 kHz",inner
+XJTU,2_1,inner,end,"Rule, strongest band",inner
+XJTU,2_1,inner,end,"Logistic, lines",inner
+XJTU,2_1,inner,end,"Boosting, lines",inner
+XJTU,2_1,inner,end,"Boosting, lines + shape",inner
+XJTU,2_1,inner,end,Rise above own baseline (Phase 2),inner
+XJTU,2_2,outer,RMS alarm,"Rule, 2-5.5 kHz",outer
+XJTU,2_2,outer,RMS alarm,"Rule, strongest band",outer
+XJTU,2_2,outer,RMS alarm,"Logistic, lines",outer
+XJTU,2_2,outer,RMS alarm,"Boosting, lines",outer
+XJTU,2_2,outer,RMS alarm,"Boosting, lines + shape",outer
+XJTU,2_2,outer,RMS alarm,Rise above own baseline (Phase 2),outer
+XJTU,2_2,outer,confirmed alarm,"Rule, 2-5.5 kHz",outer
+XJTU,2_2,outer,confirmed alarm,"Rule, strongest band",outer
+XJTU,2_2,outer,confirmed alarm,"Logistic, lines",outer
+XJTU,2_2,outer,confirmed alarm,"Boosting, lines",outer
+XJTU,2_2,outer,confirmed alarm,"Boosting, lines + shape",outer
+XJTU,2_2,outer,confirmed alarm,Rise above own baseline (Phase 2),outer
+XJTU,2_2,outer,end,"Rule, 2-5.5 kHz",outer
+XJTU,2_2,outer,end,"Rule, strongest band",outer
+XJTU,2_2,outer,end,"Logistic, lines",outer
+XJTU,2_2,outer,end,"Boosting, lines",outer
+XJTU,2_2,outer,end,"Boosting, lines + shape",outer
+XJTU,2_2,outer,end,Rise above own baseline (Phase 2),outer
+XJTU,2_4,outer,RMS alarm,"Rule, 2-5.5 kHz",outer
+XJTU,2_4,outer,RMS alarm,"Rule, strongest band",outer
+XJTU,2_4,outer,RMS alarm,"Logistic, lines",outer
+XJTU,2_4,outer,RMS alarm,"Boosting, lines",outer
+XJTU,2_4,outer,RMS alarm,"Boosting, lines + shape",outer
+XJTU,2_4,outer,RMS alarm,Rise above own baseline (Phase 2),outer
+XJTU,2_4,outer,confirmed alarm,"Rule, 2-5.5 kHz",outer
+XJTU,2_4,outer,confirmed alarm,"Rule, strongest band",outer
+XJTU,2_4,outer,confirmed alarm,"Logistic, lines",outer
+XJTU,2_4,outer,confirmed alarm,"Boosting, lines",outer
+XJTU,2_4,outer,confirmed alarm,"Boosting, lines + shape",outer
+XJTU,2_4,outer,confirmed alarm,Rise above own baseline (Phase 2),outer
+XJTU,2_4,outer,end,"Rule, 2-5.5 kHz",outer
+XJTU,2_4,outer,end,"Rule, strongest band",outer
+XJTU,2_4,outer,end,"Logistic, lines",outer
+XJTU,2_4,outer,end,"Boosting, lines",outer
+XJTU,2_4,outer,end,"Boosting, lines + shape",outer
+XJTU,2_4,outer,end,Rise above own baseline (Phase 2),outer
+XJTU,2_5,outer,RMS alarm,"Rule, 2-5.5 kHz",inner
+XJTU,2_5,outer,RMS alarm,"Rule, strongest band",outer
+XJTU,2_5,outer,RMS alarm,"Logistic, lines",outer
+XJTU,2_5,outer,RMS alarm,"Boosting, lines",outer
+XJTU,2_5,outer,RMS alarm,"Boosting, lines + shape",outer
+XJTU,2_5,outer,RMS alarm,Rise above own baseline (Phase 2),outer
+XJTU,2_5,outer,confirmed alarm,"Rule, 2-5.5 kHz",outer
+XJTU,2_5,outer,confirmed alarm,"Rule, strongest band",outer
+XJTU,2_5,outer,confirmed alarm,"Logistic, lines",outer
+XJTU,2_5,outer,confirmed alarm,"Boosting, lines",outer
+XJTU,2_5,outer,confirmed alarm,"Boosting, lines + shape",outer
+XJTU,2_5,outer,confirmed alarm,Rise above own baseline (Phase 2),outer
+XJTU,2_5,outer,end,"Rule, 2-5.5 kHz",outer
+XJTU,2_5,outer,end,"Rule, strongest band",outer
+XJTU,2_5,outer,end,"Logistic, lines",outer
+XJTU,2_5,outer,end,"Boosting, lines",outer
+XJTU,2_5,outer,end,"Boosting, lines + shape",outer
+XJTU,2_5,outer,end,Rise above own baseline (Phase 2),outer
+XJTU,3_1,outer,RMS alarm,"Rule, 2-5.5 kHz",outer
+XJTU,3_1,outer,RMS alarm,"Rule, strongest band",outer
+XJTU,3_1,outer,RMS alarm,"Logistic, lines",outer
+XJTU,3_1,outer,RMS alarm,"Boosting, lines",outer
+XJTU,3_1,outer,RMS alarm,"Boosting, lines + shape",outer
+XJTU,3_1,outer,RMS alarm,Rise above own baseline (Phase 2),outer
+XJTU,3_1,outer,confirmed alarm,"Rule, 2-5.5 kHz",outer
+XJTU,3_1,outer,confirmed alarm,"Rule, strongest band",outer
+XJTU,3_1,outer,confirmed alarm,"Logistic, lines",outer
+XJTU,3_1,outer,confirmed alarm,"Boosting, lines",outer
+XJTU,3_1,outer,confirmed alarm,"Boosting, lines + shape",outer
+XJTU,3_1,outer,confirmed alarm,Rise above own baseline (Phase 2),outer
+XJTU,3_1,outer,end,"Rule, 2-5.5 kHz",outer
+XJTU,3_1,outer,end,"Rule, strongest band",outer
+XJTU,3_1,outer,end,"Logistic, lines",outer
+XJTU,3_1,outer,end,"Boosting, lines",outer
+XJTU,3_1,outer,end,"Boosting, lines + shape",outer
+XJTU,3_1,outer,end,Rise above own baseline (Phase 2),outer
+XJTU,3_3,inner,RMS alarm,"Rule, 2-5.5 kHz",inner
+XJTU,3_3,inner,RMS alarm,"Rule, strongest band",inner
+XJTU,3_3,inner,RMS alarm,"Logistic, lines",inner
+XJTU,3_3,inner,RMS alarm,"Boosting, lines",inner
+XJTU,3_3,inner,RMS alarm,"Boosting, lines + shape",inner
+XJTU,3_3,inner,RMS alarm,Rise above own baseline (Phase 2),inner
+XJTU,3_3,inner,end,"Rule, 2-5.5 kHz",inner
+XJTU,3_3,inner,end,"Rule, strongest band",inner
+XJTU,3_3,inner,end,"Logistic, lines",inner
+XJTU,3_3,inner,end,"Boosting, lines",inner
+XJTU,3_3,inner,end,"Boosting, lines + shape",inner
+XJTU,3_3,inner,end,Rise above own baseline (Phase 2),outer
+XJTU,3_4,inner,RMS alarm,"Rule, 2-5.5 kHz",inner
+XJTU,3_4,inner,RMS alarm,"Rule, strongest band",inner
+XJTU,3_4,inner,RMS alarm,"Logistic, lines",inner
+XJTU,3_4,inner,RMS alarm,"Boosting, lines",inner
+XJTU,3_4,inner,RMS alarm,"Boosting, lines + shape",inner
+XJTU,3_4,inner,RMS alarm,Rise above own baseline (Phase 2),inner
+XJTU,3_4,inner,confirmed alarm,"Rule, 2-5.5 kHz",inner
+XJTU,3_4,inner,confirmed alarm,"Rule, strongest band",inner
+XJTU,3_4,inner,confirmed alarm,"Logistic, lines",inner
+XJTU,3_4,inner,confirmed alarm,"Boosting, lines",inner
+XJTU,3_4,inner,confirmed alarm,"Boosting, lines + shape",inner
+XJTU,3_4,inner,confirmed alarm,Rise above own baseline (Phase 2),inner
+XJTU,3_4,inner,end,"Rule, 2-5.5 kHz",inner
+XJTU,3_4,inner,end,"Rule, strongest band",inner
+XJTU,3_4,inner,end,"Logistic, lines",inner
+XJTU,3_4,inner,end,"Boosting, lines",inner
+XJTU,3_4,inner,end,"Boosting, lines + shape",inner
+XJTU,3_4,inner,end,Rise above own baseline (Phase 2),inner
+XJTU,3_5,outer,RMS alarm,"Rule, 2-5.5 kHz",outer
+XJTU,3_5,outer,RMS alarm,"Rule, strongest band",outer
+XJTU,3_5,outer,RMS alarm,"Logistic, lines",outer
+XJTU,3_5,outer,RMS alarm,"Boosting, lines",outer
+XJTU,3_5,outer,RMS alarm,"Boosting, lines + shape",outer
+XJTU,3_5,outer,RMS alarm,Rise above own baseline (Phase 2),outer
+XJTU,3_5,outer,confirmed alarm,"Rule, 2-5.5 kHz",outer
+XJTU,3_5,outer,confirmed alarm,"Rule, strongest band",outer
+XJTU,3_5,outer,confirmed alarm,"Logistic, lines",outer
+XJTU,3_5,outer,confirmed alarm,"Boosting, lines",outer
+XJTU,3_5,outer,confirmed alarm,"Boosting, lines + shape",outer
+XJTU,3_5,outer,confirmed alarm,Rise above own baseline (Phase 2),outer
+XJTU,3_5,outer,end,"Rule, 2-5.5 kHz",outer
+XJTU,3_5,outer,end,"Rule, strongest band",outer
+XJTU,3_5,outer,end,"Logistic, lines",outer
+XJTU,3_5,outer,end,"Boosting, lines",outer
+XJTU,3_5,outer,end,"Boosting, lines + shape",outer
+XJTU,3_5,outer,end,Rise above own baseline (Phase 2),outer
+IMS,1-3,inner,RMS alarm,"Rule, 2-5.5 kHz",inner
+IMS,1-3,inner,RMS alarm,"Rule, strongest band",inner
+IMS,1-3,inner,RMS alarm,"Logistic, lines",inner
+IMS,1-3,inner,RMS alarm,"Boosting, lines",inner
+IMS,1-3,inner,RMS alarm,"Boosting, lines + shape",inner
+IMS,1-3,inner,RMS alarm,Rise above own baseline (Phase 2),inner
+IMS,1-3,inner,confirmed alarm,"Rule, 2-5.5 kHz",inner
+IMS,1-3,inner,confirmed alarm,"Rule, strongest band",inner
+IMS,1-3,inner,confirmed alarm,"Logistic, lines",inner
+IMS,1-3,inner,confirmed alarm,"Boosting, lines",inner
+IMS,1-3,inner,confirmed alarm,"Boosting, lines + shape",inner
+IMS,1-3,inner,confirmed alarm,Rise above own baseline (Phase 2),inner
+IMS,1-3,inner,end,"Rule, 2-5.5 kHz",inner
+IMS,1-3,inner,end,"Rule, strongest band",inner
+IMS,1-3,inner,end,"Logistic, lines",inner
+IMS,1-3,inner,end,"Boosting, lines",inner
+IMS,1-3,inner,end,"Boosting, lines + shape",inner
+IMS,1-3,inner,end,Rise above own baseline (Phase 2),inner
+IMS,2-1,outer,RMS alarm,"Rule, 2-5.5 kHz",outer
+IMS,2-1,outer,RMS alarm,"Rule, strongest band",outer
+IMS,2-1,outer,RMS alarm,"Logistic, lines",outer
+IMS,2-1,outer,RMS alarm,"Boosting, lines",outer
+IMS,2-1,outer,RMS alarm,"Boosting, lines + shape",outer
+IMS,2-1,outer,RMS alarm,Rise above own baseline (Phase 2),outer
+IMS,2-1,outer,confirmed alarm,"Rule, 2-5.5 kHz",outer
+IMS,2-1,outer,confirmed alarm,"Rule, strongest band",outer
+IMS,2-1,outer,confirmed alarm,"Logistic, lines",outer
+IMS,2-1,outer,confirmed alarm,"Boosting, lines",outer
+IMS,2-1,outer,confirmed alarm,"Boosting, lines + shape",outer
+IMS,2-1,outer,confirmed alarm,Rise above own baseline (Phase 2),outer
+IMS,2-1,outer,end,"Rule, 2-5.5 kHz",outer
+IMS,2-1,outer,end,"Rule, strongest band",outer
+IMS,2-1,outer,end,"Logistic, lines",outer
+IMS,2-1,outer,end,"Boosting, lines",outer
+IMS,2-1,outer,end,"Boosting, lines + shape",outer
+IMS,2-1,outer,end,Rise above own baseline (Phase 2),outer
+IMS,3-3,outer,RMS alarm,"Rule, 2-5.5 kHz",outer
+IMS,3-3,outer,RMS alarm,"Rule, strongest band",outer
+IMS,3-3,outer,RMS alarm,"Logistic, lines",outer
+IMS,3-3,outer,RMS alarm,"Boosting, lines",outer
+IMS,3-3,outer,RMS alarm,"Boosting, lines + shape",outer
+IMS,3-3,outer,RMS alarm,Rise above own baseline (Phase 2),outer
+IMS,3-3,outer,confirmed alarm,"Rule, 2-5.5 kHz",outer
+IMS,3-3,outer,confirmed alarm,"Rule, strongest band",outer
+IMS,3-3,outer,confirmed alarm,"Logistic, lines",outer
+IMS,3-3,outer,confirmed alarm,"Boosting, lines",outer
+IMS,3-3,outer,confirmed alarm,"Boosting, lines + shape",outer
+IMS,3-3,outer,confirmed alarm,Rise above own baseline (Phase 2),outer
+IMS,3-3,outer,end,"Rule, 2-5.5 kHz",outer
+IMS,3-3,outer,end,"Rule, strongest band",outer
+IMS,3-3,outer,end,"Logistic, lines",outer
+IMS,3-3,outer,end,"Boosting, lines",outer
+IMS,3-3,outer,end,"Boosting, lines + shape",outer
+IMS,3-3,outer,end,Rise above own baseline (Phase 2),outer

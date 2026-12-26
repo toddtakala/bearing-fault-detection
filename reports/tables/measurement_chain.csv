@@ -1,0 +1,5 @@
+rig,sampling_khz,sensor,sensor_5pct_limit_hz,sensor_resonance_hz,recorder,drop_at_top_db,falls_20db_from_share_of_nyquist,power_in_alarm_band,resonance_would_fold_to_hz
+XJTU-SY,25.6,PCB 352C33,1e+04,5e+04,"DT9837, a delta-sigma recorder with built-in filters",-5.205,,0.2698,
+IMS,20.48,PCB 353B33,4000,2.2e+04,"NI DAQCard-6062E, which has no anti-aliasing filter",-1.61,,0.5331,1520
+Paderborn,64,not verified,,,not verified,0.1865,,0.4412,
+CWRU,48,not stated,,,16-channel DAT recorder,-32.06,0.9482,0.9538,

@@ -1,0 +1,7 @@
+ratio,case,best_level,best_every_min,cost_vs_failure,levels_within_10pct,minutes_within_10pct,held_out_cost,held_out_choices
+3,replay,3,20,0.568,1.5-5,20-60,0.6066,2x/30min; 3x/20min; 3x/30min
+3,theory,3,20,0.6592,1.2-5,10-60,,
+10,replay,3,10,0.2672,1.5-5,10-20,0.4357,1.2x/10min; 2x/20min; 3x/10min; 3x/20min
+10,theory,1.2,10,0.3183,1.2-1.2,5-15,,
+50,replay,3,10,0.1219,1.2-4,2-10,0.1797,1.2x/2min; 3x/10min; 4x/10min
+50,theory,1.2,5,0.1289,1.2-1.2,2-5,,

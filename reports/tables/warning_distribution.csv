@@ -1,0 +1,16 @@
+measure,what,value,lo,hi
+hours,P10,0.19,0,0.69
+hours,P25,0.508,0.2,1.49
+hours,P50,1.58,0.567,2.12
+hours,P75,2.28,1.65,4.02
+hours,P90,4.19,2.12,19.3
+share,P10,0.0598,0,0.129
+share,P25,0.071,0.0603,0.376
+share,P50,0.463,0.0728,0.55
+share,P75,0.554,0.488,0.73
+share,P90,0.742,0.547,0.904
+bearings,at least 10 min,0.867,0.637,0.976
+bearings,at least 15 min,0.867,0.637,0.976
+bearings,at least 30 min,0.733,0.489,0.903
+bearings,at least 60 min,0.667,0.423,0.858
+bearings,at least 120 min,0.333,0.142,0.577

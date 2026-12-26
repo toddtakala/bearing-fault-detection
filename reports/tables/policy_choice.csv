@@ -1,0 +1,265 @@
+lead_min,ratio,policy,on_all,held_out
+0,1.5,Run to failure,0,0
+0,1.5,Change at a fixed age,39.6,39.6; 45
+0,1.5,"RMS alarm, watched all the time",0.0002,0.0002
+0,1.5,"RMS alarm, Phase 2 setting",0.001,0.001
+0,1.5,"RMS alarm, inspection rounds","0.2 per 1,000, every 180 min","0.2 per 1,000, every 120 min; 0.2 per 1,000, every 180 min; 0.2 per 1,000, every 90 min"
+0,1.5,"Confirmed alarm, watched all the time",0.0002,0.0002
+0,1.5,"Confirmed alarm, Phase 2 setting",0.001,0.001
+0,1.5,"Confirmed alarm, inspection rounds","0.2 per 1,000, every 120 min","0.2 per 1,000, every 120 min; 0.2 per 1,000, every 600 min; 5 per 1,000, every 90 min"
+0,2.0,Run to failure,0,0
+0,2.0,Change at a fixed age,39.6,39.6
+0,2.0,"RMS alarm, watched all the time",0.0002,0.0002; 0.003
+0,2.0,"RMS alarm, Phase 2 setting",0.001,0.001
+0,2.0,"RMS alarm, inspection rounds","0.2 per 1,000, every 60 min","0.2 per 1,000, every 60 min; 0.5 per 1,000, every 60 min; 0.5 per 1,000, every 90 min"
+0,2.0,"Confirmed alarm, watched all the time",0.0002,0.0002; 0.005
+0,2.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+0,2.0,"Confirmed alarm, inspection rounds","0.2 per 1,000, every 45 min","0.2 per 1,000, every 120 min; 0.2 per 1,000, every 45 min; 0.2 per 1,000, every 60 min; 0.2 per 1,000, every 90 min; 0.5 per 1,000, every 120 min; 5 per 1,000, every 30 min"
+0,3.0,Run to failure,0,0
+0,3.0,Change at a fixed age,39.6,39.6
+0,3.0,"RMS alarm, watched all the time",0.003,0.0002; 0.003
+0,3.0,"RMS alarm, Phase 2 setting",0.001,0.001
+0,3.0,"RMS alarm, inspection rounds","0.2 per 1,000, every 30 min","0.2 per 1,000, every 30 min; 0.5 per 1,000, every 60 min; 3 per 1,000, every 20 min"
+0,3.0,"Confirmed alarm, watched all the time",0.0002,0.0002; 0.005
+0,3.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+0,3.0,"Confirmed alarm, inspection rounds","0.2 per 1,000, every 45 min","0.2 per 1,000, every 45 min; 5 per 1,000, every 20 min"
+0,5.0,Run to failure,0,0
+0,5.0,Change at a fixed age,39.6,39.6
+0,5.0,"RMS alarm, watched all the time",0.003,0.0002; 0.003
+0,5.0,"RMS alarm, Phase 2 setting",0.001,0.001
+0,5.0,"RMS alarm, inspection rounds","0.2 per 1,000, every 20 min","0.2 per 1,000, every 20 min; 0.2 per 1,000, every 30 min; 3 per 1,000, every 20 min"
+0,5.0,"Confirmed alarm, watched all the time",0.005,0.0002; 0.002; 0.005
+0,5.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+0,5.0,"Confirmed alarm, inspection rounds","5 per 1,000, every 20 min","5 per 1,000, every 20 min"
+0,7.0,Run to failure,0,0
+0,7.0,Change at a fixed age,39.6,39.6
+0,7.0,"RMS alarm, watched all the time",0.003,0.0002; 0.003
+0,7.0,"RMS alarm, Phase 2 setting",0.001,0.001
+0,7.0,"RMS alarm, inspection rounds","0.2 per 1,000, every 20 min","0.2 per 1,000, every 20 min; 3 per 1,000, every 20 min"
+0,7.0,"Confirmed alarm, watched all the time",0.005,0.002; 0.005
+0,7.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+0,7.0,"Confirmed alarm, inspection rounds","5 per 1,000, every 20 min","5 per 1,000, every 10 min; 5 per 1,000, every 20 min"
+0,10.0,Run to failure,0,0
+0,10.0,Change at a fixed age,39.6,39.6
+0,10.0,"RMS alarm, watched all the time",0.003,0.0002; 0.003
+0,10.0,"RMS alarm, Phase 2 setting",0.001,0.001
+0,10.0,"RMS alarm, inspection rounds","0.2 per 1,000, every 20 min","0.2 per 1,000, every 10 min; 0.2 per 1,000, every 20 min; 3 per 1,000, every 20 min; 5 per 1,000, every 20 min"
+0,10.0,"Confirmed alarm, watched all the time",0.005,0.002; 0.005
+0,10.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+0,10.0,"Confirmed alarm, inspection rounds","5 per 1,000, every 10 min","5 per 1,000, every 10 min; 5 per 1,000, every 15 min; 5 per 1,000, every 20 min"
+0,15.0,Run to failure,0,0
+0,15.0,Change at a fixed age,39.6,0.648; 1.81; 39.6
+0,15.0,"RMS alarm, watched all the time",0.003,0.0002; 0.003
+0,15.0,"RMS alarm, Phase 2 setting",0.001,0.001
+0,15.0,"RMS alarm, inspection rounds","3 per 1,000, every 15 min","0.2 per 1,000, every 10 min; 0.2 per 1,000, every 20 min; 3 per 1,000, every 10 min; 3 per 1,000, every 20 min; 5 per 1,000, every 20 min"
+0,15.0,"Confirmed alarm, watched all the time",0.005,0.002; 0.005
+0,15.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+0,15.0,"Confirmed alarm, inspection rounds","5 per 1,000, every 10 min","10 per 1,000, every 10 min; 5 per 1,000, every 10 min; 5 per 1,000, every 20 min"
+0,20.0,Run to failure,0,0
+0,20.0,Change at a fixed age,0.648,0.648; 0.838; 1.81
+0,20.0,"RMS alarm, watched all the time",0.003,0.0002; 0.003
+0,20.0,"RMS alarm, Phase 2 setting",0.001,0.001
+0,20.0,"RMS alarm, inspection rounds","3 per 1,000, every 10 min","0.2 per 1,000, every 10 min; 0.2 per 1,000, every 20 min; 3 per 1,000, every 10 min; 3 per 1,000, every 20 min; 5 per 1,000, every 20 min"
+0,20.0,"Confirmed alarm, watched all the time",0.005,0.002; 0.005
+0,20.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+0,20.0,"Confirmed alarm, inspection rounds","5 per 1,000, every 10 min","10 per 1,000, every 5 min; 5 per 1,000, every 10 min"
+0,30.0,Run to failure,0,0
+0,30.0,Change at a fixed age,0.648,0.648; 0.838
+0,30.0,"RMS alarm, watched all the time",0.003,0.0002; 0.003
+0,30.0,"RMS alarm, Phase 2 setting",0.001,0.001
+0,30.0,"RMS alarm, inspection rounds","5 per 1,000, every 20 min","0.2 per 1,000, every 10 min; 3 per 1,000, every 10 min; 5 per 1,000, every 20 min; 5 per 1,000, every 30 min"
+0,30.0,"Confirmed alarm, watched all the time",0.005,0.002; 0.005
+0,30.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+0,30.0,"Confirmed alarm, inspection rounds","5 per 1,000, every 10 min","10 per 1,000, every 5 min; 5 per 1,000, every 10 min; 5 per 1,000, every 5 min"
+0,50.0,Run to failure,0,0
+0,50.0,Change at a fixed age,0.648,0.648; 0.838
+0,50.0,"RMS alarm, watched all the time",0.003,0.0002; 0.003
+0,50.0,"RMS alarm, Phase 2 setting",0.001,0.001
+0,50.0,"RMS alarm, inspection rounds","5 per 1,000, every 20 min","0.2 per 1,000, every 10 min; 3 per 1,000, every 2 min; 5 per 1,000, every 20 min; 5 per 1,000, every 30 min"
+0,50.0,"Confirmed alarm, watched all the time",0.005,0.002; 0.005
+0,50.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+0,50.0,"Confirmed alarm, inspection rounds","5 per 1,000, every 5 min","10 per 1,000, every 5 min; 5 per 1,000, every 10 min; 5 per 1,000, every 5 min"
+0,100.0,Run to failure,0,0
+0,100.0,Change at a fixed age,0.648,0.648; 0.838
+0,100.0,"RMS alarm, watched all the time",0.003,0.0002; 0.003
+0,100.0,"RMS alarm, Phase 2 setting",0.001,0.001
+0,100.0,"RMS alarm, inspection rounds","5 per 1,000, every 20 min","0.2 per 1,000, every 10 min; 3 per 1,000, every 2 min; 5 per 1,000, every 20 min; 5 per 1,000, every 30 min"
+0,100.0,"Confirmed alarm, watched all the time",0.005,0.002; 0.005
+0,100.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+0,100.0,"Confirmed alarm, inspection rounds","10 per 1,000, every 5 min","10 per 1,000, every 5 min; 20 per 1,000, every 15 min; 5 per 1,000, every 10 min"
+15,1.5,Run to failure,0,0
+15,1.5,Change at a fixed age,39.6,39.6; 45
+15,1.5,"RMS alarm, watched all the time",0.0002,0.0002
+15,1.5,"RMS alarm, Phase 2 setting",0.001,0.001
+15,1.5,"RMS alarm, inspection rounds","0.2 per 1,000, every 180 min","0.2 per 1,000, every 180 min; 0.2 per 1,000, every 300 min; 0.2 per 1,000, every 90 min; 0.5 per 1,000, every 90 min"
+15,1.5,"Confirmed alarm, watched all the time",0.0002,0.0002; 0.005
+15,1.5,"Confirmed alarm, Phase 2 setting",0.001,0.001
+15,1.5,"Confirmed alarm, inspection rounds","0.2 per 1,000, every 300 min","0.2 per 1,000, every 300 min; 0.2 per 1,000, every 600 min; 5 per 1,000, every 90 min"
+15,2.0,Run to failure,0,0
+15,2.0,Change at a fixed age,39.6,39.6
+15,2.0,"RMS alarm, watched all the time",0.0002,0.0002; 0.003
+15,2.0,"RMS alarm, Phase 2 setting",0.001,0.001
+15,2.0,"RMS alarm, inspection rounds","0.5 per 1,000, every 60 min","0.2 per 1,000, every 60 min; 0.5 per 1,000, every 60 min; 0.5 per 1,000, every 90 min"
+15,2.0,"Confirmed alarm, watched all the time",0.0002,0.0002; 0.005
+15,2.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+15,2.0,"Confirmed alarm, inspection rounds","0.2 per 1,000, every 60 min","0.2 per 1,000, every 60 min; 0.2 per 1,000, every 90 min; 3 per 1,000, every 45 min"
+15,3.0,Run to failure,0,0
+15,3.0,Change at a fixed age,39.6,39.6
+15,3.0,"RMS alarm, watched all the time",0.003,0.0002; 0.003
+15,3.0,"RMS alarm, Phase 2 setting",0.001,0.001
+15,3.0,"RMS alarm, inspection rounds","0.5 per 1,000, every 60 min","0.2 per 1,000, every 30 min; 0.2 per 1,000, every 60 min; 0.5 per 1,000, every 60 min"
+15,3.0,"Confirmed alarm, watched all the time",0.005,0.0002; 0.005
+15,3.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+15,3.0,"Confirmed alarm, inspection rounds","0.2 per 1,000, every 30 min","0.2 per 1,000, every 30 min; 0.2 per 1,000, every 60 min; 5 per 1,000, every 30 min"
+15,5.0,Run to failure,0,0
+15,5.0,Change at a fixed age,39.6,39.6
+15,5.0,"RMS alarm, watched all the time",0.003,0.0002; 0.003; 0.005
+15,5.0,"RMS alarm, Phase 2 setting",0.001,0.001
+15,5.0,"RMS alarm, inspection rounds","0.2 per 1,000, every 30 min","0.2 per 1,000, every 30 min; 0.2 per 1,000, every 45 min; 0.5 per 1,000, every 60 min; 3 per 1,000, every 20 min"
+15,5.0,"Confirmed alarm, watched all the time",0.005,0.005
+15,5.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+15,5.0,"Confirmed alarm, inspection rounds","0.2 per 1,000, every 30 min","0.2 per 1,000, every 30 min; 1 per 1,000, every 30 min; 5 per 1,000, every 20 min"
+15,7.0,Run to failure,0,0
+15,7.0,Change at a fixed age,39.6,39.6
+15,7.0,"RMS alarm, watched all the time",0.003,0.0002; 0.003; 0.005
+15,7.0,"RMS alarm, Phase 2 setting",0.001,0.001
+15,7.0,"RMS alarm, inspection rounds","0.2 per 1,000, every 20 min","0.2 per 1,000, every 20 min; 0.2 per 1,000, every 30 min; 3 per 1,000, every 10 min"
+15,7.0,"Confirmed alarm, watched all the time",0.005,0.005
+15,7.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+15,7.0,"Confirmed alarm, inspection rounds","0.2 per 1,000, every 30 min","0.2 per 1,000, every 30 min; 1 per 1,000, every 30 min; 5 per 1,000, every 20 min"
+15,10.0,Run to failure,0,0
+15,10.0,Change at a fixed age,39.6,39.6
+15,10.0,"RMS alarm, watched all the time",0.003,0.0002; 0.003; 0.005
+15,10.0,"RMS alarm, Phase 2 setting",0.001,0.001
+15,10.0,"RMS alarm, inspection rounds","3 per 1,000, every 10 min","0.2 per 1,000, every 20 min; 0.2 per 1,000, every 30 min; 3 per 1,000, every 10 min; 5 per 1,000, every 10 min"
+15,10.0,"Confirmed alarm, watched all the time",0.005,0.005
+15,10.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+15,10.0,"Confirmed alarm, inspection rounds","5 per 1,000, every 20 min","0.2 per 1,000, every 20 min; 0.2 per 1,000, every 30 min; 1 per 1,000, every 20 min; 5 per 1,000, every 10 min; 5 per 1,000, every 20 min"
+15,15.0,Run to failure,0,0
+15,15.0,Change at a fixed age,39.6,0.648; 1.81; 39.6
+15,15.0,"RMS alarm, watched all the time",0.005,0.003; 0.005
+15,15.0,"RMS alarm, Phase 2 setting",0.001,0.001
+15,15.0,"RMS alarm, inspection rounds","3 per 1,000, every 10 min","0.2 per 1,000, every 20 min; 0.5 per 1,000, every 15 min; 3 per 1,000, every 10 min; 5 per 1,000, every 5 min"
+15,15.0,"Confirmed alarm, watched all the time",0.005,0.005
+15,15.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+15,15.0,"Confirmed alarm, inspection rounds","5 per 1,000, every 10 min","0.2 per 1,000, every 20 min; 1 per 1,000, every 20 min; 20 per 1,000, every 5 min; 5 per 1,000, every 10 min; 5 per 1,000, every 15 min"
+15,20.0,Run to failure,0,0
+15,20.0,Change at a fixed age,0.648,0.648; 0.838; 1.81
+15,20.0,"RMS alarm, watched all the time",0.005,0.003; 0.005
+15,20.0,"RMS alarm, Phase 2 setting",0.001,0.001
+15,20.0,"RMS alarm, inspection rounds","5 per 1,000, every 5 min","0.5 per 1,000, every 15 min; 10 per 1,000, every 15 min; 3 per 1,000, every 10 min; 5 per 1,000, every 5 min"
+15,20.0,"Confirmed alarm, watched all the time",0.005,0.005
+15,20.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+15,20.0,"Confirmed alarm, inspection rounds","5 per 1,000, every 10 min","0.2 per 1,000, every 20 min; 1 per 1,000, every 20 min; 20 per 1,000, every 5 min; 5 per 1,000, every 10 min"
+15,30.0,Run to failure,0,0
+15,30.0,Change at a fixed age,0.648,0.648; 0.838
+15,30.0,"RMS alarm, watched all the time",0.005,0.005
+15,30.0,"RMS alarm, Phase 2 setting",0.001,0.001
+15,30.0,"RMS alarm, inspection rounds","5 per 1,000, every 5 min","10 per 1,000, every 15 min; 3 per 1,000, every 10 min; 5 per 1,000, every 15 min; 5 per 1,000, every 5 min"
+15,30.0,"Confirmed alarm, watched all the time",0.005,0.005; 0.02
+15,30.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+15,30.0,"Confirmed alarm, inspection rounds","20 per 1,000, every 5 min","20 per 1,000, every 5 min; 5 per 1,000, every 10 min; 5 per 1,000, every 2 min"
+15,50.0,Run to failure,0,0
+15,50.0,Change at a fixed age,0.648,0.648; 0.838
+15,50.0,"RMS alarm, watched all the time",0.005,0.005
+15,50.0,"RMS alarm, Phase 2 setting",0.001,0.001
+15,50.0,"RMS alarm, inspection rounds","5 per 1,000, every 5 min","10 per 1,000, every 15 min; 5 per 1,000, every 15 min; 5 per 1,000, every 5 min"
+15,50.0,"Confirmed alarm, watched all the time",0.005,0.005; 0.02
+15,50.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+15,50.0,"Confirmed alarm, inspection rounds","20 per 1,000, every 5 min","20 per 1,000, every 5 min; 5 per 1,000, every 2 min"
+15,100.0,Run to failure,0,0
+15,100.0,Change at a fixed age,0.648,0.648; 0.838
+15,100.0,"RMS alarm, watched all the time",0.005,0.005
+15,100.0,"RMS alarm, Phase 2 setting",0.001,0.001
+15,100.0,"RMS alarm, inspection rounds","5 per 1,000, every 5 min","10 per 1,000, every 15 min; 5 per 1,000, every 15 min; 5 per 1,000, every 5 min"
+15,100.0,"Confirmed alarm, watched all the time",0.02,0.005; 0.02
+15,100.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+15,100.0,"Confirmed alarm, inspection rounds","20 per 1,000, every 5 min","20 per 1,000, every 5 min; 5 per 1,000, every 2 min"
+60,1.5,Run to failure,0,0
+60,1.5,Change at a fixed age,39.6,39.6; 45
+60,1.5,"RMS alarm, watched all the time",0.0005,0.0002; 0.0005
+60,1.5,"RMS alarm, Phase 2 setting",0.001,0.001
+60,1.5,"RMS alarm, inspection rounds","0.5 per 1,000, every 300 min","0.2 per 1,000, every 300 min; 0.2 per 1,000, every 60 min; 0.5 per 1,000, every 300 min; 0.5 per 1,000, every 60 min"
+60,1.5,"Confirmed alarm, watched all the time",0.0002,0.0002
+60,1.5,"Confirmed alarm, Phase 2 setting",0.001,0.001
+60,1.5,"Confirmed alarm, inspection rounds","0.2 per 1,000, every 300 min","0.2 per 1,000, every 300 min; 0.2 per 1,000, every 600 min; 0.5 per 1,000, every 300 min; 1 per 1,000, every 45 min"
+60,2.0,Run to failure,0,0
+60,2.0,Change at a fixed age,39.6,39.6
+60,2.0,"RMS alarm, watched all the time",0.0005,0.0002; 0.0005
+60,2.0,"RMS alarm, Phase 2 setting",0.001,0.001
+60,2.0,"RMS alarm, inspection rounds","0.2 per 1,000, every 60 min","0.2 per 1,000, every 60 min; 0.5 per 1,000, every 60 min; 3 per 1,000, every 45 min"
+60,2.0,"Confirmed alarm, watched all the time",0.0002,0.0002
+60,2.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+60,2.0,"Confirmed alarm, inspection rounds","0.2 per 1,000, every 45 min","0.2 per 1,000, every 45 min; 1 per 1,000, every 45 min"
+60,3.0,Run to failure,0,0
+60,3.0,Change at a fixed age,39.6,39.6
+60,3.0,"RMS alarm, watched all the time",0.0005,0.0002; 0.0005
+60,3.0,"RMS alarm, Phase 2 setting",0.001,0.001
+60,3.0,"RMS alarm, inspection rounds","0.5 per 1,000, every 30 min","0.2 per 1,000, every 45 min; 0.5 per 1,000, every 30 min; 0.5 per 1,000, every 45 min; 0.5 per 1,000, every 60 min; 3 per 1,000, every 45 min"
+60,3.0,"Confirmed alarm, watched all the time",0.0002,0.0002
+60,3.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+60,3.0,"Confirmed alarm, inspection rounds","0.2 per 1,000, every 30 min","0.2 per 1,000, every 30 min; 0.2 per 1,000, every 45 min; 1 per 1,000, every 45 min"
+60,5.0,Run to failure,0,0
+60,5.0,Change at a fixed age,39.6,39.6
+60,5.0,"RMS alarm, watched all the time",0.0005,0.0002; 0.0005
+60,5.0,"RMS alarm, Phase 2 setting",0.001,0.001
+60,5.0,"RMS alarm, inspection rounds","0.5 per 1,000, every 30 min","0.5 per 1,000, every 30 min; 3 per 1,000, every 30 min"
+60,5.0,"Confirmed alarm, watched all the time",0.0002,0.0002
+60,5.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+60,5.0,"Confirmed alarm, inspection rounds","0.2 per 1,000, every 30 min","0.2 per 1,000, every 30 min; 1 per 1,000, every 45 min; 2 per 1,000, every 20 min"
+60,7.0,Run to failure,0,0
+60,7.0,Change at a fixed age,39.6,39.6
+60,7.0,"RMS alarm, watched all the time",0.0005,0.0002; 0.0005
+60,7.0,"RMS alarm, Phase 2 setting",0.001,0.001
+60,7.0,"RMS alarm, inspection rounds","0.5 per 1,000, every 30 min","0.5 per 1,000, every 20 min; 0.5 per 1,000, every 30 min; 3 per 1,000, every 30 min"
+60,7.0,"Confirmed alarm, watched all the time",0.0002,0.0002
+60,7.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+60,7.0,"Confirmed alarm, inspection rounds","0.2 per 1,000, every 30 min","0.2 per 1,000, every 30 min; 1 per 1,000, every 45 min; 2 per 1,000, every 20 min"
+60,10.0,Run to failure,0,0
+60,10.0,Change at a fixed age,39.6,39.6
+60,10.0,"RMS alarm, watched all the time",0.0005,0.0002; 0.0005
+60,10.0,"RMS alarm, Phase 2 setting",0.001,0.001
+60,10.0,"RMS alarm, inspection rounds","0.5 per 1,000, every 20 min","0.2 per 1,000, every 20 min; 0.5 per 1,000, every 20 min; 0.5 per 1,000, every 30 min; 3 per 1,000, every 30 min"
+60,10.0,"Confirmed alarm, watched all the time",0.0002,0.0002
+60,10.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+60,10.0,"Confirmed alarm, inspection rounds","0.2 per 1,000, every 30 min","0.2 per 1,000, every 20 min; 0.2 per 1,000, every 30 min; 1 per 1,000, every 20 min; 2 per 1,000, every 20 min"
+60,15.0,Run to failure,0,0
+60,15.0,Change at a fixed age,39.6,0.648; 1.81; 39.6
+60,15.0,"RMS alarm, watched all the time",0.0005,0.0002; 0.0005
+60,15.0,"RMS alarm, Phase 2 setting",0.001,0.001
+60,15.0,"RMS alarm, inspection rounds","0.5 per 1,000, every 20 min","0.2 per 1,000, every 20 min; 0.5 per 1,000, every 20 min; 0.5 per 1,000, every 30 min; 3 per 1,000, every 30 min"
+60,15.0,"Confirmed alarm, watched all the time",0.0002,0.0002
+60,15.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+60,15.0,"Confirmed alarm, inspection rounds","1 per 1,000, every 20 min","0.2 per 1,000, every 20 min; 0.2 per 1,000, every 30 min; 1 per 1,000, every 20 min; 2 per 1,000, every 20 min"
+60,20.0,Run to failure,0,0
+60,20.0,Change at a fixed age,0.648,0.648; 0.838; 1.81
+60,20.0,"RMS alarm, watched all the time",0.0005,0.0002; 0.0005
+60,20.0,"RMS alarm, Phase 2 setting",0.001,0.001
+60,20.0,"RMS alarm, inspection rounds","0.5 per 1,000, every 20 min","0.2 per 1,000, every 20 min; 0.5 per 1,000, every 20 min; 0.5 per 1,000, every 30 min; 3 per 1,000, every 30 min"
+60,20.0,"Confirmed alarm, watched all the time",0.0002,0.0002
+60,20.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+60,20.0,"Confirmed alarm, inspection rounds","1 per 1,000, every 20 min","0.2 per 1,000, every 20 min; 0.2 per 1,000, every 30 min; 1 per 1,000, every 20 min; 2 per 1,000, every 20 min"
+60,30.0,Run to failure,0,0
+60,30.0,Change at a fixed age,0.648,0.648; 0.838
+60,30.0,"RMS alarm, watched all the time",0.0005,0.0002; 0.0005
+60,30.0,"RMS alarm, Phase 2 setting",0.001,0.001
+60,30.0,"RMS alarm, inspection rounds","0.5 per 1,000, every 20 min","0.2 per 1,000, every 20 min; 0.5 per 1,000, every 20 min; 0.5 per 1,000, every 30 min; 3 per 1,000, every 30 min"
+60,30.0,"Confirmed alarm, watched all the time",0.0002,0.0002
+60,30.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+60,30.0,"Confirmed alarm, inspection rounds","1 per 1,000, every 20 min","0.2 per 1,000, every 20 min; 0.2 per 1,000, every 30 min; 1 per 1,000, every 20 min; 2 per 1,000, every 20 min"
+60,50.0,Run to failure,0,0
+60,50.0,Change at a fixed age,0.648,0.648; 0.838
+60,50.0,"RMS alarm, watched all the time",0.0005,0.0002; 0.0005
+60,50.0,"RMS alarm, Phase 2 setting",0.001,0.001
+60,50.0,"RMS alarm, inspection rounds","0.5 per 1,000, every 20 min","0.2 per 1,000, every 20 min; 0.5 per 1,000, every 20 min; 0.5 per 1,000, every 30 min; 2 per 1,000, every 20 min"
+60,50.0,"Confirmed alarm, watched all the time",0.0002,0.0002
+60,50.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+60,50.0,"Confirmed alarm, inspection rounds","1 per 1,000, every 20 min","0.2 per 1,000, every 20 min; 0.2 per 1,000, every 5 min; 1 per 1,000, every 20 min; 2 per 1,000, every 20 min"
+60,100.0,Run to failure,0,0
+60,100.0,Change at a fixed age,0.648,0.648; 0.838
+60,100.0,"RMS alarm, watched all the time",0.0005,0.0002; 0.0005
+60,100.0,"RMS alarm, Phase 2 setting",0.001,0.001
+60,100.0,"RMS alarm, inspection rounds","0.5 per 1,000, every 20 min","0.2 per 1,000, every 20 min; 0.5 per 1,000, every 20 min; 0.5 per 1,000, every 30 min; 2 per 1,000, every 20 min"
+60,100.0,"Confirmed alarm, watched all the time",0.0002,0.0002
+60,100.0,"Confirmed alarm, Phase 2 setting",0.001,0.001
+60,100.0,"Confirmed alarm, inspection rounds","1 per 1,000, every 20 min","0.2 per 1,000, every 20 min; 0.2 per 1,000, every 5 min; 1 per 1,000, every 20 min; 2 per 1,000, every 20 min"

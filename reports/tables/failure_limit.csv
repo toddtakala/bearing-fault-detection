@@ -1,0 +1,13 @@
+case,limit,longest_every_min,failures_at_10_min
+"theory, perfect inspection",0.1,16,0.06809
+"theory, perfect inspection",0.2,42,0.06809
+"theory, perfect inspection",0.3,74,0.06809
+"replay, perfect inspection",0.1,26,0.05
+"replay, perfect inspection",0.2,62,0.05
+"replay, perfect inspection",0.3,106,0.05
+"replay, RMS alarm",0.1,16,0.06667
+"replay, RMS alarm",0.2,42,0.06667
+"replay, RMS alarm",0.3,92,0.06667
+"replay, both",0.1,,0.2417
+"replay, both",0.2,6,0.2417
+"replay, both",0.3,30,0.2417

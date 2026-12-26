@@ -1,0 +1,5 @@
+origin,feature,auc,healthy_median,damaged_median
+machined,sk,0.829,3.889,6.829
+machined,line,0.672,4.963,5.595
+real,sk,0.816,3.889,7.082
+real,line,0.700,4.963,5.659

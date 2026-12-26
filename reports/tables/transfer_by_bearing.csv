@@ -1,0 +1,1145 @@
+detector,rig,bearing,fault,life_h,onset_h,limit,alarm_h,warning_h,recordings_left,false_alarms,healthy_n,healthy_in_alarm,level,changes,failures,hours_run,failed,warning_min
+Limits from XJTU-SY (published),XJTU,1_1,outer,2.05,0.9667,0.5,1,1.05,63,1,47,4,caution,1,0,0.8833,1,63
+Limits from XJTU-SY (published),XJTU,1_1,outer,2.05,0.9667,0.5,1.317,0.7333,44,0,47,0,alarm,1,0,1.567,1,44
+Limits from XJTU-SY (published),XJTU,1_2,outer,2.683,0.1833,0.5,0.5667,2.117,127,0,0,0,caution,1,0,0.8167,1,127
+Limits from XJTU-SY (published),XJTU,1_2,outer,2.683,0.1833,0.5,0.9833,1.7,102,0,0,0,alarm,1,0,1.233,1,102
+Limits from XJTU-SY (published),XJTU,1_3,outer,2.633,1.2,0.5,1.233,1.4,84,0,61,0,caution,1,0,1.483,1,84
+Limits from XJTU-SY (published),XJTU,1_3,outer,2.633,1.2,0.5,1.3,1.333,80,0,61,0,alarm,1,0,1.55,1,80
+Limits from XJTU-SY (published),XJTU,1_4,cage,2.033,2.017,0.5,,,,0,110,0,caution,0,1,2.033,1,0
+Limits from XJTU-SY (published),XJTU,1_4,cage,2.033,2.017,0.5,,,,0,110,0,alarm,0,1,2.033,1,0
+Limits from XJTU-SY (published),XJTU,1_5,inner+outer,0.8667,0.5167,0.5,0.6167,0.25,15,0,20,0,caution,0,1,0.8667,1,15
+Limits from XJTU-SY (published),XJTU,1_5,inner+outer,0.8667,0.5167,0.5,0.7333,0.1333,8,0,20,0,alarm,0,1,0.8667,1,8
+Limits from XJTU-SY (published),XJTU,2_1,inner,8.183,7.417,0.5,7.617,0.5667,34,0,434,0,caution,1,0,7.867,1,34
+Limits from XJTU-SY (published),XJTU,2_1,inner,8.183,7.417,0.5,7.65,0.5333,32,0,434,0,alarm,1,0,7.9,1,32
+Limits from XJTU-SY (published),XJTU,2_2,outer,2.683,0.3667,0.5,0.8833,1.8,108,0,11,0,caution,1,0,1.133,1,108
+Limits from XJTU-SY (published),XJTU,2_2,outer,2.683,0.3667,0.5,0.9333,1.75,105,0,11,0,alarm,1,0,1.183,1,105
+Limits from XJTU-SY (published),XJTU,2_3,cage,8.883,3.733,0.5,4,4.883,293,2,213,3,caution,1,0,3.583,1,293
+Limits from XJTU-SY (published),XJTU,2_3,cage,8.883,3.733,0.5,4,4.883,293,2,213,3,alarm,1,0,3.583,1,293
+Limits from XJTU-SY (published),XJTU,2_4,outer,0.7,0.4333,0.5,0.55,0.15,9,0,15,0,caution,0,1,0.7,1,9
+Limits from XJTU-SY (published),XJTU,2_4,outer,0.7,0.4333,0.5,0.6333,0.06667,4,0,15,0,alarm,0,1,0.7,1,4
+Limits from XJTU-SY (published),XJTU,2_5,outer,5.65,1.8,0.5,2.5,3.15,189,0,97,0,caution,1,0,2.75,1,189
+Limits from XJTU-SY (published),XJTU,2_5,outer,5.65,1.8,0.5,3.217,2.433,146,0,97,0,alarm,1,0,3.467,1,146
+Limits from XJTU-SY (published),XJTU,3_1,outer,42.3,39.48,0.5,39.85,2.45,147,0,2358,0,caution,1,0,40.1,1,147
+Limits from XJTU-SY (published),XJTU,3_1,outer,42.3,39.48,0.5,39.85,2.45,147,0,2358,0,alarm,1,0,40.1,1,147
+Limits from XJTU-SY (published),XJTU,3_2,several,41.6,22.18,0.5,22.33,19.27,1156,12,1320,226,caution,1,0,1.533,1,1156
+Limits from XJTU-SY (published),XJTU,3_2,several,41.6,22.18,0.5,22.37,19.23,1154,4,1320,39,alarm,1,0,17.37,1,1154
+Limits from XJTU-SY (published),XJTU,3_3,inner,6.183,5.533,0.5,5.733,0.45,27,0,321,0,caution,1,0,5.983,1,27
+Limits from XJTU-SY (published),XJTU,3_3,inner,6.183,5.533,0.5,,,,0,321,0,alarm,0,1,6.183,1,0
+Limits from XJTU-SY (published),XJTU,3_4,inner,25.25,23.32,0.5,23.67,1.583,95,0,1388,0,caution,1,0,23.92,1,95
+Limits from XJTU-SY (published),XJTU,3_4,inner,25.25,23.32,0.5,23.67,1.583,95,0,1388,0,alarm,1,0,23.92,1,95
+Limits from XJTU-SY (published),XJTU,3_5,outer,1.9,0.1833,0.5,0.1833,1.717,103,0,0,0,caution,1,0,0.4333,1,103
+Limits from XJTU-SY (published),XJTU,3_5,outer,1.9,0.1833,0.5,0.1833,1.717,103,0,0,0,alarm,1,0,0.4333,1,103
+Limits from XJTU-SY (published),IMS,1-1,,827.6,599.9,0.5,,,,1,1040,28,caution,1,0,286.3,0,0
+Limits from XJTU-SY (published),IMS,1-1,,827.6,599.9,0.5,,,,0,1040,0,alarm,0,0,827.6,0,0
+Limits from XJTU-SY (published),IMS,1-2,,827.6,599.9,0.5,,,,0,1040,0,caution,1,0,815.9,0,0
+Limits from XJTU-SY (published),IMS,1-2,,827.6,599.9,0.5,,,,0,1040,0,alarm,1,0,816.3,0,0
+Limits from XJTU-SY (published),IMS,1-3,inner,827.6,800.2,0.5,800.2,27.37,59,1,1952,256,caution,1,0,747.8,1,1642
+Limits from XJTU-SY (published),IMS,1-3,inner,827.6,800.2,0.5,816.2,11.37,27,0,1952,0,alarm,1,0,816.4,1,682.4
+Limits from XJTU-SY (published),IMS,1-4,ball,827.6,599.9,0.5,622.4,205.1,917,3,1040,37,caution,1,0,233.3,1,1.231e+04
+Limits from XJTU-SY (published),IMS,1-4,ball,827.6,599.9,0.5,815,12.54,34,0,1040,0,alarm,1,0,815.3,1,752.4
+Limits from XJTU-SY (published),IMS,2-1,outer,163.5,87,0.5,108.2,55.33,332,0,378,0,caution,1,0,108.4,1,3320
+Limits from XJTU-SY (published),IMS,2-1,outer,163.5,87,0.5,108.2,55.33,332,0,378,0,alarm,1,0,108.4,1,3320
+Limits from XJTU-SY (published),IMS,2-2,,163.5,87,0.5,,,,0,378,0,caution,1,0,153.8,0,0
+Limits from XJTU-SY (published),IMS,2-2,,163.5,87,0.5,,,,0,378,0,alarm,1,0,155.8,0,0
+Limits from XJTU-SY (published),IMS,2-3,,163.5,87,0.5,,,,0,378,0,caution,1,0,154.6,0,0
+Limits from XJTU-SY (published),IMS,2-3,,163.5,87,0.5,,,,0,378,0,alarm,1,0,162.6,0,0
+Limits from XJTU-SY (published),IMS,2-4,,163.5,87,0.5,,,,0,378,0,caution,1,0,152.9,0,0
+Limits from XJTU-SY (published),IMS,2-4,,163.5,87,0.5,,,,0,378,0,alarm,1,0,152.9,0,0
+Limits from XJTU-SY (published),IMS,3-1,,1073,1035,0.5,,,,0,5952,0,caution,1,0,1060,0,0
+Limits from XJTU-SY (published),IMS,3-1,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1060,0,0
+Limits from XJTU-SY (published),IMS,3-2,,1073,1035,0.5,,,,0,5952,0,caution,1,0,1053,0,0
+Limits from XJTU-SY (published),IMS,3-2,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1053,0,0
+Limits from XJTU-SY (published),IMS,3-3,outer,1073,1035,0.5,1044,28.67,172,0,5952,0,caution,1,0,1045,1,1720
+Limits from XJTU-SY (published),IMS,3-3,outer,1073,1035,0.5,1044,28.67,172,0,5952,0,alarm,1,0,1045,1,1720
+Limits from XJTU-SY (published),IMS,3-4,,1073,1035,0.5,,,,1,5952,5,caution,1,0,400.3,0,0
+Limits from XJTU-SY (published),IMS,3-4,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1047,0,0
+Limits from XJTU-SY (published),FEMTO,1_1,unknown,7.783,3.467,0.5,3.664,4.119,1483,0,1238,0,caution,1,0,3.914,1,247.2
+Limits from XJTU-SY (published),FEMTO,1_1,unknown,7.783,3.467,0.5,,,,0,1238,0,alarm,0,1,7.783,1,0
+Limits from XJTU-SY (published),FEMTO,1_2,unknown,2.417,2.25,0.5,2.297,0.1194,43,16,800,148,caution,1,0,0.4194,1,7.167
+Limits from XJTU-SY (published),FEMTO,1_2,unknown,2.417,2.25,0.5,,,,0,800,0,alarm,0,1,2.417,1,0
+Limits from XJTU-SY (published),FEMTO,2_1,unknown,2.528,0.02778,0.5,0.3861,2.142,771,0,0,0,caution,1,0,0.6361,1,128.5
+Limits from XJTU-SY (published),FEMTO,2_1,unknown,2.528,0.02778,0.5,,,,0,0,0,alarm,0,1,2.528,1,0
+Limits from XJTU-SY (published),FEMTO,2_2,unknown,2.211,0.02778,0.5,0.05278,2.158,777,0,0,0,caution,1,0,0.3028,1,129.5
+Limits from XJTU-SY (published),FEMTO,2_2,unknown,2.211,0.02778,0.5,2.069,0.1417,51,0,0,0,alarm,0,1,2.211,1,8.5
+Limits from XJTU-SY (published),FEMTO,3_1,unknown,1.428,1.336,0.5,1.369,0.05833,21,0,471,0,caution,0,1,1.428,1,3.5
+Limits from XJTU-SY (published),FEMTO,3_1,unknown,1.428,1.336,0.5,,,,0,471,0,alarm,0,1,1.428,1,0
+Limits from XJTU-SY (published),FEMTO,3_2,unknown,4.544,4.4,0.5,4.4,0.1444,52,3,1574,154,caution,1,0,0.4306,1,8.667
+Limits from XJTU-SY (published),FEMTO,3_2,unknown,4.544,4.4,0.5,,,,0,1574,0,alarm,0,1,4.544,1,0
+Limits from XJTU-SY (published),FEMTO,1_3,unknown,6.594,3.794,0.5,3.936,2.658,957,4,1356,23,caution,1,0,0.3583,1,159.5
+Limits from XJTU-SY (published),FEMTO,1_3,unknown,6.594,3.794,0.5,,,,0,1356,0,alarm,0,1,6.594,1,0
+Limits from XJTU-SY (published),FEMTO,1_4,unknown,3.964,2.719,0.5,3.019,0.9444,340,4,969,63,caution,1,0,0.3944,1,56.67
+Limits from XJTU-SY (published),FEMTO,1_4,unknown,3.964,2.719,0.5,,,,0,969,0,alarm,0,1,3.964,1,0
+Limits from XJTU-SY (published),FEMTO,1_5,unknown,6.839,6.683,0.5,6.703,0.1361,49,1,2396,302,caution,1,0,0.425,1,8.167
+Limits from XJTU-SY (published),FEMTO,1_5,unknown,6.839,6.683,0.5,6.722,0.1167,42,0,2396,0,alarm,0,1,6.839,1,7
+Limits from XJTU-SY (published),FEMTO,1_6,unknown,6.797,6.683,0.5,6.717,0.08056,29,4,2396,27,caution,1,0,4.789,1,4.833
+Limits from XJTU-SY (published),FEMTO,1_6,unknown,6.797,6.683,0.5,,,,0,2396,0,alarm,0,1,6.797,1,0
+Limits from XJTU-SY (published),FEMTO,1_7,unknown,6.272,6.056,0.5,6.058,0.2139,77,2,2170,9,caution,1,0,0.2917,1,12.83
+Limits from XJTU-SY (published),FEMTO,1_7,unknown,6.272,6.056,0.5,,,,0,2170,0,alarm,0,1,6.272,1,0
+Limits from XJTU-SY (published),FEMTO,2_3,unknown,5.428,5.392,0.5,5.411,0.01667,6,26,1931,350,caution,1,0,0.4417,1,1
+Limits from XJTU-SY (published),FEMTO,2_3,unknown,5.428,5.392,0.5,,,,0,1931,0,alarm,0,1,5.428,1,0
+Limits from XJTU-SY (published),FEMTO,2_4,unknown,2.083,2.053,0.5,2.053,0.03056,11,3,729,7,caution,1,0,1.3,1,1.833
+Limits from XJTU-SY (published),FEMTO,2_4,unknown,2.083,2.053,0.5,2.053,0.03056,11,1,729,1,alarm,0,1,2.083,1,1.833
+Limits from XJTU-SY (published),FEMTO,2_5,unknown,6.417,6.383,0.5,6.383,0.03333,12,1,2288,2242,caution,1,0,0.4,1,2
+Limits from XJTU-SY (published),FEMTO,2_5,unknown,6.417,6.383,0.5,,,,1,2288,1,alarm,1,0,3.461,1,0
+Limits from XJTU-SY (published),FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,caution,0,1,1.944,1,1.833
+Limits from XJTU-SY (published),FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,alarm,0,1,1.944,1,1.833
+Limits from XJTU-SY (published),FEMTO,2_7,unknown,0.6361,0.6139,0.5,0.625,0.01111,4,0,211,0,caution,0,1,0.6361,1,0.6667
+Limits from XJTU-SY (published),FEMTO,2_7,unknown,0.6361,0.6139,0.5,,,,0,211,0,alarm,0,1,0.6361,1,0
+Limits from XJTU-SY (published),FEMTO,3_3,unknown,1.203,0.8028,0.5,0.8556,0.3472,125,2,279,63,caution,1,0,0.4639,1,20.83
+Limits from XJTU-SY (published),FEMTO,3_3,unknown,1.203,0.8028,0.5,1.175,0.02778,10,0,279,0,alarm,0,1,1.203,1,1.667
+Limits from IMS,XJTU,1_1,outer,2.05,0.9667,0.5,0.9667,1.083,65,1,47,46,caution,1,0,0.45,1,65
+Limits from IMS,XJTU,1_1,outer,2.05,0.9667,0.5,1.2,0.85,51,0,47,0,alarm,1,0,1.45,1,51
+Limits from IMS,XJTU,1_2,outer,2.683,0.1833,0.5,0.5667,2.117,127,0,0,0,caution,1,0,0.8167,1,127
+Limits from IMS,XJTU,1_2,outer,2.683,0.1833,0.5,0.75,1.933,116,0,0,0,alarm,1,0,1,1,116
+Limits from IMS,XJTU,1_3,outer,2.633,1.2,0.5,1.2,1.433,86,2,61,12,caution,1,0,0.8,1,86
+Limits from IMS,XJTU,1_3,outer,2.633,1.2,0.5,1.25,1.383,83,0,61,0,alarm,1,0,1.5,1,83
+Limits from IMS,XJTU,1_4,cage,2.033,2.017,0.5,2.017,0.01667,1,1,110,38,caution,1,0,1.633,1,1
+Limits from IMS,XJTU,1_4,cage,2.033,2.017,0.5,,,,0,110,0,alarm,0,1,2.033,1,0
+Limits from IMS,XJTU,1_5,inner+outer,0.8667,0.5167,0.5,0.55,0.3167,19,0,20,0,caution,1,0,0.8,1,19
+Limits from IMS,XJTU,1_5,inner+outer,0.8667,0.5167,0.5,0.5833,0.2833,17,0,20,0,alarm,1,0,0.8333,1,17
+Limits from IMS,XJTU,2_1,inner,8.183,7.417,0.5,7.583,0.6,36,0,434,0,caution,1,0,7.833,1,36
+Limits from IMS,XJTU,2_1,inner,8.183,7.417,0.5,7.583,0.6,36,0,434,0,alarm,1,0,7.833,1,36
+Limits from IMS,XJTU,2_2,outer,2.683,0.3667,0.5,0.8167,1.867,112,0,11,0,caution,1,0,1.067,1,112
+Limits from IMS,XJTU,2_2,outer,2.683,0.3667,0.5,0.8667,1.817,109,0,11,0,alarm,1,0,1.117,1,109
+Limits from IMS,XJTU,2_3,cage,8.883,3.733,0.5,3.733,5.15,309,2,213,113,caution,1,0,1.867,1,309
+Limits from IMS,XJTU,2_3,cage,8.883,3.733,0.5,3.733,5.15,309,3,213,97,alarm,1,0,1.867,1,309
+Limits from IMS,XJTU,2_4,outer,0.7,0.4333,0.5,0.4333,0.2667,16,1,15,14,caution,1,0,0.45,1,16
+Limits from IMS,XJTU,2_4,outer,0.7,0.4333,0.5,0.5333,0.1667,10,1,15,2,alarm,1,0,0.45,1,10
+Limits from IMS,XJTU,2_5,outer,5.65,1.8,0.5,2.067,3.583,215,0,97,0,caution,1,0,2.317,1,215
+Limits from IMS,XJTU,2_5,outer,5.65,1.8,0.5,2.067,3.583,215,0,97,0,alarm,1,0,2.317,1,215
+Limits from IMS,XJTU,3_1,outer,42.3,39.48,0.5,39.48,2.817,169,6,2358,47,caution,1,0,0.65,1,169
+Limits from IMS,XJTU,3_1,outer,42.3,39.48,0.5,39.5,2.8,168,1,2358,6,alarm,1,0,39.45,1,168
+Limits from IMS,XJTU,3_2,several,41.6,22.18,0.5,22.18,19.42,1165,10,1320,964,caution,1,0,0.4667,1,1165
+Limits from IMS,XJTU,3_2,several,41.6,22.18,0.5,22.18,19.42,1165,30,1320,569,alarm,1,0,0.5667,1,1165
+Limits from IMS,XJTU,3_3,inner,6.183,5.533,0.5,5.733,0.45,27,1,321,34,caution,1,0,0.4833,1,27
+Limits from IMS,XJTU,3_3,inner,6.183,5.533,0.5,5.733,0.45,27,0,321,0,alarm,1,0,5.983,1,27
+Limits from IMS,XJTU,3_4,inner,25.25,23.32,0.5,23.33,1.917,115,5,1388,97,caution,1,0,17.02,1,115
+Limits from IMS,XJTU,3_4,inner,25.25,23.32,0.5,23.67,1.583,95,0,1388,0,alarm,1,0,23.92,1,95
+Limits from IMS,XJTU,3_5,outer,1.9,0.1833,0.5,0.1833,1.717,103,0,0,0,caution,1,0,0.4333,1,103
+Limits from IMS,XJTU,3_5,outer,1.9,0.1833,0.5,0.1833,1.717,103,0,0,0,alarm,1,0,0.4333,1,103
+Limits from IMS,IMS,1-1,,827.6,599.9,0.5,,,,1,1040,1026,caution,1,0,171.1,0,0
+Limits from IMS,IMS,1-1,,827.6,599.9,0.5,,,,2,1040,5,alarm,1,0,568,0,0
+Limits from IMS,IMS,1-2,,827.6,599.9,0.5,,,,4,1040,190,caution,1,0,172,0,0
+Limits from IMS,IMS,1-2,,827.6,599.9,0.5,,,,0,1040,0,alarm,1,0,794.4,0,0
+Limits from IMS,IMS,1-3,inner,827.6,800.2,0.5,800.2,27.37,59,1,1952,1938,caution,1,0,171.1,1,1642
+Limits from IMS,IMS,1-3,inner,827.6,800.2,0.5,800.2,27.37,59,3,1952,79,alarm,1,0,419.3,1,1642
+Limits from IMS,IMS,1-4,ball,827.6,599.9,0.5,599.9,227.7,971,1,1040,1026,caution,1,0,171.1,1,1.366e+04
+Limits from IMS,IMS,1-4,ball,827.6,599.9,0.5,599.9,227.7,971,19,1040,121,alarm,1,0,178.8,1,1.366e+04
+Limits from IMS,IMS,2-1,outer,163.5,87,0.5,102,61.5,369,0,378,0,caution,1,0,102.2,1,3690
+Limits from IMS,IMS,2-1,outer,163.5,87,0.5,102,61.5,369,0,378,0,alarm,1,0,102.2,1,3690
+Limits from IMS,IMS,2-2,,163.5,87,0.5,,,,0,378,0,caution,1,0,151.4,0,0
+Limits from IMS,IMS,2-2,,163.5,87,0.5,,,,0,378,0,alarm,1,0,151.4,0,0
+Limits from IMS,IMS,2-3,,163.5,87,0.5,,,,0,378,0,caution,1,0,153.6,0,0
+Limits from IMS,IMS,2-3,,163.5,87,0.5,,,,0,378,0,alarm,1,0,161.2,0,0
+Limits from IMS,IMS,2-4,,163.5,87,0.5,,,,0,378,0,caution,1,0,147.4,0,0
+Limits from IMS,IMS,2-4,,163.5,87,0.5,,,,0,378,0,alarm,1,0,147.4,0,0
+Limits from IMS,IMS,3-1,,1073,1035,0.5,,,,0,5952,0,caution,1,0,1060,0,0
+Limits from IMS,IMS,3-1,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1060,0,0
+Limits from IMS,IMS,3-2,,1073,1035,0.5,,,,0,5952,0,caution,1,0,1049,0,0
+Limits from IMS,IMS,3-2,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1049,0,0
+Limits from IMS,IMS,3-3,outer,1073,1035,0.5,1036,37.5,225,1,5952,18,caution,1,0,1032,1,2250
+Limits from IMS,IMS,3-3,outer,1073,1035,0.5,1036,37.5,225,1,5952,18,alarm,1,0,1032,1,2250
+Limits from IMS,IMS,3-4,,1073,1035,0.5,,,,1,5952,10,caution,1,0,400.3,0,0
+Limits from IMS,IMS,3-4,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1047,0,0
+Limits from IMS,FEMTO,1_1,unknown,7.783,3.467,0.5,3.664,4.119,1483,3,1238,188,caution,1,0,0.2917,1,247.2
+Limits from IMS,FEMTO,1_1,unknown,7.783,3.467,0.5,4.269,3.514,1265,4,1238,9,alarm,1,0,0.3278,1,210.8
+Limits from IMS,FEMTO,1_2,unknown,2.417,2.25,0.5,2.292,0.125,45,10,800,419,caution,1,0,0.2917,1,7.5
+Limits from IMS,FEMTO,1_2,unknown,2.417,2.25,0.5,2.292,0.125,45,7,800,21,alarm,1,0,0.4944,1,7.5
+Limits from IMS,FEMTO,2_1,unknown,2.528,0.02778,0.5,0.09444,2.433,876,0,0,0,caution,1,0,0.3444,1,146
+Limits from IMS,FEMTO,2_1,unknown,2.528,0.02778,0.5,0.09444,2.433,876,0,0,0,alarm,1,0,0.3444,1,146
+Limits from IMS,FEMTO,2_2,unknown,2.211,0.02778,0.5,0.02778,2.183,786,0,0,0,caution,1,0,0.2778,1,131
+Limits from IMS,FEMTO,2_2,unknown,2.211,0.02778,0.5,0.08611,2.125,765,0,0,0,alarm,1,0,0.3361,1,127.5
+Limits from IMS,FEMTO,3_1,unknown,1.428,1.336,0.5,1.358,0.06944,25,4,471,315,caution,1,0,0.2944,1,4.167
+Limits from IMS,FEMTO,3_1,unknown,1.428,1.336,0.5,1.358,0.06944,25,2,471,5,alarm,1,0,0.3056,1,4.167
+Limits from IMS,FEMTO,3_2,unknown,4.544,4.4,0.5,4.4,0.1444,52,10,1574,1274,caution,1,0,0.2778,1,8.667
+Limits from IMS,FEMTO,3_2,unknown,4.544,4.4,0.5,4.508,0.03611,13,5,1574,19,alarm,1,0,0.3361,1,2.167
+Limits from IMS,FEMTO,1_3,unknown,6.594,3.794,0.5,3.794,2.8,1008,12,1356,1014,caution,1,0,0.2833,1,168
+Limits from IMS,FEMTO,1_3,unknown,6.594,3.794,0.5,4.036,2.558,921,2,1356,4,alarm,1,0,0.875,1,153.5
+Limits from IMS,FEMTO,1_4,unknown,3.964,2.719,0.5,3.003,0.9611,346,3,969,690,caution,1,0,0.2833,1,57.67
+Limits from IMS,FEMTO,1_4,unknown,3.964,2.719,0.5,3.006,0.9583,345,9,969,15,alarm,1,0,0.3028,1,57.5
+Limits from IMS,FEMTO,1_5,unknown,6.839,6.683,0.5,6.683,0.1556,56,11,2396,1999,caution,1,0,0.2861,1,9.333
+Limits from IMS,FEMTO,1_5,unknown,6.839,6.683,0.5,6.692,0.1472,53,9,2396,15,alarm,1,0,0.8111,1,8.833
+Limits from IMS,FEMTO,1_6,unknown,6.797,6.683,0.5,6.708,0.08889,32,7,2396,183,caution,1,0,0.3417,1,5.333
+Limits from IMS,FEMTO,1_6,unknown,6.797,6.683,0.5,6.733,0.06389,23,5,2396,20,alarm,1,0,0.3417,1,3.833
+Limits from IMS,FEMTO,1_7,unknown,6.272,6.056,0.5,6.056,0.2167,78,2,2170,1393,caution,1,0,0.2778,1,13
+Limits from IMS,FEMTO,1_7,unknown,6.272,6.056,0.5,6.114,0.1583,57,16,2170,36,alarm,1,0,0.3361,1,9.5
+Limits from IMS,FEMTO,2_3,unknown,5.428,5.392,0.5,5.392,0.03611,13,3,1931,1574,caution,1,0,0.2778,1,2.167
+Limits from IMS,FEMTO,2_3,unknown,5.428,5.392,0.5,,,,34,1931,142,alarm,1,0,0.4,1,0
+Limits from IMS,FEMTO,2_4,unknown,2.083,2.053,0.5,2.053,0.03056,11,3,729,654,caution,1,0,0.2833,1,1.833
+Limits from IMS,FEMTO,2_4,unknown,2.083,2.053,0.5,2.053,0.03056,11,3,729,10,alarm,1,0,0.6417,1,1.833
+Limits from IMS,FEMTO,2_5,unknown,6.417,6.383,0.5,6.383,0.03333,12,1,2288,2288,caution,1,0,0.2778,1,2
+Limits from IMS,FEMTO,2_5,unknown,6.417,6.383,0.5,6.383,0.03333,12,24,2288,1183,alarm,1,0,0.3111,1,2
+Limits from IMS,FEMTO,2_6,unknown,1.944,1.892,0.5,1.9,0.04444,16,3,671,78,caution,1,0,0.35,1,2.667
+Limits from IMS,FEMTO,2_6,unknown,1.944,1.892,0.5,1.9,0.04444,16,2,671,4,alarm,1,0,0.3583,1,2.667
+Limits from IMS,FEMTO,2_7,unknown,0.6361,0.6139,0.5,0.6194,0.01667,6,1,211,2,caution,0,1,0.6361,1,1
+Limits from IMS,FEMTO,2_7,unknown,0.6361,0.6139,0.5,,,,0,211,0,alarm,0,1,0.6361,1,0
+Limits from IMS,FEMTO,3_3,unknown,1.203,0.8028,0.5,0.8028,0.4,144,2,279,259,caution,1,0,0.2778,1,24
+Limits from IMS,FEMTO,3_3,unknown,1.203,0.8028,0.5,0.8167,0.3861,139,3,279,5,alarm,1,0,0.4444,1,23.17
+Limits from FEMTO,XJTU,1_1,outer,2.05,0.9667,0.5,1.35,0.7,42,0,47,0,caution,1,0,1.6,1,42
+Limits from FEMTO,XJTU,1_1,outer,2.05,0.9667,0.5,1.35,0.7,42,0,47,0,alarm,1,0,1.6,1,42
+Limits from FEMTO,XJTU,1_2,outer,2.683,0.1833,0.5,0.9667,1.717,103,0,0,0,caution,1,0,1.217,1,103
+Limits from FEMTO,XJTU,1_2,outer,2.683,0.1833,0.5,0.9833,1.7,102,0,0,0,alarm,1,0,1.233,1,102
+Limits from FEMTO,XJTU,1_3,outer,2.633,1.2,0.5,1.8,0.8333,50,0,61,0,caution,1,0,2.05,1,50
+Limits from FEMTO,XJTU,1_3,outer,2.633,1.2,0.5,1.8,0.8333,50,0,61,0,alarm,1,0,2.05,1,50
+Limits from FEMTO,XJTU,1_4,cage,2.033,2.017,0.5,,,,0,110,0,caution,0,1,2.033,1,0
+Limits from FEMTO,XJTU,1_4,cage,2.033,2.017,0.5,,,,0,110,0,alarm,0,1,2.033,1,0
+Limits from FEMTO,XJTU,1_5,inner+outer,0.8667,0.5167,0.5,0.6333,0.2333,14,0,20,0,caution,0,1,0.8667,1,14
+Limits from FEMTO,XJTU,1_5,inner+outer,0.8667,0.5167,0.5,0.7167,0.15,9,0,20,0,alarm,0,1,0.8667,1,9
+Limits from FEMTO,XJTU,2_1,inner,8.183,7.417,0.5,7.617,0.5667,34,0,434,0,caution,1,0,7.867,1,34
+Limits from FEMTO,XJTU,2_1,inner,8.183,7.417,0.5,7.633,0.55,33,0,434,0,alarm,1,0,7.883,1,33
+Limits from FEMTO,XJTU,2_2,outer,2.683,0.3667,0.5,1.067,1.617,97,0,11,0,caution,1,0,1.317,1,97
+Limits from FEMTO,XJTU,2_2,outer,2.683,0.3667,0.5,1.067,1.617,97,0,11,0,alarm,1,0,1.317,1,97
+Limits from FEMTO,XJTU,2_3,cage,8.883,3.733,0.5,5.467,3.417,205,0,213,0,caution,1,0,5.717,1,205
+Limits from FEMTO,XJTU,2_3,cage,8.883,3.733,0.5,5.467,3.417,205,0,213,0,alarm,1,0,5.717,1,205
+Limits from FEMTO,XJTU,2_4,outer,0.7,0.4333,0.5,0.55,0.15,9,0,15,0,caution,0,1,0.7,1,9
+Limits from FEMTO,XJTU,2_4,outer,0.7,0.4333,0.5,0.6333,0.06667,4,0,15,0,alarm,0,1,0.7,1,4
+Limits from FEMTO,XJTU,2_5,outer,5.65,1.8,0.5,3.1,2.55,153,0,97,0,caution,1,0,3.35,1,153
+Limits from FEMTO,XJTU,2_5,outer,5.65,1.8,0.5,3.217,2.433,146,0,97,0,alarm,1,0,3.467,1,146
+Limits from FEMTO,XJTU,3_1,outer,42.3,39.48,0.5,40.35,1.95,117,0,2358,0,caution,1,0,40.6,1,117
+Limits from FEMTO,XJTU,3_1,outer,42.3,39.48,0.5,40.35,1.95,117,0,2358,0,alarm,1,0,40.6,1,117
+Limits from FEMTO,XJTU,3_2,several,41.6,22.18,0.5,36.85,4.75,285,0,1320,0,caution,1,0,37.1,1,285
+Limits from FEMTO,XJTU,3_2,several,41.6,22.18,0.5,36.85,4.75,285,0,1320,0,alarm,1,0,37.1,1,285
+Limits from FEMTO,XJTU,3_3,inner,6.183,5.533,0.5,5.767,0.4167,25,0,321,0,caution,1,0,6.017,1,25
+Limits from FEMTO,XJTU,3_3,inner,6.183,5.533,0.5,5.767,0.4167,25,0,321,0,alarm,1,0,6.017,1,25
+Limits from FEMTO,XJTU,3_4,inner,25.25,23.32,0.5,24.02,1.233,74,0,1388,0,caution,1,0,24.27,1,74
+Limits from FEMTO,XJTU,3_4,inner,25.25,23.32,0.5,24.02,1.233,74,0,1388,0,alarm,1,0,24.27,1,74
+Limits from FEMTO,XJTU,3_5,outer,1.9,0.1833,0.5,0.2167,1.683,101,0,0,0,caution,1,0,0.4667,1,101
+Limits from FEMTO,XJTU,3_5,outer,1.9,0.1833,0.5,0.2167,1.683,101,0,0,0,alarm,1,0,0.4667,1,101
+Limits from FEMTO,IMS,1-1,,827.6,599.9,0.5,,,,0,1040,0,caution,0,0,827.6,0,0
+Limits from FEMTO,IMS,1-1,,827.6,599.9,0.5,,,,0,1040,0,alarm,0,0,827.6,0,0
+Limits from FEMTO,IMS,1-2,,827.6,599.9,0.5,,,,0,1040,0,caution,0,0,827.6,0,0
+Limits from FEMTO,IMS,1-2,,827.6,599.9,0.5,,,,0,1040,0,alarm,0,0,827.6,0,0
+Limits from FEMTO,IMS,1-3,inner,827.6,800.2,0.5,816.5,11.04,25,0,1952,0,caution,1,0,816.8,1,662.4
+Limits from FEMTO,IMS,1-3,inner,827.6,800.2,0.5,816.5,11.04,25,0,1952,0,alarm,1,0,816.8,1,662.4
+Limits from FEMTO,IMS,1-4,ball,827.6,599.9,0.5,730,97.55,433,0,1040,0,caution,1,0,730.3,1,5853
+Limits from FEMTO,IMS,1-4,ball,827.6,599.9,0.5,814.9,12.71,35,0,1040,0,alarm,1,0,815.1,1,762.4
+Limits from FEMTO,IMS,2-1,outer,163.5,87,0.5,141.8,21.67,130,0,378,0,caution,1,0,142.1,1,1300
+Limits from FEMTO,IMS,2-1,outer,163.5,87,0.5,141.8,21.67,130,0,378,0,alarm,1,0,142.1,1,1300
+Limits from FEMTO,IMS,2-2,,163.5,87,0.5,,,,0,378,0,caution,0,0,163.5,0,0
+Limits from FEMTO,IMS,2-2,,163.5,87,0.5,,,,0,378,0,alarm,0,0,163.5,0,0
+Limits from FEMTO,IMS,2-3,,163.5,87,0.5,,,,0,378,0,caution,0,0,163.5,0,0
+Limits from FEMTO,IMS,2-3,,163.5,87,0.5,,,,0,378,0,alarm,0,0,163.5,0,0
+Limits from FEMTO,IMS,2-4,,163.5,87,0.5,,,,0,378,0,caution,1,0,162.2,0,0
+Limits from FEMTO,IMS,2-4,,163.5,87,0.5,,,,0,378,0,alarm,1,0,162.2,0,0
+Limits from FEMTO,IMS,3-1,,1073,1035,0.5,,,,0,5952,0,caution,0,0,1073,0,0
+Limits from FEMTO,IMS,3-1,,1073,1035,0.5,,,,0,5952,0,alarm,0,0,1073,0,0
+Limits from FEMTO,IMS,3-2,,1073,1035,0.5,,,,0,5952,0,caution,1,0,1071,0,0
+Limits from FEMTO,IMS,3-2,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1071,0,0
+Limits from FEMTO,IMS,3-3,outer,1073,1035,0.5,1052,21.33,128,0,5952,0,caution,1,0,1052,1,1280
+Limits from FEMTO,IMS,3-3,outer,1073,1035,0.5,1052,21.33,128,0,5952,0,alarm,1,0,1052,1,1280
+Limits from FEMTO,IMS,3-4,,1073,1035,0.5,,,,0,5952,0,caution,1,0,1064,0,0
+Limits from FEMTO,IMS,3-4,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1064,0,0
+Limits from FEMTO,FEMTO,1_1,unknown,7.783,3.467,0.5,3.667,4.117,1482,0,1238,0,caution,1,0,3.917,1,247
+Limits from FEMTO,FEMTO,1_1,unknown,7.783,3.467,0.5,,,,0,1238,0,alarm,0,1,7.783,1,0
+Limits from FEMTO,FEMTO,1_2,unknown,2.417,2.25,0.5,2.3,0.1167,42,9,800,23,caution,1,0,0.6639,1,7
+Limits from FEMTO,FEMTO,1_2,unknown,2.417,2.25,0.5,,,,0,800,0,alarm,0,1,2.417,1,0
+Limits from FEMTO,FEMTO,2_1,unknown,2.528,0.02778,0.5,0.4778,2.05,738,0,0,0,caution,1,0,0.7278,1,123
+Limits from FEMTO,FEMTO,2_1,unknown,2.528,0.02778,0.5,,,,0,0,0,alarm,0,1,2.528,1,0
+Limits from FEMTO,FEMTO,2_2,unknown,2.211,0.02778,0.5,0.5972,1.614,581,0,0,0,caution,1,0,0.8472,1,96.83
+Limits from FEMTO,FEMTO,2_2,unknown,2.211,0.02778,0.5,2.067,0.1444,52,0,0,0,alarm,0,1,2.211,1,8.667
+Limits from FEMTO,FEMTO,3_1,unknown,1.428,1.336,0.5,1.375,0.05278,19,0,471,0,caution,0,1,1.428,1,3.167
+Limits from FEMTO,FEMTO,3_1,unknown,1.428,1.336,0.5,,,,0,471,0,alarm,0,1,1.428,1,0
+Limits from FEMTO,FEMTO,3_2,unknown,4.544,4.4,0.5,4.472,0.07222,26,0,1574,0,caution,0,1,4.544,1,4.333
+Limits from FEMTO,FEMTO,3_2,unknown,4.544,4.4,0.5,,,,0,1574,0,alarm,0,1,4.544,1,0
+Limits from FEMTO,FEMTO,1_3,unknown,6.594,3.794,0.5,4.689,1.906,686,0,1356,0,caution,1,0,4.939,1,114.3
+Limits from FEMTO,FEMTO,1_3,unknown,6.594,3.794,0.5,,,,0,1356,0,alarm,0,1,6.594,1,0
+Limits from FEMTO,FEMTO,1_4,unknown,3.964,2.719,0.5,3.028,0.9361,337,0,969,0,caution,1,0,3.278,1,56.17
+Limits from FEMTO,FEMTO,1_4,unknown,3.964,2.719,0.5,3.094,0.8694,313,0,969,0,alarm,1,0,3.344,1,52.17
+Limits from FEMTO,FEMTO,1_5,unknown,6.839,6.683,0.5,6.792,0.04722,17,0,2396,0,caution,0,1,6.839,1,2.833
+Limits from FEMTO,FEMTO,1_5,unknown,6.839,6.683,0.5,,,,0,2396,0,alarm,0,1,6.839,1,0
+Limits from FEMTO,FEMTO,1_6,unknown,6.797,6.683,0.5,6.728,0.06944,25,0,2396,0,caution,0,1,6.797,1,4.167
+Limits from FEMTO,FEMTO,1_6,unknown,6.797,6.683,0.5,,,,0,2396,0,alarm,0,1,6.797,1,0
+Limits from FEMTO,FEMTO,1_7,unknown,6.272,6.056,0.5,6.15,0.1222,44,0,2170,0,caution,0,1,6.272,1,7.333
+Limits from FEMTO,FEMTO,1_7,unknown,6.272,6.056,0.5,,,,0,2170,0,alarm,0,1,6.272,1,0
+Limits from FEMTO,FEMTO,2_3,unknown,5.428,5.392,0.5,5.411,0.01667,6,15,1931,155,caution,1,0,0.9722,1,1
+Limits from FEMTO,FEMTO,2_3,unknown,5.428,5.392,0.5,,,,0,1931,0,alarm,0,1,5.428,1,0
+Limits from FEMTO,FEMTO,2_4,unknown,2.083,2.053,0.5,2.069,0.01389,5,0,729,0,caution,0,1,2.083,1,0.8333
+Limits from FEMTO,FEMTO,2_4,unknown,2.083,2.053,0.5,2.069,0.01389,5,0,729,0,alarm,0,1,2.083,1,0.8333
+Limits from FEMTO,FEMTO,2_5,unknown,6.417,6.383,0.5,6.394,0.02222,8,2,2288,155,caution,1,0,0.7111,1,1.333
+Limits from FEMTO,FEMTO,2_5,unknown,6.417,6.383,0.5,,,,0,2288,0,alarm,0,1,6.417,1,0
+Limits from FEMTO,FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,caution,0,1,1.944,1,1.833
+Limits from FEMTO,FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,alarm,0,1,1.944,1,1.833
+Limits from FEMTO,FEMTO,2_7,unknown,0.6361,0.6139,0.5,0.6306,0.005556,2,0,211,0,caution,0,1,0.6361,1,0.3333
+Limits from FEMTO,FEMTO,2_7,unknown,0.6361,0.6139,0.5,,,,0,211,0,alarm,0,1,0.6361,1,0
+Limits from FEMTO,FEMTO,3_3,unknown,1.203,0.8028,0.5,0.9278,0.275,99,0,279,0,caution,1,0,1.178,1,16.5
+Limits from FEMTO,FEMTO,3_3,unknown,1.203,0.8028,0.5,1.147,0.05556,20,0,279,0,alarm,0,1,1.203,1,3.333
+Limits from the other two rigs,XJTU,1_1,outer,2.05,0.9667,0.5,1.317,0.7333,44,0,47,0,caution,1,0,1.567,1,44
+Limits from the other two rigs,XJTU,1_1,outer,2.05,0.9667,0.5,1.317,0.7333,44,0,47,0,alarm,1,0,1.567,1,44
+Limits from the other two rigs,XJTU,1_2,outer,2.683,0.1833,0.5,0.8,1.883,113,0,0,0,caution,1,0,1.05,1,113
+Limits from the other two rigs,XJTU,1_2,outer,2.683,0.1833,0.5,0.9667,1.717,103,0,0,0,alarm,1,0,1.217,1,103
+Limits from the other two rigs,XJTU,1_3,outer,2.633,1.2,0.5,1.617,1.017,61,0,61,0,caution,1,0,1.867,1,61
+Limits from the other two rigs,XJTU,1_3,outer,2.633,1.2,0.5,1.733,0.9,54,0,61,0,alarm,1,0,1.983,1,54
+Limits from the other two rigs,XJTU,1_4,cage,2.033,2.017,0.5,,,,0,110,0,caution,0,1,2.033,1,0
+Limits from the other two rigs,XJTU,1_4,cage,2.033,2.017,0.5,,,,0,110,0,alarm,0,1,2.033,1,0
+Limits from the other two rigs,XJTU,1_5,inner+outer,0.8667,0.5167,0.5,0.6333,0.2333,14,0,20,0,caution,0,1,0.8667,1,14
+Limits from the other two rigs,XJTU,1_5,inner+outer,0.8667,0.5167,0.5,0.7,0.1667,10,0,20,0,alarm,0,1,0.8667,1,10
+Limits from the other two rigs,XJTU,2_1,inner,8.183,7.417,0.5,7.617,0.5667,34,0,434,0,caution,1,0,7.867,1,34
+Limits from the other two rigs,XJTU,2_1,inner,8.183,7.417,0.5,7.617,0.5667,34,0,434,0,alarm,1,0,7.867,1,34
+Limits from the other two rigs,XJTU,2_2,outer,2.683,0.3667,0.5,0.9333,1.75,105,0,11,0,caution,1,0,1.183,1,105
+Limits from the other two rigs,XJTU,2_2,outer,2.683,0.3667,0.5,0.9333,1.75,105,0,11,0,alarm,1,0,1.183,1,105
+Limits from the other two rigs,XJTU,2_3,cage,8.883,3.733,0.5,5.3,3.583,215,0,213,0,caution,1,0,5.55,1,215
+Limits from the other two rigs,XJTU,2_3,cage,8.883,3.733,0.5,5.3,3.583,215,0,213,0,alarm,1,0,5.55,1,215
+Limits from the other two rigs,XJTU,2_4,outer,0.7,0.4333,0.5,0.55,0.15,9,0,15,0,caution,0,1,0.7,1,9
+Limits from the other two rigs,XJTU,2_4,outer,0.7,0.4333,0.5,0.55,0.15,9,0,15,0,alarm,0,1,0.7,1,9
+Limits from the other two rigs,XJTU,2_5,outer,5.65,1.8,0.5,2.85,2.8,168,0,97,0,caution,1,0,3.1,1,168
+Limits from the other two rigs,XJTU,2_5,outer,5.65,1.8,0.5,3.167,2.483,149,0,97,0,alarm,1,0,3.417,1,149
+Limits from the other two rigs,XJTU,3_1,outer,42.3,39.48,0.5,40.12,2.183,131,0,2358,0,caution,1,0,40.37,1,131
+Limits from the other two rigs,XJTU,3_1,outer,42.3,39.48,0.5,40.12,2.183,131,0,2358,0,alarm,1,0,40.37,1,131
+Limits from the other two rigs,XJTU,3_2,several,41.6,22.18,0.5,31.93,9.667,580,0,1320,0,caution,1,0,32.18,1,580
+Limits from the other two rigs,XJTU,3_2,several,41.6,22.18,0.5,31.93,9.667,580,0,1320,0,alarm,1,0,32.18,1,580
+Limits from the other two rigs,XJTU,3_3,inner,6.183,5.533,0.5,5.767,0.4167,25,0,321,0,caution,1,0,6.017,1,25
+Limits from the other two rigs,XJTU,3_3,inner,6.183,5.533,0.5,5.767,0.4167,25,0,321,0,alarm,1,0,6.017,1,25
+Limits from the other two rigs,XJTU,3_4,inner,25.25,23.32,0.5,23.78,1.467,88,0,1388,0,caution,1,0,24.03,1,88
+Limits from the other two rigs,XJTU,3_4,inner,25.25,23.32,0.5,23.78,1.467,88,0,1388,0,alarm,1,0,24.03,1,88
+Limits from the other two rigs,XJTU,3_5,outer,1.9,0.1833,0.5,0.1833,1.717,103,0,0,0,caution,1,0,0.4333,1,103
+Limits from the other two rigs,XJTU,3_5,outer,1.9,0.1833,0.5,0.1833,1.717,103,0,0,0,alarm,1,0,0.4333,1,103
+Limits from the other two rigs,IMS,1-1,,827.6,599.9,0.5,,,,0,1040,0,caution,0,0,827.6,0,0
+Limits from the other two rigs,IMS,1-1,,827.6,599.9,0.5,,,,0,1040,0,alarm,0,0,827.6,0,0
+Limits from the other two rigs,IMS,1-2,,827.6,599.9,0.5,,,,0,1040,0,caution,0,0,827.6,0,0
+Limits from the other two rigs,IMS,1-2,,827.6,599.9,0.5,,,,0,1040,0,alarm,0,0,827.6,0,0
+Limits from the other two rigs,IMS,1-3,inner,827.6,800.2,0.5,815.7,11.87,30,0,1952,0,caution,1,0,815.9,1,712.4
+Limits from the other two rigs,IMS,1-3,inner,827.6,800.2,0.5,815.7,11.87,30,0,1952,0,alarm,1,0,815.9,1,712.4
+Limits from the other two rigs,IMS,1-4,ball,827.6,599.9,0.5,720.7,106.9,474,0,1040,0,caution,1,0,721,1,6411
+Limits from the other two rigs,IMS,1-4,ball,827.6,599.9,0.5,814.7,12.87,36,0,1040,0,alarm,1,0,814.9,1,772.4
+Limits from the other two rigs,IMS,2-1,outer,163.5,87,0.5,117.3,46.17,277,0,378,0,caution,1,0,117.6,1,2770
+Limits from the other two rigs,IMS,2-1,outer,163.5,87,0.5,117.3,46.17,277,0,378,0,alarm,1,0,117.6,1,2770
+Limits from the other two rigs,IMS,2-2,,163.5,87,0.5,,,,0,378,0,caution,0,0,163.5,0,0
+Limits from the other two rigs,IMS,2-2,,163.5,87,0.5,,,,0,378,0,alarm,0,0,163.5,0,0
+Limits from the other two rigs,IMS,2-3,,163.5,87,0.5,,,,0,378,0,caution,0,0,163.5,0,0
+Limits from the other two rigs,IMS,2-3,,163.5,87,0.5,,,,0,378,0,alarm,0,0,163.5,0,0
+Limits from the other two rigs,IMS,2-4,,163.5,87,0.5,,,,0,378,0,caution,1,0,161.9,0,0
+Limits from the other two rigs,IMS,2-4,,163.5,87,0.5,,,,0,378,0,alarm,1,0,161.9,0,0
+Limits from the other two rigs,IMS,3-1,,1073,1035,0.5,,,,0,5952,0,caution,0,0,1073,0,0
+Limits from the other two rigs,IMS,3-1,,1073,1035,0.5,,,,0,5952,0,alarm,0,0,1073,0,0
+Limits from the other two rigs,IMS,3-2,,1073,1035,0.5,,,,0,5952,0,caution,1,0,1071,0,0
+Limits from the other two rigs,IMS,3-2,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1071,0,0
+Limits from the other two rigs,IMS,3-3,outer,1073,1035,0.5,1052,21.33,128,0,5952,0,caution,1,0,1052,1,1280
+Limits from the other two rigs,IMS,3-3,outer,1073,1035,0.5,1052,21.33,128,0,5952,0,alarm,1,0,1052,1,1280
+Limits from the other two rigs,IMS,3-4,,1073,1035,0.5,,,,0,5952,0,caution,1,0,1060,0,0
+Limits from the other two rigs,IMS,3-4,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1060,0,0
+Limits from the other two rigs,FEMTO,1_1,unknown,7.783,3.467,0.5,3.664,4.119,1483,0,1238,0,caution,1,0,3.914,1,247.2
+Limits from the other two rigs,FEMTO,1_1,unknown,7.783,3.467,0.5,7.647,0.1361,49,0,1238,0,alarm,0,1,7.783,1,8.167
+Limits from the other two rigs,FEMTO,1_2,unknown,2.417,2.25,0.5,2.297,0.1194,43,16,800,160,caution,1,0,0.4194,1,7.167
+Limits from the other two rigs,FEMTO,1_2,unknown,2.417,2.25,0.5,2.361,0.05556,20,0,800,0,alarm,0,1,2.417,1,3.333
+Limits from the other two rigs,FEMTO,2_1,unknown,2.528,0.02778,0.5,0.3861,2.142,771,0,0,0,caution,1,0,0.6361,1,128.5
+Limits from the other two rigs,FEMTO,2_1,unknown,2.528,0.02778,0.5,1.719,0.8083,291,0,0,0,alarm,1,0,1.969,1,48.5
+Limits from the other two rigs,FEMTO,2_2,unknown,2.211,0.02778,0.5,0.04722,2.164,779,0,0,0,caution,1,0,0.2972,1,129.8
+Limits from the other two rigs,FEMTO,2_2,unknown,2.211,0.02778,0.5,2.061,0.15,54,0,0,0,alarm,0,1,2.211,1,9
+Limits from the other two rigs,FEMTO,3_1,unknown,1.428,1.336,0.5,1.369,0.05833,21,0,471,0,caution,0,1,1.428,1,3.5
+Limits from the other two rigs,FEMTO,3_1,unknown,1.428,1.336,0.5,1.381,0.04722,17,0,471,0,alarm,0,1,1.428,1,2.833
+Limits from the other two rigs,FEMTO,3_2,unknown,4.544,4.4,0.5,4.4,0.1444,52,8,1574,224,caution,1,0,0.3528,1,8.667
+Limits from the other two rigs,FEMTO,3_2,unknown,4.544,4.4,0.5,,,,1,1574,2,alarm,1,0,4.306,1,0
+Limits from the other two rigs,FEMTO,1_3,unknown,6.594,3.794,0.5,3.928,2.667,960,10,1356,270,caution,1,0,0.3528,1,160
+Limits from the other two rigs,FEMTO,1_3,unknown,6.594,3.794,0.5,,,,0,1356,0,alarm,0,1,6.594,1,0
+Limits from the other two rigs,FEMTO,1_4,unknown,3.964,2.719,0.5,3.019,0.9444,340,2,969,212,caution,1,0,0.3778,1,56.67
+Limits from the other two rigs,FEMTO,1_4,unknown,3.964,2.719,0.5,3.078,0.8861,319,0,969,0,alarm,1,0,3.328,1,53.17
+Limits from the other two rigs,FEMTO,1_5,unknown,6.839,6.683,0.5,6.703,0.1361,49,2,2396,462,caution,1,0,0.3667,1,8.167
+Limits from the other two rigs,FEMTO,1_5,unknown,6.839,6.683,0.5,6.708,0.1306,47,0,2396,0,alarm,0,1,6.839,1,7.833
+Limits from the other two rigs,FEMTO,1_6,unknown,6.797,6.683,0.5,6.714,0.08333,30,4,2396,27,caution,1,0,4.789,1,5
+Limits from the other two rigs,FEMTO,1_6,unknown,6.797,6.683,0.5,,,,0,2396,0,alarm,0,1,6.797,1,0
+Limits from the other two rigs,FEMTO,1_7,unknown,6.272,6.056,0.5,6.056,0.2167,78,17,2170,197,caution,1,0,0.2917,1,13
+Limits from the other two rigs,FEMTO,1_7,unknown,6.272,6.056,0.5,6.139,0.1333,48,0,2170,0,alarm,0,1,6.272,1,8
+Limits from the other two rigs,FEMTO,2_3,unknown,5.428,5.392,0.5,5.411,0.01667,6,25,1931,398,caution,1,0,0.4139,1,1
+Limits from the other two rigs,FEMTO,2_3,unknown,5.428,5.392,0.5,,,,0,1931,0,alarm,0,1,5.428,1,0
+Limits from the other two rigs,FEMTO,2_4,unknown,2.083,2.053,0.5,2.053,0.03056,11,2,729,20,caution,1,0,1.272,1,1.833
+Limits from the other two rigs,FEMTO,2_4,unknown,2.083,2.053,0.5,2.053,0.03056,11,1,729,3,alarm,0,1,2.083,1,1.833
+Limits from the other two rigs,FEMTO,2_5,unknown,6.417,6.383,0.5,6.383,0.03333,12,1,2288,2254,caution,1,0,0.3694,1,2
+Limits from the other two rigs,FEMTO,2_5,unknown,6.417,6.383,0.5,,,,32,2288,296,alarm,1,0,1.219,1,0
+Limits from the other two rigs,FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,caution,0,1,1.944,1,1.833
+Limits from the other two rigs,FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,alarm,0,1,1.944,1,1.833
+Limits from the other two rigs,FEMTO,2_7,unknown,0.6361,0.6139,0.5,0.625,0.01111,4,0,211,0,caution,0,1,0.6361,1,0.6667
+Limits from the other two rigs,FEMTO,2_7,unknown,0.6361,0.6139,0.5,,,,0,211,0,alarm,0,1,0.6361,1,0
+Limits from the other two rigs,FEMTO,3_3,unknown,1.203,0.8028,0.5,0.8472,0.3556,128,1,279,115,caution,1,0,0.4556,1,21.33
+Limits from the other two rigs,FEMTO,3_3,unknown,1.203,0.8028,0.5,1.147,0.05556,20,0,279,0,alarm,0,1,1.203,1,3.333
+Limits from all three rigs,XJTU,1_1,outer,2.05,0.9667,0.5,1.317,0.7333,44,0,47,0,caution,1,0,1.567,1,44
+Limits from all three rigs,XJTU,1_1,outer,2.05,0.9667,0.5,1.317,0.7333,44,0,47,0,alarm,1,0,1.567,1,44
+Limits from all three rigs,XJTU,1_2,outer,2.683,0.1833,0.5,0.8,1.883,113,0,0,0,caution,1,0,1.05,1,113
+Limits from all three rigs,XJTU,1_2,outer,2.683,0.1833,0.5,0.9667,1.717,103,0,0,0,alarm,1,0,1.217,1,103
+Limits from all three rigs,XJTU,1_3,outer,2.633,1.2,0.5,1.6,1.033,62,0,61,0,caution,1,0,1.85,1,62
+Limits from all three rigs,XJTU,1_3,outer,2.633,1.2,0.5,1.733,0.9,54,0,61,0,alarm,1,0,1.983,1,54
+Limits from all three rigs,XJTU,1_4,cage,2.033,2.017,0.5,,,,0,110,0,caution,0,1,2.033,1,0
+Limits from all three rigs,XJTU,1_4,cage,2.033,2.017,0.5,,,,0,110,0,alarm,0,1,2.033,1,0
+Limits from all three rigs,XJTU,1_5,inner+outer,0.8667,0.5167,0.5,0.6333,0.2333,14,0,20,0,caution,0,1,0.8667,1,14
+Limits from all three rigs,XJTU,1_5,inner+outer,0.8667,0.5167,0.5,0.7167,0.15,9,0,20,0,alarm,0,1,0.8667,1,9
+Limits from all three rigs,XJTU,2_1,inner,8.183,7.417,0.5,7.617,0.5667,34,0,434,0,caution,1,0,7.867,1,34
+Limits from all three rigs,XJTU,2_1,inner,8.183,7.417,0.5,7.617,0.5667,34,0,434,0,alarm,1,0,7.867,1,34
+Limits from all three rigs,XJTU,2_2,outer,2.683,0.3667,0.5,0.9333,1.75,105,0,11,0,caution,1,0,1.183,1,105
+Limits from all three rigs,XJTU,2_2,outer,2.683,0.3667,0.5,0.9333,1.75,105,0,11,0,alarm,1,0,1.183,1,105
+Limits from all three rigs,XJTU,2_3,cage,8.883,3.733,0.5,5.3,3.583,215,0,213,0,caution,1,0,5.55,1,215
+Limits from all three rigs,XJTU,2_3,cage,8.883,3.733,0.5,5.3,3.583,215,0,213,0,alarm,1,0,5.55,1,215
+Limits from all three rigs,XJTU,2_4,outer,0.7,0.4333,0.5,0.55,0.15,9,0,15,0,caution,0,1,0.7,1,9
+Limits from all three rigs,XJTU,2_4,outer,0.7,0.4333,0.5,0.5833,0.1167,7,0,15,0,alarm,0,1,0.7,1,7
+Limits from all three rigs,XJTU,2_5,outer,5.65,1.8,0.5,2.85,2.8,168,0,97,0,caution,1,0,3.1,1,168
+Limits from all three rigs,XJTU,2_5,outer,5.65,1.8,0.5,3.217,2.433,146,0,97,0,alarm,1,0,3.467,1,146
+Limits from all three rigs,XJTU,3_1,outer,42.3,39.48,0.5,40.1,2.2,132,0,2358,0,caution,1,0,40.35,1,132
+Limits from all three rigs,XJTU,3_1,outer,42.3,39.48,0.5,40.1,2.2,132,0,2358,0,alarm,1,0,40.35,1,132
+Limits from all three rigs,XJTU,3_2,several,41.6,22.18,0.5,31.93,9.667,580,0,1320,0,caution,1,0,32.18,1,580
+Limits from all three rigs,XJTU,3_2,several,41.6,22.18,0.5,31.93,9.667,580,0,1320,0,alarm,1,0,32.18,1,580
+Limits from all three rigs,XJTU,3_3,inner,6.183,5.533,0.5,5.767,0.4167,25,0,321,0,caution,1,0,6.017,1,25
+Limits from all three rigs,XJTU,3_3,inner,6.183,5.533,0.5,5.767,0.4167,25,0,321,0,alarm,1,0,6.017,1,25
+Limits from all three rigs,XJTU,3_4,inner,25.25,23.32,0.5,23.77,1.483,89,0,1388,0,caution,1,0,24.02,1,89
+Limits from all three rigs,XJTU,3_4,inner,25.25,23.32,0.5,23.77,1.483,89,0,1388,0,alarm,1,0,24.02,1,89
+Limits from all three rigs,XJTU,3_5,outer,1.9,0.1833,0.5,0.1833,1.717,103,0,0,0,caution,1,0,0.4333,1,103
+Limits from all three rigs,XJTU,3_5,outer,1.9,0.1833,0.5,0.1833,1.717,103,0,0,0,alarm,1,0,0.4333,1,103
+Limits from all three rigs,IMS,1-1,,827.6,599.9,0.5,,,,0,1040,0,caution,0,0,827.6,0,0
+Limits from all three rigs,IMS,1-1,,827.6,599.9,0.5,,,,0,1040,0,alarm,0,0,827.6,0,0
+Limits from all three rigs,IMS,1-2,,827.6,599.9,0.5,,,,0,1040,0,caution,0,0,827.6,0,0
+Limits from all three rigs,IMS,1-2,,827.6,599.9,0.5,,,,0,1040,0,alarm,0,0,827.6,0,0
+Limits from all three rigs,IMS,1-3,inner,827.6,800.2,0.5,815,12.54,34,0,1952,0,caution,1,0,815.3,1,752.4
+Limits from all three rigs,IMS,1-3,inner,827.6,800.2,0.5,815.4,12.21,32,0,1952,0,alarm,1,0,815.6,1,732.4
+Limits from all three rigs,IMS,1-4,ball,827.6,599.9,0.5,708.8,118.8,533,0,1040,0,caution,1,0,709,1,7126
+Limits from all three rigs,IMS,1-4,ball,827.6,599.9,0.5,784.4,43.14,135,0,1040,0,alarm,1,0,784.7,1,2589
+Limits from all three rigs,IMS,2-1,outer,163.5,87,0.5,117.3,46.17,277,0,378,0,caution,1,0,117.6,1,2770
+Limits from all three rigs,IMS,2-1,outer,163.5,87,0.5,117.3,46.17,277,0,378,0,alarm,1,0,117.6,1,2770
+Limits from all three rigs,IMS,2-2,,163.5,87,0.5,,,,0,378,0,caution,1,0,161.1,0,0
+Limits from all three rigs,IMS,2-2,,163.5,87,0.5,,,,0,378,0,alarm,1,0,161.1,0,0
+Limits from all three rigs,IMS,2-3,,163.5,87,0.5,,,,0,378,0,caution,0,0,163.5,0,0
+Limits from all three rigs,IMS,2-3,,163.5,87,0.5,,,,0,378,0,alarm,0,0,163.5,0,0
+Limits from all three rigs,IMS,2-4,,163.5,87,0.5,,,,0,378,0,caution,1,0,159.2,0,0
+Limits from all three rigs,IMS,2-4,,163.5,87,0.5,,,,0,378,0,alarm,1,0,159.2,0,0
+Limits from all three rigs,IMS,3-1,,1073,1035,0.5,,,,0,5952,0,caution,1,0,1071,0,0
+Limits from all three rigs,IMS,3-1,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1071,0,0
+Limits from all three rigs,IMS,3-2,,1073,1035,0.5,,,,0,5952,0,caution,1,0,1070,0,0
+Limits from all three rigs,IMS,3-2,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1070,0,0
+Limits from all three rigs,IMS,3-3,outer,1073,1035,0.5,1048,25.5,153,0,5952,0,caution,1,0,1048,1,1530
+Limits from all three rigs,IMS,3-3,outer,1073,1035,0.5,1048,25.5,153,0,5952,0,alarm,1,0,1048,1,1530
+Limits from all three rigs,IMS,3-4,,1073,1035,0.5,,,,0,5952,0,caution,1,0,1049,0,0
+Limits from all three rigs,IMS,3-4,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1049,0,0
+Limits from all three rigs,FEMTO,1_1,unknown,7.783,3.467,0.5,3.664,4.119,1483,0,1238,0,caution,1,0,3.914,1,247.2
+Limits from all three rigs,FEMTO,1_1,unknown,7.783,3.467,0.5,7.683,0.1,36,0,1238,0,alarm,0,1,7.783,1,6
+Limits from all three rigs,FEMTO,1_2,unknown,2.417,2.25,0.5,2.297,0.1194,43,15,800,138,caution,1,0,0.4389,1,7.167
+Limits from all three rigs,FEMTO,1_2,unknown,2.417,2.25,0.5,2.361,0.05556,20,0,800,0,alarm,0,1,2.417,1,3.333
+Limits from all three rigs,FEMTO,2_1,unknown,2.528,0.02778,0.5,0.4139,2.114,761,0,0,0,caution,1,0,0.6639,1,126.8
+Limits from all three rigs,FEMTO,2_1,unknown,2.528,0.02778,0.5,,,,0,0,0,alarm,0,1,2.528,1,0
+Limits from all three rigs,FEMTO,2_2,unknown,2.211,0.02778,0.5,0.5333,1.678,604,0,0,0,caution,1,0,0.7833,1,100.7
+Limits from all three rigs,FEMTO,2_2,unknown,2.211,0.02778,0.5,2.064,0.1472,53,0,0,0,alarm,0,1,2.211,1,8.833
+Limits from all three rigs,FEMTO,3_1,unknown,1.428,1.336,0.5,1.372,0.05556,20,0,471,0,caution,0,1,1.428,1,3.333
+Limits from all three rigs,FEMTO,3_1,unknown,1.428,1.336,0.5,1.381,0.04722,17,0,471,0,alarm,0,1,1.428,1,2.833
+Limits from all three rigs,FEMTO,3_2,unknown,4.544,4.4,0.5,4.406,0.1389,50,1,1574,71,caution,1,0,4.244,1,8.333
+Limits from all three rigs,FEMTO,3_2,unknown,4.544,4.4,0.5,,,,0,1574,0,alarm,0,1,4.544,1,0
+Limits from all three rigs,FEMTO,1_3,unknown,6.594,3.794,0.5,4.542,2.053,739,0,1356,0,caution,1,0,4.792,1,123.2
+Limits from all three rigs,FEMTO,1_3,unknown,6.594,3.794,0.5,,,,0,1356,0,alarm,0,1,6.594,1,0
+Limits from all three rigs,FEMTO,1_4,unknown,3.964,2.719,0.5,3.025,0.9389,338,0,969,0,caution,1,0,3.275,1,56.33
+Limits from all three rigs,FEMTO,1_4,unknown,3.964,2.719,0.5,3.078,0.8861,319,0,969,0,alarm,1,0,3.328,1,53.17
+Limits from all three rigs,FEMTO,1_5,unknown,6.839,6.683,0.5,6.703,0.1361,49,0,2396,0,caution,0,1,6.839,1,8.167
+Limits from all three rigs,FEMTO,1_5,unknown,6.839,6.683,0.5,6.722,0.1167,42,0,2396,0,alarm,0,1,6.839,1,7
+Limits from all three rigs,FEMTO,1_6,unknown,6.797,6.683,0.5,6.725,0.07222,26,1,2396,10,caution,1,0,4.808,1,4.333
+Limits from all three rigs,FEMTO,1_6,unknown,6.797,6.683,0.5,,,,0,2396,0,alarm,0,1,6.797,1,0
+Limits from all three rigs,FEMTO,1_7,unknown,6.272,6.056,0.5,6.147,0.125,45,0,2170,0,caution,0,1,6.272,1,7.5
+Limits from all three rigs,FEMTO,1_7,unknown,6.272,6.056,0.5,6.147,0.125,45,0,2170,0,alarm,0,1,6.272,1,7.5
+Limits from all three rigs,FEMTO,2_3,unknown,5.428,5.392,0.5,5.411,0.01667,6,25,1931,335,caution,1,0,0.4778,1,1
+Limits from all three rigs,FEMTO,2_3,unknown,5.428,5.392,0.5,,,,0,1931,0,alarm,0,1,5.428,1,0
+Limits from all three rigs,FEMTO,2_4,unknown,2.083,2.053,0.5,2.069,0.01389,5,0,729,0,caution,0,1,2.083,1,0.8333
+Limits from all three rigs,FEMTO,2_4,unknown,2.083,2.053,0.5,2.069,0.01389,5,0,729,0,alarm,0,1,2.083,1,0.8333
+Limits from all three rigs,FEMTO,2_5,unknown,6.417,6.383,0.5,6.383,0.03333,12,1,2288,2230,caution,1,0,0.4389,1,2
+Limits from all three rigs,FEMTO,2_5,unknown,6.417,6.383,0.5,,,,30,2288,439,alarm,1,0,1.217,1,0
+Limits from all three rigs,FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,caution,0,1,1.944,1,1.833
+Limits from all three rigs,FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,alarm,0,1,1.944,1,1.833
+Limits from all three rigs,FEMTO,2_7,unknown,0.6361,0.6139,0.5,0.6306,0.005556,2,0,211,0,caution,0,1,0.6361,1,0.3333
+Limits from all three rigs,FEMTO,2_7,unknown,0.6361,0.6139,0.5,,,,0,211,0,alarm,0,1,0.6361,1,0
+Limits from all three rigs,FEMTO,3_3,unknown,1.203,0.8028,0.5,0.8889,0.3139,113,0,279,0,caution,1,0,1.139,1,18.83
+Limits from all three rigs,FEMTO,3_3,unknown,1.203,0.8028,0.5,1.147,0.05556,20,0,279,0,alarm,0,1,1.203,1,3.333
+"Own spread, after 50 recordings",XJTU,1_1,outer,2.05,0.9667,0.5,1,1.05,63,1,47,4,caution,1,0,0.8833,1,63
+"Own spread, after 50 recordings",XJTU,1_1,outer,2.05,0.9667,0.5,1.333,0.7167,43,0,47,0,alarm,1,0,1.583,1,43
+"Own spread, after 50 recordings",XJTU,1_2,outer,2.683,0.1833,0.5,0.5667,2.117,127,0,0,0,caution,1,0,0.8167,1,127
+"Own spread, after 50 recordings",XJTU,1_2,outer,2.683,0.1833,0.5,0.9833,1.7,102,0,0,0,alarm,1,0,1.233,1,102
+"Own spread, after 50 recordings",XJTU,1_3,outer,2.633,1.2,0.5,1.217,1.417,85,0,61,0,caution,1,0,1.467,1,85
+"Own spread, after 50 recordings",XJTU,1_3,outer,2.633,1.2,0.5,1.3,1.333,80,0,61,0,alarm,1,0,1.55,1,80
+"Own spread, after 50 recordings",XJTU,1_4,cage,2.033,2.017,0.5,2.017,0.01667,1,1,110,36,caution,1,0,1.667,1,1
+"Own spread, after 50 recordings",XJTU,1_4,cage,2.033,2.017,0.5,,,,0,110,0,alarm,0,1,2.033,1,0
+"Own spread, after 50 recordings",XJTU,1_5,inner+outer,0.8667,0.5167,0.5,0.6167,0.25,15,0,20,0,caution,0,1,0.8667,1,15
+"Own spread, after 50 recordings",XJTU,1_5,inner+outer,0.8667,0.5167,0.5,0.7333,0.1333,8,0,20,0,alarm,0,1,0.8667,1,8
+"Own spread, after 50 recordings",XJTU,2_1,inner,8.183,7.417,0.5,7.617,0.5667,34,0,434,0,caution,1,0,7.867,1,34
+"Own spread, after 50 recordings",XJTU,2_1,inner,8.183,7.417,0.5,7.617,0.5667,34,0,434,0,alarm,1,0,7.867,1,34
+"Own spread, after 50 recordings",XJTU,2_2,outer,2.683,0.3667,0.5,0.8833,1.8,108,0,11,0,caution,1,0,1.133,1,108
+"Own spread, after 50 recordings",XJTU,2_2,outer,2.683,0.3667,0.5,0.9333,1.75,105,0,11,0,alarm,1,0,1.183,1,105
+"Own spread, after 50 recordings",XJTU,2_3,cage,8.883,3.733,0.5,4.683,4.2,252,0,213,0,caution,1,0,4.933,1,252
+"Own spread, after 50 recordings",XJTU,2_3,cage,8.883,3.733,0.5,4.683,4.2,252,0,213,0,alarm,1,0,4.933,1,252
+"Own spread, after 50 recordings",XJTU,2_4,outer,0.7,0.4333,0.5,0.55,0.15,9,0,15,0,caution,0,1,0.7,1,9
+"Own spread, after 50 recordings",XJTU,2_4,outer,0.7,0.4333,0.5,0.6333,0.06667,4,0,15,0,alarm,0,1,0.7,1,4
+"Own spread, after 50 recordings",XJTU,2_5,outer,5.65,1.8,0.5,2.9,2.75,165,0,97,0,caution,1,0,3.15,1,165
+"Own spread, after 50 recordings",XJTU,2_5,outer,5.65,1.8,0.5,3.217,2.433,146,0,97,0,alarm,1,0,3.467,1,146
+"Own spread, after 50 recordings",XJTU,3_1,outer,42.3,39.48,0.5,40.05,2.25,135,0,2358,0,caution,1,0,40.3,1,135
+"Own spread, after 50 recordings",XJTU,3_1,outer,42.3,39.48,0.5,40.05,2.25,135,0,2358,0,alarm,1,0,40.3,1,135
+"Own spread, after 50 recordings",XJTU,3_2,several,41.6,22.18,0.5,31.93,9.667,580,0,1320,0,caution,1,0,32.18,1,580
+"Own spread, after 50 recordings",XJTU,3_2,several,41.6,22.18,0.5,36.73,4.867,292,0,1320,0,alarm,1,0,36.98,1,292
+"Own spread, after 50 recordings",XJTU,3_3,inner,6.183,5.533,0.5,5.733,0.45,27,0,321,0,caution,1,0,5.983,1,27
+"Own spread, after 50 recordings",XJTU,3_3,inner,6.183,5.533,0.5,5.733,0.45,27,0,321,0,alarm,1,0,5.983,1,27
+"Own spread, after 50 recordings",XJTU,3_4,inner,25.25,23.32,0.5,23.33,1.917,115,6,1388,88,caution,1,0,17.02,1,115
+"Own spread, after 50 recordings",XJTU,3_4,inner,25.25,23.32,0.5,23.67,1.583,95,0,1388,0,alarm,1,0,23.92,1,95
+"Own spread, after 50 recordings",XJTU,3_5,outer,1.9,0.1833,0.5,0.1833,1.717,103,0,0,0,caution,1,0,0.4333,1,103
+"Own spread, after 50 recordings",XJTU,3_5,outer,1.9,0.1833,0.5,0.1833,1.717,103,0,0,0,alarm,1,0,0.4333,1,103
+"Own spread, after 50 recordings",IMS,1-1,,827.6,599.9,0.5,,,,0,1040,0,caution,0,0,827.6,0,0
+"Own spread, after 50 recordings",IMS,1-1,,827.6,599.9,0.5,,,,0,1040,0,alarm,0,0,827.6,0,0
+"Own spread, after 50 recordings",IMS,1-2,,827.6,599.9,0.5,,,,0,1040,0,caution,1,0,815.1,0,0
+"Own spread, after 50 recordings",IMS,1-2,,827.6,599.9,0.5,,,,0,1040,0,alarm,1,0,815.3,0,0
+"Own spread, after 50 recordings",IMS,1-3,inner,827.6,800.2,0.5,800.2,27.37,59,4,1952,169,caution,1,0,751.1,1,1642
+"Own spread, after 50 recordings",IMS,1-3,inner,827.6,800.2,0.5,800.9,26.71,55,2,1952,24,alarm,1,0,793.4,1,1602
+"Own spread, after 50 recordings",IMS,1-4,ball,827.6,599.9,0.5,704.5,123,542,0,1040,0,caution,1,0,704.8,1,7381
+"Own spread, after 50 recordings",IMS,1-4,ball,827.6,599.9,0.5,784.4,43.14,135,0,1040,0,alarm,1,0,784.7,1,2589
+"Own spread, after 50 recordings",IMS,2-1,outer,163.5,87,0.5,96.67,66.83,401,0,378,0,caution,1,0,96.92,1,4010
+"Own spread, after 50 recordings",IMS,2-1,outer,163.5,87,0.5,96.67,66.83,401,0,378,0,alarm,1,0,96.92,1,4010
+"Own spread, after 50 recordings",IMS,2-2,,163.5,87,0.5,,,,0,378,0,caution,1,0,137.8,0,0
+"Own spread, after 50 recordings",IMS,2-2,,163.5,87,0.5,,,,0,378,0,alarm,1,0,138.2,0,0
+"Own spread, after 50 recordings",IMS,2-3,,163.5,87,0.5,,,,0,378,0,caution,1,0,152.9,0,0
+"Own spread, after 50 recordings",IMS,2-3,,163.5,87,0.5,,,,0,378,0,alarm,1,0,162.4,0,0
+"Own spread, after 50 recordings",IMS,2-4,,163.5,87,0.5,,,,0,378,0,caution,1,0,117.2,0,0
+"Own spread, after 50 recordings",IMS,2-4,,163.5,87,0.5,,,,0,378,0,alarm,1,0,117.4,0,0
+"Own spread, after 50 recordings",IMS,3-1,,1073,1035,0.5,,,,0,5952,0,caution,1,0,1053,0,0
+"Own spread, after 50 recordings",IMS,3-1,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1053,0,0
+"Own spread, after 50 recordings",IMS,3-2,,1073,1035,0.5,,,,0,5952,0,caution,1,0,1046,0,0
+"Own spread, after 50 recordings",IMS,3-2,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1047,0,0
+"Own spread, after 50 recordings",IMS,3-3,outer,1073,1035,0.5,1035,37.67,226,1,5952,127,caution,1,0,1015,1,2260
+"Own spread, after 50 recordings",IMS,3-3,outer,1073,1035,0.5,1035,37.67,226,1,5952,24,alarm,1,0,1032,1,2260
+"Own spread, after 50 recordings",IMS,3-4,,1073,1035,0.5,,,,17,5952,448,caution,1,0,344.2,0,0
+"Own spread, after 50 recordings",IMS,3-4,,1073,1035,0.5,,,,1,5952,24,alarm,1,0,1032,0,0
+"Own spread, after 50 recordings",FEMTO,1_1,unknown,7.783,3.467,0.5,3.664,4.119,1483,0,1238,0,caution,1,0,3.914,1,247.2
+"Own spread, after 50 recordings",FEMTO,1_1,unknown,7.783,3.467,0.5,,,,0,1238,0,alarm,0,1,7.783,1,0
+"Own spread, after 50 recordings",FEMTO,1_2,unknown,2.417,2.25,0.5,2.3,0.1167,42,13,800,86,caution,1,0,0.4389,1,7
+"Own spread, after 50 recordings",FEMTO,1_2,unknown,2.417,2.25,0.5,2.361,0.05556,20,0,800,0,alarm,0,1,2.417,1,3.333
+"Own spread, after 50 recordings",FEMTO,2_1,unknown,2.528,0.02778,0.5,0.3861,2.142,771,0,0,0,caution,1,0,0.6361,1,128.5
+"Own spread, after 50 recordings",FEMTO,2_1,unknown,2.528,0.02778,0.5,,,,0,0,0,alarm,0,1,2.528,1,0
+"Own spread, after 50 recordings",FEMTO,2_2,unknown,2.211,0.02778,0.5,0.05278,2.158,777,0,0,0,caution,1,0,0.3028,1,129.5
+"Own spread, after 50 recordings",FEMTO,2_2,unknown,2.211,0.02778,0.5,2.072,0.1389,50,0,0,0,alarm,0,1,2.211,1,8.333
+"Own spread, after 50 recordings",FEMTO,3_1,unknown,1.428,1.336,0.5,1.369,0.05833,21,0,471,0,caution,0,1,1.428,1,3.5
+"Own spread, after 50 recordings",FEMTO,3_1,unknown,1.428,1.336,0.5,,,,0,471,0,alarm,0,1,1.428,1,0
+"Own spread, after 50 recordings",FEMTO,3_2,unknown,4.544,4.4,0.5,4.464,0.08056,29,1,1574,7,caution,1,0,4.256,1,4.833
+"Own spread, after 50 recordings",FEMTO,3_2,unknown,4.544,4.4,0.5,,,,0,1574,0,alarm,0,1,4.544,1,0
+"Own spread, after 50 recordings",FEMTO,1_3,unknown,6.594,3.794,0.5,4.767,1.828,658,1,1356,9,caution,1,0,0.3583,1,109.7
+"Own spread, after 50 recordings",FEMTO,1_3,unknown,6.594,3.794,0.5,,,,0,1356,0,alarm,0,1,6.594,1,0
+"Own spread, after 50 recordings",FEMTO,1_4,unknown,3.964,2.719,0.5,3.028,0.9361,337,1,969,8,caution,1,0,0.3944,1,56.17
+"Own spread, after 50 recordings",FEMTO,1_4,unknown,3.964,2.719,0.5,,,,0,969,0,alarm,0,1,3.964,1,0
+"Own spread, after 50 recordings",FEMTO,1_5,unknown,6.839,6.683,0.5,6.794,0.04444,16,0,2396,0,caution,0,1,6.839,1,2.667
+"Own spread, after 50 recordings",FEMTO,1_5,unknown,6.839,6.683,0.5,6.794,0.04444,16,0,2396,0,alarm,0,1,6.839,1,2.667
+"Own spread, after 50 recordings",FEMTO,1_6,unknown,6.797,6.683,0.5,6.725,0.07222,26,0,2396,0,caution,0,1,6.797,1,4.333
+"Own spread, after 50 recordings",FEMTO,1_6,unknown,6.797,6.683,0.5,,,,0,2396,0,alarm,0,1,6.797,1,0
+"Own spread, after 50 recordings",FEMTO,1_7,unknown,6.272,6.056,0.5,6.058,0.2139,77,2,2170,7,caution,1,0,0.2917,1,12.83
+"Own spread, after 50 recordings",FEMTO,1_7,unknown,6.272,6.056,0.5,,,,0,2170,0,alarm,0,1,6.272,1,0
+"Own spread, after 50 recordings",FEMTO,2_3,unknown,5.428,5.392,0.5,5.411,0.01667,6,11,1931,123,caution,1,0,0.9806,1,1
+"Own spread, after 50 recordings",FEMTO,2_3,unknown,5.428,5.392,0.5,,,,0,1931,0,alarm,0,1,5.428,1,0
+"Own spread, after 50 recordings",FEMTO,2_4,unknown,2.083,2.053,0.5,2.067,0.01667,6,0,729,0,caution,0,1,2.083,1,1
+"Own spread, after 50 recordings",FEMTO,2_4,unknown,2.083,2.053,0.5,2.067,0.01667,6,0,729,0,alarm,0,1,2.083,1,1
+"Own spread, after 50 recordings",FEMTO,2_5,unknown,6.417,6.383,0.5,6.4,0.01667,6,1,2288,6,caution,1,0,0.4,1,1
+"Own spread, after 50 recordings",FEMTO,2_5,unknown,6.417,6.383,0.5,,,,0,2288,0,alarm,0,1,6.417,1,0
+"Own spread, after 50 recordings",FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,caution,0,1,1.944,1,1.833
+"Own spread, after 50 recordings",FEMTO,2_6,unknown,1.944,1.892,0.5,,,,0,671,0,alarm,0,1,1.944,1,0
+"Own spread, after 50 recordings",FEMTO,2_7,unknown,0.6361,0.6139,0.5,0.625,0.01111,4,0,211,0,caution,0,1,0.6361,1,0.6667
+"Own spread, after 50 recordings",FEMTO,2_7,unknown,0.6361,0.6139,0.5,,,,0,211,0,alarm,0,1,0.6361,1,0
+"Own spread, after 50 recordings",FEMTO,3_3,unknown,1.203,0.8028,0.5,0.8944,0.3083,111,0,279,0,caution,1,0,1.144,1,18.5
+"Own spread, after 50 recordings",FEMTO,3_3,unknown,1.203,0.8028,0.5,1.147,0.05556,20,0,279,0,alarm,0,1,1.203,1,3.333
+"Own spread, after 100 recordings",XJTU,1_1,outer,2.05,0.9667,0.5,1,1.05,63,1,47,4,caution,1,0,0.8833,1,63
+"Own spread, after 100 recordings",XJTU,1_1,outer,2.05,0.9667,0.5,1.317,0.7333,44,0,47,0,alarm,1,0,1.567,1,44
+"Own spread, after 100 recordings",XJTU,1_2,outer,2.683,0.1833,0.5,0.5667,2.117,127,0,0,0,caution,1,0,0.8167,1,127
+"Own spread, after 100 recordings",XJTU,1_2,outer,2.683,0.1833,0.5,0.9833,1.7,102,0,0,0,alarm,1,0,1.233,1,102
+"Own spread, after 100 recordings",XJTU,1_3,outer,2.633,1.2,0.5,1.233,1.4,84,0,61,0,caution,1,0,1.483,1,84
+"Own spread, after 100 recordings",XJTU,1_3,outer,2.633,1.2,0.5,1.3,1.333,80,0,61,0,alarm,1,0,1.55,1,80
+"Own spread, after 100 recordings",XJTU,1_4,cage,2.033,2.017,0.5,,,,0,110,0,caution,0,1,2.033,1,0
+"Own spread, after 100 recordings",XJTU,1_4,cage,2.033,2.017,0.5,,,,0,110,0,alarm,0,1,2.033,1,0
+"Own spread, after 100 recordings",XJTU,1_5,inner+outer,0.8667,0.5167,0.5,0.6167,0.25,15,0,20,0,caution,0,1,0.8667,1,15
+"Own spread, after 100 recordings",XJTU,1_5,inner+outer,0.8667,0.5167,0.5,0.7333,0.1333,8,0,20,0,alarm,0,1,0.8667,1,8
+"Own spread, after 100 recordings",XJTU,2_1,inner,8.183,7.417,0.5,7.583,0.6,36,0,434,0,caution,1,0,7.833,1,36
+"Own spread, after 100 recordings",XJTU,2_1,inner,8.183,7.417,0.5,7.617,0.5667,34,0,434,0,alarm,1,0,7.867,1,34
+"Own spread, after 100 recordings",XJTU,2_2,outer,2.683,0.3667,0.5,0.8833,1.8,108,0,11,0,caution,1,0,1.133,1,108
+"Own spread, after 100 recordings",XJTU,2_2,outer,2.683,0.3667,0.5,0.9333,1.75,105,0,11,0,alarm,1,0,1.183,1,105
+"Own spread, after 100 recordings",XJTU,2_3,cage,8.883,3.733,0.5,5.083,3.8,228,0,213,0,caution,1,0,5.333,1,228
+"Own spread, after 100 recordings",XJTU,2_3,cage,8.883,3.733,0.5,5.45,3.433,206,0,213,0,alarm,1,0,5.7,1,206
+"Own spread, after 100 recordings",XJTU,2_4,outer,0.7,0.4333,0.5,0.55,0.15,9,0,15,0,caution,0,1,0.7,1,9
+"Own spread, after 100 recordings",XJTU,2_4,outer,0.7,0.4333,0.5,0.6333,0.06667,4,0,15,0,alarm,0,1,0.7,1,4
+"Own spread, after 100 recordings",XJTU,2_5,outer,5.65,1.8,0.5,2.067,3.583,215,0,97,0,caution,1,0,2.317,1,215
+"Own spread, after 100 recordings",XJTU,2_5,outer,5.65,1.8,0.5,2.067,3.583,215,0,97,0,alarm,1,0,2.317,1,215
+"Own spread, after 100 recordings",XJTU,3_1,outer,42.3,39.48,0.5,39.48,2.817,169,1,2358,24,caution,1,0,39.33,1,169
+"Own spread, after 100 recordings",XJTU,3_1,outer,42.3,39.48,0.5,39.77,2.533,152,0,2358,0,alarm,1,0,40.02,1,152
+"Own spread, after 100 recordings",XJTU,3_2,several,41.6,22.18,0.5,34.55,7.05,423,1,1320,10,caution,1,0,1.533,1,423
+"Own spread, after 100 recordings",XJTU,3_2,several,41.6,22.18,0.5,,,,0,1320,0,alarm,0,1,41.6,1,0
+"Own spread, after 100 recordings",XJTU,3_3,inner,6.183,5.533,0.5,5.733,0.45,27,0,321,0,caution,1,0,5.983,1,27
+"Own spread, after 100 recordings",XJTU,3_3,inner,6.183,5.533,0.5,5.733,0.45,27,0,321,0,alarm,1,0,5.983,1,27
+"Own spread, after 100 recordings",XJTU,3_4,inner,25.25,23.32,0.5,23.32,1.933,116,5,1388,206,caution,1,0,16.45,1,116
+"Own spread, after 100 recordings",XJTU,3_4,inner,25.25,23.32,0.5,23.67,1.583,95,0,1388,0,alarm,1,0,23.92,1,95
+"Own spread, after 100 recordings",XJTU,3_5,outer,1.9,0.1833,0.5,0.1833,1.717,103,0,0,0,caution,1,0,0.4333,1,103
+"Own spread, after 100 recordings",XJTU,3_5,outer,1.9,0.1833,0.5,0.1833,1.717,103,0,0,0,alarm,1,0,0.4333,1,103
+"Own spread, after 100 recordings",IMS,1-1,,827.6,599.9,0.5,,,,0,1040,0,caution,0,0,827.6,0,0
+"Own spread, after 100 recordings",IMS,1-1,,827.6,599.9,0.5,,,,0,1040,0,alarm,0,0,827.6,0,0
+"Own spread, after 100 recordings",IMS,1-2,,827.6,599.9,0.5,,,,0,1040,0,caution,1,0,803.6,0,0
+"Own spread, after 100 recordings",IMS,1-2,,827.6,599.9,0.5,,,,0,1040,0,alarm,1,0,803.6,0,0
+"Own spread, after 100 recordings",IMS,1-3,inner,827.6,800.2,0.5,800.2,27.37,59,3,1952,341,caution,1,0,719.5,1,1642
+"Own spread, after 100 recordings",IMS,1-3,inner,827.6,800.2,0.5,800.2,27.37,59,1,1952,28,alarm,1,0,793.4,1,1642
+"Own spread, after 100 recordings",IMS,1-4,ball,827.6,599.9,0.5,704.5,123,542,0,1040,0,caution,1,0,704.8,1,7381
+"Own spread, after 100 recordings",IMS,1-4,ball,827.6,599.9,0.5,786.6,40.98,122,0,1040,0,alarm,1,0,786.8,1,2459
+"Own spread, after 100 recordings",IMS,2-1,outer,163.5,87,0.5,89.17,74.33,446,0,378,0,caution,1,0,89.42,1,4460
+"Own spread, after 100 recordings",IMS,2-1,outer,163.5,87,0.5,89.17,74.33,446,0,378,0,alarm,1,0,89.42,1,4460
+"Own spread, after 100 recordings",IMS,2-2,,163.5,87,0.5,,,,0,378,0,caution,1,0,137.6,0,0
+"Own spread, after 100 recordings",IMS,2-2,,163.5,87,0.5,,,,0,378,0,alarm,1,0,137.9,0,0
+"Own spread, after 100 recordings",IMS,2-3,,163.5,87,0.5,,,,0,378,0,caution,1,0,149.6,0,0
+"Own spread, after 100 recordings",IMS,2-3,,163.5,87,0.5,,,,0,378,0,alarm,1,0,162.6,0,0
+"Own spread, after 100 recordings",IMS,2-4,,163.5,87,0.5,,,,0,378,0,caution,1,0,116.9,0,0
+"Own spread, after 100 recordings",IMS,2-4,,163.5,87,0.5,,,,0,378,0,alarm,1,0,117.4,0,0
+"Own spread, after 100 recordings",IMS,3-1,,1073,1035,0.5,,,,0,5952,0,caution,1,0,1049,0,0
+"Own spread, after 100 recordings",IMS,3-1,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1049,0,0
+"Own spread, after 100 recordings",IMS,3-2,,1073,1035,0.5,,,,0,5952,0,caution,1,0,1047,0,0
+"Own spread, after 100 recordings",IMS,3-2,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1047,0,0
+"Own spread, after 100 recordings",IMS,3-3,outer,1073,1035,0.5,1035,37.67,226,16,5952,274,caution,1,0,558.5,1,2260
+"Own spread, after 100 recordings",IMS,3-3,outer,1073,1035,0.5,1035,37.67,226,1,5952,24,alarm,1,0,1032,1,2260
+"Own spread, after 100 recordings",IMS,3-4,,1073,1035,0.5,,,,37,5952,777,caution,1,0,344.2,0,0
+"Own spread, after 100 recordings",IMS,3-4,,1073,1035,0.5,,,,1,5952,24,alarm,1,0,1032,0,0
+"Own spread, after 100 recordings",FEMTO,1_1,unknown,7.783,3.467,0.5,3.664,4.119,1483,0,1238,0,caution,1,0,3.914,1,247.2
+"Own spread, after 100 recordings",FEMTO,1_1,unknown,7.783,3.467,0.5,,,,0,1238,0,alarm,0,1,7.783,1,0
+"Own spread, after 100 recordings",FEMTO,1_2,unknown,2.417,2.25,0.5,2.3,0.1167,42,12,800,67,caution,1,0,0.4194,1,7
+"Own spread, after 100 recordings",FEMTO,1_2,unknown,2.417,2.25,0.5,,,,0,800,0,alarm,0,1,2.417,1,0
+"Own spread, after 100 recordings",FEMTO,2_1,unknown,2.528,0.02778,0.5,0.4306,2.097,755,0,0,0,caution,1,0,0.6806,1,125.8
+"Own spread, after 100 recordings",FEMTO,2_1,unknown,2.528,0.02778,0.5,,,,0,0,0,alarm,0,1,2.528,1,0
+"Own spread, after 100 recordings",FEMTO,2_2,unknown,2.211,0.02778,0.5,0.05278,2.158,777,0,0,0,caution,1,0,0.3028,1,129.5
+"Own spread, after 100 recordings",FEMTO,2_2,unknown,2.211,0.02778,0.5,2.069,0.1417,51,0,0,0,alarm,0,1,2.211,1,8.5
+"Own spread, after 100 recordings",FEMTO,3_1,unknown,1.428,1.336,0.5,1.369,0.05833,21,0,471,0,caution,0,1,1.428,1,3.5
+"Own spread, after 100 recordings",FEMTO,3_1,unknown,1.428,1.336,0.5,,,,0,471,0,alarm,0,1,1.428,1,0
+"Own spread, after 100 recordings",FEMTO,3_2,unknown,4.544,4.4,0.5,4.406,0.1389,50,2,1574,82,caution,1,0,0.4306,1,8.333
+"Own spread, after 100 recordings",FEMTO,3_2,unknown,4.544,4.4,0.5,,,,0,1574,0,alarm,0,1,4.544,1,0
+"Own spread, after 100 recordings",FEMTO,1_3,unknown,6.594,3.794,0.5,4.572,2.022,728,1,1356,9,caution,1,0,0.3583,1,121.3
+"Own spread, after 100 recordings",FEMTO,1_3,unknown,6.594,3.794,0.5,,,,0,1356,0,alarm,0,1,6.594,1,0
+"Own spread, after 100 recordings",FEMTO,1_4,unknown,3.964,2.719,0.5,3.028,0.9361,337,1,969,42,caution,1,0,0.3944,1,56.17
+"Own spread, after 100 recordings",FEMTO,1_4,unknown,3.964,2.719,0.5,,,,0,969,0,alarm,0,1,3.964,1,0
+"Own spread, after 100 recordings",FEMTO,1_5,unknown,6.839,6.683,0.5,6.792,0.04722,17,1,2396,47,caution,1,0,0.425,1,2.833
+"Own spread, after 100 recordings",FEMTO,1_5,unknown,6.839,6.683,0.5,,,,0,2396,0,alarm,0,1,6.839,1,0
+"Own spread, after 100 recordings",FEMTO,1_6,unknown,6.797,6.683,0.5,6.717,0.08056,29,1,2396,21,caution,1,0,4.789,1,4.833
+"Own spread, after 100 recordings",FEMTO,1_6,unknown,6.797,6.683,0.5,,,,0,2396,0,alarm,0,1,6.797,1,0
+"Own spread, after 100 recordings",FEMTO,1_7,unknown,6.272,6.056,0.5,6.058,0.2139,77,2,2170,10,caution,1,0,0.2917,1,12.83
+"Own spread, after 100 recordings",FEMTO,1_7,unknown,6.272,6.056,0.5,6.142,0.1306,47,0,2170,0,alarm,0,1,6.272,1,7.833
+"Own spread, after 100 recordings",FEMTO,2_3,unknown,5.428,5.392,0.5,5.411,0.01667,6,3,1931,61,caution,1,0,0.4417,1,1
+"Own spread, after 100 recordings",FEMTO,2_3,unknown,5.428,5.392,0.5,,,,0,1931,0,alarm,0,1,5.428,1,0
+"Own spread, after 100 recordings",FEMTO,2_4,unknown,2.083,2.053,0.5,2.064,0.01944,7,1,729,3,caution,1,0,1.339,1,1.167
+"Own spread, after 100 recordings",FEMTO,2_4,unknown,2.083,2.053,0.5,2.064,0.01944,7,0,729,0,alarm,0,1,2.083,1,1.167
+"Own spread, after 100 recordings",FEMTO,2_5,unknown,6.417,6.383,0.5,,,,1,2288,54,caution,1,0,0.4,1,0
+"Own spread, after 100 recordings",FEMTO,2_5,unknown,6.417,6.383,0.5,,,,0,2288,0,alarm,0,1,6.417,1,0
+"Own spread, after 100 recordings",FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,caution,0,1,1.944,1,1.833
+"Own spread, after 100 recordings",FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,alarm,0,1,1.944,1,1.833
+"Own spread, after 100 recordings",FEMTO,2_7,unknown,0.6361,0.6139,0.5,0.625,0.01111,4,0,211,0,caution,0,1,0.6361,1,0.6667
+"Own spread, after 100 recordings",FEMTO,2_7,unknown,0.6361,0.6139,0.5,,,,0,211,0,alarm,0,1,0.6361,1,0
+"Own spread, after 100 recordings",FEMTO,3_3,unknown,1.203,0.8028,0.5,0.9278,0.275,99,1,279,33,caution,1,0,0.4639,1,16.5
+"Own spread, after 100 recordings",FEMTO,3_3,unknown,1.203,0.8028,0.5,1.147,0.05556,20,0,279,0,alarm,0,1,1.203,1,3.333
+"Own spread, after 200 recordings",XJTU,1_1,outer,2.05,0.9667,0.5,1,1.05,63,1,47,4,caution,1,0,0.8833,1,63
+"Own spread, after 200 recordings",XJTU,1_1,outer,2.05,0.9667,0.5,1.317,0.7333,44,0,47,0,alarm,1,0,1.567,1,44
+"Own spread, after 200 recordings",XJTU,1_2,outer,2.683,0.1833,0.5,0.5667,2.117,127,0,0,0,caution,1,0,0.8167,1,127
+"Own spread, after 200 recordings",XJTU,1_2,outer,2.683,0.1833,0.5,0.9833,1.7,102,0,0,0,alarm,1,0,1.233,1,102
+"Own spread, after 200 recordings",XJTU,1_3,outer,2.633,1.2,0.5,1.233,1.4,84,0,61,0,caution,1,0,1.483,1,84
+"Own spread, after 200 recordings",XJTU,1_3,outer,2.633,1.2,0.5,1.3,1.333,80,0,61,0,alarm,1,0,1.55,1,80
+"Own spread, after 200 recordings",XJTU,1_4,cage,2.033,2.017,0.5,,,,0,110,0,caution,0,1,2.033,1,0
+"Own spread, after 200 recordings",XJTU,1_4,cage,2.033,2.017,0.5,,,,0,110,0,alarm,0,1,2.033,1,0
+"Own spread, after 200 recordings",XJTU,1_5,inner+outer,0.8667,0.5167,0.5,0.6167,0.25,15,0,20,0,caution,0,1,0.8667,1,15
+"Own spread, after 200 recordings",XJTU,1_5,inner+outer,0.8667,0.5167,0.5,0.7333,0.1333,8,0,20,0,alarm,0,1,0.8667,1,8
+"Own spread, after 200 recordings",XJTU,2_1,inner,8.183,7.417,0.5,7.583,0.6,36,0,434,0,caution,1,0,7.833,1,36
+"Own spread, after 200 recordings",XJTU,2_1,inner,8.183,7.417,0.5,7.617,0.5667,34,0,434,0,alarm,1,0,7.867,1,34
+"Own spread, after 200 recordings",XJTU,2_2,outer,2.683,0.3667,0.5,0.8833,1.8,108,0,11,0,caution,1,0,1.133,1,108
+"Own spread, after 200 recordings",XJTU,2_2,outer,2.683,0.3667,0.5,0.9333,1.75,105,0,11,0,alarm,1,0,1.183,1,105
+"Own spread, after 200 recordings",XJTU,2_3,cage,8.883,3.733,0.5,5.433,3.45,207,1,213,2,caution,1,0,3.583,1,207
+"Own spread, after 200 recordings",XJTU,2_3,cage,8.883,3.733,0.5,,,,1,213,2,alarm,1,0,3.583,1,0
+"Own spread, after 200 recordings",XJTU,2_4,outer,0.7,0.4333,0.5,0.55,0.15,9,0,15,0,caution,0,1,0.7,1,9
+"Own spread, after 200 recordings",XJTU,2_4,outer,0.7,0.4333,0.5,0.6333,0.06667,4,0,15,0,alarm,0,1,0.7,1,4
+"Own spread, after 200 recordings",XJTU,2_5,outer,5.65,1.8,0.5,2.5,3.15,189,0,97,0,caution,1,0,2.75,1,189
+"Own spread, after 200 recordings",XJTU,2_5,outer,5.65,1.8,0.5,3.217,2.433,146,0,97,0,alarm,1,0,3.467,1,146
+"Own spread, after 200 recordings",XJTU,3_1,outer,42.3,39.48,0.5,39.48,2.817,169,1,2358,26,caution,1,0,39.3,1,169
+"Own spread, after 200 recordings",XJTU,3_1,outer,42.3,39.48,0.5,39.7,2.6,156,0,2358,0,alarm,1,0,39.95,1,156
+"Own spread, after 200 recordings",XJTU,3_2,several,41.6,22.18,0.5,33.43,8.167,490,3,1320,32,caution,1,0,1.533,1,490
+"Own spread, after 200 recordings",XJTU,3_2,several,41.6,22.18,0.5,36.8,4.8,288,0,1320,0,alarm,1,0,37.05,1,288
+"Own spread, after 200 recordings",XJTU,3_3,inner,6.183,5.533,0.5,5.75,0.4333,26,0,321,0,caution,1,0,6,1,26
+"Own spread, after 200 recordings",XJTU,3_3,inner,6.183,5.533,0.5,5.75,0.4333,26,0,321,0,alarm,1,0,6,1,26
+"Own spread, after 200 recordings",XJTU,3_4,inner,25.25,23.32,0.5,23.33,1.917,115,5,1388,106,caution,1,0,17,1,115
+"Own spread, after 200 recordings",XJTU,3_4,inner,25.25,23.32,0.5,23.67,1.583,95,0,1388,0,alarm,1,0,23.92,1,95
+"Own spread, after 200 recordings",XJTU,3_5,outer,1.9,0.1833,0.5,0.1833,1.717,103,0,0,0,caution,1,0,0.4333,1,103
+"Own spread, after 200 recordings",XJTU,3_5,outer,1.9,0.1833,0.5,0.1833,1.717,103,0,0,0,alarm,1,0,0.4333,1,103
+"Own spread, after 200 recordings",IMS,1-1,,827.6,599.9,0.5,,,,1,1040,26,caution,1,0,286.7,0,0
+"Own spread, after 200 recordings",IMS,1-1,,827.6,599.9,0.5,,,,0,1040,0,alarm,1,0,820.1,0,0
+"Own spread, after 200 recordings",IMS,1-2,,827.6,599.9,0.5,,,,0,1040,0,caution,1,0,736.8,0,0
+"Own spread, after 200 recordings",IMS,1-2,,827.6,599.9,0.5,,,,0,1040,0,alarm,1,0,802.6,0,0
+"Own spread, after 200 recordings",IMS,1-3,inner,827.6,800.2,0.5,800.2,27.37,59,2,1952,305,caution,1,0,730.3,1,1642
+"Own spread, after 200 recordings",IMS,1-3,inner,827.6,800.2,0.5,800.2,27.37,59,2,1952,32,alarm,1,0,785.5,1,1642
+"Own spread, after 200 recordings",IMS,1-4,ball,827.6,599.9,0.5,703.7,123.8,552,0,1040,0,caution,1,0,704,1,7431
+"Own spread, after 200 recordings",IMS,1-4,ball,827.6,599.9,0.5,786.6,40.98,122,0,1040,0,alarm,1,0,786.8,1,2459
+"Own spread, after 200 recordings",IMS,2-1,outer,163.5,87,0.5,89,74.5,447,0,378,0,caution,1,0,89.25,1,4470
+"Own spread, after 200 recordings",IMS,2-1,outer,163.5,87,0.5,89,74.5,447,0,378,0,alarm,1,0,89.25,1,4470
+"Own spread, after 200 recordings",IMS,2-2,,163.5,87,0.5,,,,0,378,0,caution,1,0,130.1,0,0
+"Own spread, after 200 recordings",IMS,2-2,,163.5,87,0.5,,,,0,378,0,alarm,1,0,137.9,0,0
+"Own spread, after 200 recordings",IMS,2-3,,163.5,87,0.5,,,,0,378,0,caution,1,0,146.1,0,0
+"Own spread, after 200 recordings",IMS,2-3,,163.5,87,0.5,,,,0,378,0,alarm,1,0,162.6,0,0
+"Own spread, after 200 recordings",IMS,2-4,,163.5,87,0.5,,,,0,378,0,caution,1,0,109.6,0,0
+"Own spread, after 200 recordings",IMS,2-4,,163.5,87,0.5,,,,0,378,0,alarm,1,0,117.4,0,0
+"Own spread, after 200 recordings",IMS,3-1,,1073,1035,0.5,,,,0,5952,0,caution,1,0,1058,0,0
+"Own spread, after 200 recordings",IMS,3-1,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1059,0,0
+"Own spread, after 200 recordings",IMS,3-2,,1073,1035,0.5,,,,0,5952,0,caution,1,0,1046,0,0
+"Own spread, after 200 recordings",IMS,3-2,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1047,0,0
+"Own spread, after 200 recordings",IMS,3-3,outer,1073,1035,0.5,1035,37.67,226,10,5952,227,caution,1,0,877.8,1,2260
+"Own spread, after 200 recordings",IMS,3-3,outer,1073,1035,0.5,1035,37.67,226,1,5952,24,alarm,1,0,1032,1,2260
+"Own spread, after 200 recordings",IMS,3-4,,1073,1035,0.5,,,,2,5952,66,caution,1,0,400.3,0,0
+"Own spread, after 200 recordings",IMS,3-4,,1073,1035,0.5,,,,1,5952,24,alarm,1,0,1032,0,0
+"Own spread, after 200 recordings",FEMTO,1_1,unknown,7.783,3.467,0.5,3.664,4.119,1483,0,1238,0,caution,1,0,3.914,1,247.2
+"Own spread, after 200 recordings",FEMTO,1_1,unknown,7.783,3.467,0.5,,,,0,1238,0,alarm,0,1,7.783,1,0
+"Own spread, after 200 recordings",FEMTO,1_2,unknown,2.417,2.25,0.5,2.3,0.1167,42,10,800,80,caution,1,0,0.4194,1,7
+"Own spread, after 200 recordings",FEMTO,1_2,unknown,2.417,2.25,0.5,,,,0,800,0,alarm,0,1,2.417,1,0
+"Own spread, after 200 recordings",FEMTO,2_1,unknown,2.528,0.02778,0.5,0.3861,2.142,771,0,0,0,caution,1,0,0.6361,1,128.5
+"Own spread, after 200 recordings",FEMTO,2_1,unknown,2.528,0.02778,0.5,,,,0,0,0,alarm,0,1,2.528,1,0
+"Own spread, after 200 recordings",FEMTO,2_2,unknown,2.211,0.02778,0.5,0.05278,2.158,777,0,0,0,caution,1,0,0.3028,1,129.5
+"Own spread, after 200 recordings",FEMTO,2_2,unknown,2.211,0.02778,0.5,2.069,0.1417,51,0,0,0,alarm,0,1,2.211,1,8.5
+"Own spread, after 200 recordings",FEMTO,3_1,unknown,1.428,1.336,0.5,1.369,0.05833,21,0,471,0,caution,0,1,1.428,1,3.5
+"Own spread, after 200 recordings",FEMTO,3_1,unknown,1.428,1.336,0.5,,,,0,471,0,alarm,0,1,1.428,1,0
+"Own spread, after 200 recordings",FEMTO,3_2,unknown,4.544,4.4,0.5,4.419,0.125,45,2,1574,47,caution,1,0,0.4306,1,7.5
+"Own spread, after 200 recordings",FEMTO,3_2,unknown,4.544,4.4,0.5,,,,0,1574,0,alarm,0,1,4.544,1,0
+"Own spread, after 200 recordings",FEMTO,1_3,unknown,6.594,3.794,0.5,3.953,2.642,951,1,1356,9,caution,1,0,0.3583,1,158.5
+"Own spread, after 200 recordings",FEMTO,1_3,unknown,6.594,3.794,0.5,,,,0,1356,0,alarm,0,1,6.594,1,0
+"Own spread, after 200 recordings",FEMTO,1_4,unknown,3.964,2.719,0.5,3.025,0.9389,338,4,969,63,caution,1,0,0.3944,1,56.33
+"Own spread, after 200 recordings",FEMTO,1_4,unknown,3.964,2.719,0.5,3.078,0.8861,319,0,969,0,alarm,1,0,3.328,1,53.17
+"Own spread, after 200 recordings",FEMTO,1_5,unknown,6.839,6.683,0.5,6.703,0.1361,49,1,2396,147,caution,1,0,0.425,1,8.167
+"Own spread, after 200 recordings",FEMTO,1_5,unknown,6.839,6.683,0.5,6.722,0.1167,42,0,2396,0,alarm,0,1,6.839,1,7
+"Own spread, after 200 recordings",FEMTO,1_6,unknown,6.797,6.683,0.5,6.717,0.08056,29,4,2396,27,caution,1,0,4.789,1,4.833
+"Own spread, after 200 recordings",FEMTO,1_6,unknown,6.797,6.683,0.5,,,,0,2396,0,alarm,0,1,6.797,1,0
+"Own spread, after 200 recordings",FEMTO,1_7,unknown,6.272,6.056,0.5,6.056,0.2167,78,5,2170,31,caution,1,0,0.2917,1,13
+"Own spread, after 200 recordings",FEMTO,1_7,unknown,6.272,6.056,0.5,6.142,0.1306,47,0,2170,0,alarm,0,1,6.272,1,7.833
+"Own spread, after 200 recordings",FEMTO,2_3,unknown,5.428,5.392,0.5,5.411,0.01667,6,13,1931,228,caution,1,0,0.4417,1,1
+"Own spread, after 200 recordings",FEMTO,2_3,unknown,5.428,5.392,0.5,,,,0,1931,0,alarm,0,1,5.428,1,0
+"Own spread, after 200 recordings",FEMTO,2_4,unknown,2.083,2.053,0.5,2.053,0.03056,11,3,729,9,caution,1,0,1.297,1,1.833
+"Own spread, after 200 recordings",FEMTO,2_4,unknown,2.083,2.053,0.5,2.053,0.03056,11,1,729,1,alarm,0,1,2.083,1,1.833
+"Own spread, after 200 recordings",FEMTO,2_5,unknown,6.417,6.383,0.5,,,,1,2288,154,caution,1,0,0.4,1,0
+"Own spread, after 200 recordings",FEMTO,2_5,unknown,6.417,6.383,0.5,,,,0,2288,0,alarm,0,1,6.417,1,0
+"Own spread, after 200 recordings",FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,caution,0,1,1.944,1,1.833
+"Own spread, after 200 recordings",FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,alarm,0,1,1.944,1,1.833
+"Own spread, after 200 recordings",FEMTO,2_7,unknown,0.6361,0.6139,0.5,0.625,0.01111,4,0,211,0,caution,0,1,0.6361,1,0.6667
+"Own spread, after 200 recordings",FEMTO,2_7,unknown,0.6361,0.6139,0.5,,,,0,211,0,alarm,0,1,0.6361,1,0
+"Own spread, after 200 recordings",FEMTO,3_3,unknown,1.203,0.8028,0.5,0.9389,0.2639,95,2,279,63,caution,1,0,0.4639,1,15.83
+"Own spread, after 200 recordings",FEMTO,3_3,unknown,1.203,0.8028,0.5,1.147,0.05556,20,0,279,0,alarm,0,1,1.203,1,3.333
+"Own maximum, after 50 recordings",XJTU,1_1,outer,2.05,0.9667,0.5,1,1.05,63,1,47,4,caution,1,0,0.8833,1,63
+"Own maximum, after 50 recordings",XJTU,1_1,outer,2.05,0.9667,0.5,1.317,0.7333,44,0,47,0,alarm,1,0,1.567,1,44
+"Own maximum, after 50 recordings",XJTU,1_2,outer,2.683,0.1833,0.5,0.5667,2.117,127,0,0,0,caution,1,0,0.8167,1,127
+"Own maximum, after 50 recordings",XJTU,1_2,outer,2.683,0.1833,0.5,0.9833,1.7,102,0,0,0,alarm,1,0,1.233,1,102
+"Own maximum, after 50 recordings",XJTU,1_3,outer,2.633,1.2,0.5,1.2,1.433,86,1,61,5,caution,1,0,1.367,1,86
+"Own maximum, after 50 recordings",XJTU,1_3,outer,2.633,1.2,0.5,1.3,1.333,80,0,61,0,alarm,1,0,1.55,1,80
+"Own maximum, after 50 recordings",XJTU,1_4,cage,2.033,2.017,0.5,2.017,0.01667,1,1,110,37,caution,1,0,1.65,1,1
+"Own maximum, after 50 recordings",XJTU,1_4,cage,2.033,2.017,0.5,,,,0,110,0,alarm,0,1,2.033,1,0
+"Own maximum, after 50 recordings",XJTU,1_5,inner+outer,0.8667,0.5167,0.5,0.6167,0.25,15,0,20,0,caution,0,1,0.8667,1,15
+"Own maximum, after 50 recordings",XJTU,1_5,inner+outer,0.8667,0.5167,0.5,0.7333,0.1333,8,0,20,0,alarm,0,1,0.8667,1,8
+"Own maximum, after 50 recordings",XJTU,2_1,inner,8.183,7.417,0.5,7.583,0.6,36,0,434,0,caution,1,0,7.833,1,36
+"Own maximum, after 50 recordings",XJTU,2_1,inner,8.183,7.417,0.5,7.633,0.55,33,0,434,0,alarm,1,0,7.883,1,33
+"Own maximum, after 50 recordings",XJTU,2_2,outer,2.683,0.3667,0.5,0.8833,1.8,108,0,11,0,caution,1,0,1.133,1,108
+"Own maximum, after 50 recordings",XJTU,2_2,outer,2.683,0.3667,0.5,0.9333,1.75,105,0,11,0,alarm,1,0,1.183,1,105
+"Own maximum, after 50 recordings",XJTU,2_3,cage,8.883,3.733,0.5,3.733,5.15,309,1,213,91,caution,1,0,2.467,1,309
+"Own maximum, after 50 recordings",XJTU,2_3,cage,8.883,3.733,0.5,3.733,5.15,309,1,213,63,alarm,1,0,2.883,1,309
+"Own maximum, after 50 recordings",XJTU,2_4,outer,0.7,0.4333,0.5,0.55,0.15,9,0,15,0,caution,0,1,0.7,1,9
+"Own maximum, after 50 recordings",XJTU,2_4,outer,0.7,0.4333,0.5,0.6333,0.06667,4,0,15,0,alarm,0,1,0.7,1,4
+"Own maximum, after 50 recordings",XJTU,2_5,outer,5.65,1.8,0.5,2.067,3.583,215,0,97,0,caution,1,0,2.317,1,215
+"Own maximum, after 50 recordings",XJTU,2_5,outer,5.65,1.8,0.5,2.067,3.583,215,0,97,0,alarm,1,0,2.317,1,215
+"Own maximum, after 50 recordings",XJTU,3_1,outer,42.3,39.48,0.5,39.87,2.433,146,0,2358,0,caution,1,0,40.12,1,146
+"Own maximum, after 50 recordings",XJTU,3_1,outer,42.3,39.48,0.5,39.87,2.433,146,0,2358,0,alarm,1,0,40.12,1,146
+"Own maximum, after 50 recordings",XJTU,3_2,several,41.6,22.18,0.5,22.35,19.25,1155,4,1320,67,caution,1,0,3.1,1,1155
+"Own maximum, after 50 recordings",XJTU,3_2,several,41.6,22.18,0.5,23.95,17.65,1059,0,1320,0,alarm,1,0,24.2,1,1059
+"Own maximum, after 50 recordings",XJTU,3_3,inner,6.183,5.533,0.5,5.733,0.45,27,0,321,0,caution,1,0,5.983,1,27
+"Own maximum, after 50 recordings",XJTU,3_3,inner,6.183,5.533,0.5,5.733,0.45,27,0,321,0,alarm,1,0,5.983,1,27
+"Own maximum, after 50 recordings",XJTU,3_4,inner,25.25,23.32,0.5,23.67,1.583,95,0,1388,0,caution,1,0,23.92,1,95
+"Own maximum, after 50 recordings",XJTU,3_4,inner,25.25,23.32,0.5,23.67,1.583,95,0,1388,0,alarm,1,0,23.92,1,95
+"Own maximum, after 50 recordings",XJTU,3_5,outer,1.9,0.1833,0.5,0.1833,1.717,103,0,0,0,caution,1,0,0.4333,1,103
+"Own maximum, after 50 recordings",XJTU,3_5,outer,1.9,0.1833,0.5,0.1833,1.717,103,0,0,0,alarm,1,0,0.4333,1,103
+"Own maximum, after 50 recordings",IMS,1-1,,827.6,599.9,0.5,,,,0,1040,0,caution,0,0,827.6,0,0
+"Own maximum, after 50 recordings",IMS,1-1,,827.6,599.9,0.5,,,,0,1040,0,alarm,0,0,827.6,0,0
+"Own maximum, after 50 recordings",IMS,1-2,,827.6,599.9,0.5,,,,0,1040,0,caution,1,0,815.3,0,0
+"Own maximum, after 50 recordings",IMS,1-2,,827.6,599.9,0.5,,,,0,1040,0,alarm,1,0,815.3,0,0
+"Own maximum, after 50 recordings",IMS,1-3,inner,827.6,800.2,0.5,800.2,27.37,59,3,1952,125,caution,1,0,756.6,1,1642
+"Own maximum, after 50 recordings",IMS,1-3,inner,827.6,800.2,0.5,801,26.54,54,2,1952,20,alarm,1,0,793.8,1,1592
+"Own maximum, after 50 recordings",IMS,1-4,ball,827.6,599.9,0.5,622.4,205.1,917,2,1040,27,caution,1,0,233.3,1,1.231e+04
+"Own maximum, after 50 recordings",IMS,1-4,ball,827.6,599.9,0.5,784.4,43.14,135,0,1040,0,alarm,1,0,784.7,1,2589
+"Own maximum, after 50 recordings",IMS,2-1,outer,163.5,87,0.5,93.17,70.33,422,0,378,0,caution,1,0,93.42,1,4220
+"Own maximum, after 50 recordings",IMS,2-1,outer,163.5,87,0.5,93.17,70.33,422,0,378,0,alarm,1,0,93.42,1,4220
+"Own maximum, after 50 recordings",IMS,2-2,,163.5,87,0.5,,,,0,378,0,caution,1,0,148.4,0,0
+"Own maximum, after 50 recordings",IMS,2-2,,163.5,87,0.5,,,,0,378,0,alarm,1,0,148.8,0,0
+"Own maximum, after 50 recordings",IMS,2-3,,163.5,87,0.5,,,,0,378,0,caution,1,0,150.6,0,0
+"Own maximum, after 50 recordings",IMS,2-3,,163.5,87,0.5,,,,0,378,0,alarm,1,0,162.4,0,0
+"Own maximum, after 50 recordings",IMS,2-4,,163.5,87,0.5,,,,0,378,0,caution,1,0,117.6,0,0
+"Own maximum, after 50 recordings",IMS,2-4,,163.5,87,0.5,,,,0,378,0,alarm,1,0,117.6,0,0
+"Own maximum, after 50 recordings",IMS,3-1,,1073,1035,0.5,,,,0,5952,0,caution,1,0,1053,0,0
+"Own maximum, after 50 recordings",IMS,3-1,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1053,0,0
+"Own maximum, after 50 recordings",IMS,3-2,,1073,1035,0.5,,,,0,5952,0,caution,1,0,1047,0,0
+"Own maximum, after 50 recordings",IMS,3-2,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1047,0,0
+"Own maximum, after 50 recordings",IMS,3-3,outer,1073,1035,0.5,1035,37.67,226,1,5952,127,caution,1,0,1015,1,2260
+"Own maximum, after 50 recordings",IMS,3-3,outer,1073,1035,0.5,1035,37.67,226,1,5952,24,alarm,1,0,1032,1,2260
+"Own maximum, after 50 recordings",IMS,3-4,,1073,1035,0.5,,,,2,5952,69,caution,1,0,400.3,0,0
+"Own maximum, after 50 recordings",IMS,3-4,,1073,1035,0.5,,,,1,5952,24,alarm,1,0,1032,0,0
+"Own maximum, after 50 recordings",FEMTO,1_1,unknown,7.783,3.467,0.5,3.664,4.119,1483,0,1238,0,caution,1,0,3.914,1,247.2
+"Own maximum, after 50 recordings",FEMTO,1_1,unknown,7.783,3.467,0.5,,,,0,1238,0,alarm,0,1,7.783,1,0
+"Own maximum, after 50 recordings",FEMTO,1_2,unknown,2.417,2.25,0.5,2.297,0.1194,43,15,800,136,caution,1,0,0.4389,1,7.167
+"Own maximum, after 50 recordings",FEMTO,1_2,unknown,2.417,2.25,0.5,2.361,0.05556,20,0,800,0,alarm,0,1,2.417,1,3.333
+"Own maximum, after 50 recordings",FEMTO,2_1,unknown,2.528,0.02778,0.5,0.3972,2.131,767,0,0,0,caution,1,0,0.6472,1,127.8
+"Own maximum, after 50 recordings",FEMTO,2_1,unknown,2.528,0.02778,0.5,,,,0,0,0,alarm,0,1,2.528,1,0
+"Own maximum, after 50 recordings",FEMTO,2_2,unknown,2.211,0.02778,0.5,0.05278,2.158,777,0,0,0,caution,1,0,0.3028,1,129.5
+"Own maximum, after 50 recordings",FEMTO,2_2,unknown,2.211,0.02778,0.5,2.067,0.1444,52,0,0,0,alarm,0,1,2.211,1,8.667
+"Own maximum, after 50 recordings",FEMTO,3_1,unknown,1.428,1.336,0.5,1.369,0.05833,21,0,471,0,caution,0,1,1.428,1,3.5
+"Own maximum, after 50 recordings",FEMTO,3_1,unknown,1.428,1.336,0.5,,,,0,471,0,alarm,0,1,1.428,1,0
+"Own maximum, after 50 recordings",FEMTO,3_2,unknown,4.544,4.4,0.5,4.406,0.1389,50,2,1574,81,caution,1,0,4.239,1,8.333
+"Own maximum, after 50 recordings",FEMTO,3_2,unknown,4.544,4.4,0.5,,,,0,1574,0,alarm,0,1,4.544,1,0
+"Own maximum, after 50 recordings",FEMTO,1_3,unknown,6.594,3.794,0.5,4.25,2.344,844,1,1356,9,caution,1,0,0.3583,1,140.7
+"Own maximum, after 50 recordings",FEMTO,1_3,unknown,6.594,3.794,0.5,,,,0,1356,0,alarm,0,1,6.594,1,0
+"Own maximum, after 50 recordings",FEMTO,1_4,unknown,3.964,2.719,0.5,3.025,0.9389,338,1,969,8,caution,1,0,0.3944,1,56.33
+"Own maximum, after 50 recordings",FEMTO,1_4,unknown,3.964,2.719,0.5,,,,0,969,0,alarm,0,1,3.964,1,0
+"Own maximum, after 50 recordings",FEMTO,1_5,unknown,6.839,6.683,0.5,6.703,0.1361,49,0,2396,0,caution,0,1,6.839,1,8.167
+"Own maximum, after 50 recordings",FEMTO,1_5,unknown,6.839,6.683,0.5,6.722,0.1167,42,0,2396,0,alarm,0,1,6.839,1,7
+"Own maximum, after 50 recordings",FEMTO,1_6,unknown,6.797,6.683,0.5,6.717,0.08056,29,4,2396,27,caution,1,0,4.789,1,4.833
+"Own maximum, after 50 recordings",FEMTO,1_6,unknown,6.797,6.683,0.5,,,,0,2396,0,alarm,0,1,6.797,1,0
+"Own maximum, after 50 recordings",FEMTO,1_7,unknown,6.272,6.056,0.5,6.147,0.125,45,1,2170,3,caution,1,0,0.2917,1,7.5
+"Own maximum, after 50 recordings",FEMTO,1_7,unknown,6.272,6.056,0.5,,,,0,2170,0,alarm,0,1,6.272,1,0
+"Own maximum, after 50 recordings",FEMTO,2_3,unknown,5.428,5.392,0.5,5.411,0.01667,6,20,1931,211,caution,1,0,0.5056,1,1
+"Own maximum, after 50 recordings",FEMTO,2_3,unknown,5.428,5.392,0.5,,,,0,1931,0,alarm,0,1,5.428,1,0
+"Own maximum, after 50 recordings",FEMTO,2_4,unknown,2.083,2.053,0.5,2.056,0.02778,10,1,729,5,caution,1,0,1.336,1,1.667
+"Own maximum, after 50 recordings",FEMTO,2_4,unknown,2.083,2.053,0.5,2.056,0.02778,10,0,729,0,alarm,0,1,2.083,1,1.667
+"Own maximum, after 50 recordings",FEMTO,2_5,unknown,6.417,6.383,0.5,6.389,0.02778,10,6,2288,2151,caution,1,0,0.4,1,1.667
+"Own maximum, after 50 recordings",FEMTO,2_5,unknown,6.417,6.383,0.5,,,,10,2288,20,alarm,1,0,1.819,1,0
+"Own maximum, after 50 recordings",FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,caution,0,1,1.944,1,1.833
+"Own maximum, after 50 recordings",FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,alarm,0,1,1.944,1,1.833
+"Own maximum, after 50 recordings",FEMTO,2_7,unknown,0.6361,0.6139,0.5,0.625,0.01111,4,0,211,0,caution,0,1,0.6361,1,0.6667
+"Own maximum, after 50 recordings",FEMTO,2_7,unknown,0.6361,0.6139,0.5,,,,0,211,0,alarm,0,1,0.6361,1,0
+"Own maximum, after 50 recordings",FEMTO,3_3,unknown,1.203,0.8028,0.5,0.8528,0.35,126,2,279,66,caution,1,0,0.4639,1,21
+"Own maximum, after 50 recordings",FEMTO,3_3,unknown,1.203,0.8028,0.5,1.147,0.05556,20,0,279,0,alarm,0,1,1.203,1,3.333
+"Own maximum, after 100 recordings",XJTU,1_1,outer,2.05,0.9667,0.5,1,1.05,63,1,47,4,caution,1,0,0.8833,1,63
+"Own maximum, after 100 recordings",XJTU,1_1,outer,2.05,0.9667,0.5,1.317,0.7333,44,0,47,0,alarm,1,0,1.567,1,44
+"Own maximum, after 100 recordings",XJTU,1_2,outer,2.683,0.1833,0.5,0.5667,2.117,127,0,0,0,caution,1,0,0.8167,1,127
+"Own maximum, after 100 recordings",XJTU,1_2,outer,2.683,0.1833,0.5,0.9833,1.7,102,0,0,0,alarm,1,0,1.233,1,102
+"Own maximum, after 100 recordings",XJTU,1_3,outer,2.633,1.2,0.5,1.233,1.4,84,0,61,0,caution,1,0,1.483,1,84
+"Own maximum, after 100 recordings",XJTU,1_3,outer,2.633,1.2,0.5,1.3,1.333,80,0,61,0,alarm,1,0,1.55,1,80
+"Own maximum, after 100 recordings",XJTU,1_4,cage,2.033,2.017,0.5,,,,0,110,0,caution,0,1,2.033,1,0
+"Own maximum, after 100 recordings",XJTU,1_4,cage,2.033,2.017,0.5,,,,0,110,0,alarm,0,1,2.033,1,0
+"Own maximum, after 100 recordings",XJTU,1_5,inner+outer,0.8667,0.5167,0.5,0.6167,0.25,15,0,20,0,caution,0,1,0.8667,1,15
+"Own maximum, after 100 recordings",XJTU,1_5,inner+outer,0.8667,0.5167,0.5,0.7333,0.1333,8,0,20,0,alarm,0,1,0.8667,1,8
+"Own maximum, after 100 recordings",XJTU,2_1,inner,8.183,7.417,0.5,7.583,0.6,36,0,434,0,caution,1,0,7.833,1,36
+"Own maximum, after 100 recordings",XJTU,2_1,inner,8.183,7.417,0.5,7.617,0.5667,34,0,434,0,alarm,1,0,7.867,1,34
+"Own maximum, after 100 recordings",XJTU,2_2,outer,2.683,0.3667,0.5,0.8833,1.8,108,0,11,0,caution,1,0,1.133,1,108
+"Own maximum, after 100 recordings",XJTU,2_2,outer,2.683,0.3667,0.5,0.9333,1.75,105,0,11,0,alarm,1,0,1.183,1,105
+"Own maximum, after 100 recordings",XJTU,2_3,cage,8.883,3.733,0.5,3.733,5.15,309,2,213,67,caution,1,0,2.533,1,309
+"Own maximum, after 100 recordings",XJTU,2_3,cage,8.883,3.733,0.5,5.383,3.5,210,1,213,2,alarm,1,0,3.35,1,210
+"Own maximum, after 100 recordings",XJTU,2_4,outer,0.7,0.4333,0.5,0.55,0.15,9,0,15,0,caution,0,1,0.7,1,9
+"Own maximum, after 100 recordings",XJTU,2_4,outer,0.7,0.4333,0.5,0.6333,0.06667,4,0,15,0,alarm,0,1,0.7,1,4
+"Own maximum, after 100 recordings",XJTU,2_5,outer,5.65,1.8,0.5,2.067,3.583,215,0,97,0,caution,1,0,2.317,1,215
+"Own maximum, after 100 recordings",XJTU,2_5,outer,5.65,1.8,0.5,2.067,3.583,215,0,97,0,alarm,1,0,2.317,1,215
+"Own maximum, after 100 recordings",XJTU,3_1,outer,42.3,39.48,0.5,39.72,2.583,155,0,2358,0,caution,1,0,39.97,1,155
+"Own maximum, after 100 recordings",XJTU,3_1,outer,42.3,39.48,0.5,39.72,2.583,155,0,2358,0,alarm,1,0,39.97,1,155
+"Own maximum, after 100 recordings",XJTU,3_2,several,41.6,22.18,0.5,22.35,19.25,1155,4,1320,61,caution,1,0,1.533,1,1155
+"Own maximum, after 100 recordings",XJTU,3_2,several,41.6,22.18,0.5,23.78,17.82,1069,0,1320,0,alarm,1,0,24.03,1,1069
+"Own maximum, after 100 recordings",XJTU,3_3,inner,6.183,5.533,0.5,5.733,0.45,27,0,321,0,caution,1,0,5.983,1,27
+"Own maximum, after 100 recordings",XJTU,3_3,inner,6.183,5.533,0.5,5.733,0.45,27,0,321,0,alarm,1,0,5.983,1,27
+"Own maximum, after 100 recordings",XJTU,3_4,inner,25.25,23.32,0.5,23.67,1.583,95,0,1388,0,caution,1,0,23.92,1,95
+"Own maximum, after 100 recordings",XJTU,3_4,inner,25.25,23.32,0.5,23.67,1.583,95,0,1388,0,alarm,1,0,23.92,1,95
+"Own maximum, after 100 recordings",XJTU,3_5,outer,1.9,0.1833,0.5,0.1833,1.717,103,0,0,0,caution,1,0,0.4333,1,103
+"Own maximum, after 100 recordings",XJTU,3_5,outer,1.9,0.1833,0.5,0.1833,1.717,103,0,0,0,alarm,1,0,0.4333,1,103
+"Own maximum, after 100 recordings",IMS,1-1,,827.6,599.9,0.5,,,,1,1040,13,caution,1,0,288.3,0,0
+"Own maximum, after 100 recordings",IMS,1-1,,827.6,599.9,0.5,,,,0,1040,0,alarm,0,0,827.6,0,0
+"Own maximum, after 100 recordings",IMS,1-2,,827.6,599.9,0.5,,,,0,1040,0,caution,1,0,815.1,0,0
+"Own maximum, after 100 recordings",IMS,1-2,,827.6,599.9,0.5,,,,0,1040,0,alarm,1,0,815.1,0,0
+"Own maximum, after 100 recordings",IMS,1-3,inner,827.6,800.2,0.5,800.2,27.37,59,4,1952,176,caution,1,0,751.1,1,1642
+"Own maximum, after 100 recordings",IMS,1-3,inner,827.6,800.2,0.5,800.2,27.37,59,1,1952,28,alarm,1,0,793.4,1,1642
+"Own maximum, after 100 recordings",IMS,1-4,ball,827.6,599.9,0.5,630.3,197.3,870,0,1040,0,caution,1,0,630.5,1,1.184e+04
+"Own maximum, after 100 recordings",IMS,1-4,ball,827.6,599.9,0.5,786.6,40.98,122,0,1040,0,alarm,1,0,786.8,1,2459
+"Own maximum, after 100 recordings",IMS,2-1,outer,163.5,87,0.5,91,72.5,435,0,378,0,caution,1,0,91.25,1,4350
+"Own maximum, after 100 recordings",IMS,2-1,outer,163.5,87,0.5,91,72.5,435,0,378,0,alarm,1,0,91.25,1,4350
+"Own maximum, after 100 recordings",IMS,2-2,,163.5,87,0.5,,,,0,378,0,caution,1,0,146.2,0,0
+"Own maximum, after 100 recordings",IMS,2-2,,163.5,87,0.5,,,,0,378,0,alarm,1,0,148.8,0,0
+"Own maximum, after 100 recordings",IMS,2-3,,163.5,87,0.5,,,,0,378,0,caution,1,0,149.1,0,0
+"Own maximum, after 100 recordings",IMS,2-3,,163.5,87,0.5,,,,0,378,0,alarm,1,0,162.4,0,0
+"Own maximum, after 100 recordings",IMS,2-4,,163.5,87,0.5,,,,0,378,0,caution,1,0,117.6,0,0
+"Own maximum, after 100 recordings",IMS,2-4,,163.5,87,0.5,,,,0,378,0,alarm,1,0,117.6,0,0
+"Own maximum, after 100 recordings",IMS,3-1,,1073,1035,0.5,,,,0,5952,0,caution,1,0,1049,0,0
+"Own maximum, after 100 recordings",IMS,3-1,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1049,0,0
+"Own maximum, after 100 recordings",IMS,3-2,,1073,1035,0.5,,,,0,5952,0,caution,1,0,1047,0,0
+"Own maximum, after 100 recordings",IMS,3-2,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1047,0,0
+"Own maximum, after 100 recordings",IMS,3-3,outer,1073,1035,0.5,1035,37.67,226,2,5952,129,caution,1,0,1011,1,2260
+"Own maximum, after 100 recordings",IMS,3-3,outer,1073,1035,0.5,1035,37.67,226,1,5952,24,alarm,1,0,1032,1,2260
+"Own maximum, after 100 recordings",IMS,3-4,,1073,1035,0.5,,,,10,5952,138,caution,1,0,344.2,0,0
+"Own maximum, after 100 recordings",IMS,3-4,,1073,1035,0.5,,,,1,5952,24,alarm,1,0,1032,0,0
+"Own maximum, after 100 recordings",FEMTO,1_1,unknown,7.783,3.467,0.5,3.664,4.119,1483,0,1238,0,caution,1,0,3.914,1,247.2
+"Own maximum, after 100 recordings",FEMTO,1_1,unknown,7.783,3.467,0.5,,,,0,1238,0,alarm,0,1,7.783,1,0
+"Own maximum, after 100 recordings",FEMTO,1_2,unknown,2.417,2.25,0.5,2.3,0.1167,42,11,800,37,caution,1,0,0.4194,1,7
+"Own maximum, after 100 recordings",FEMTO,1_2,unknown,2.417,2.25,0.5,,,,0,800,0,alarm,0,1,2.417,1,0
+"Own maximum, after 100 recordings",FEMTO,2_1,unknown,2.528,0.02778,0.5,0.3944,2.133,768,0,0,0,caution,1,0,0.6444,1,128
+"Own maximum, after 100 recordings",FEMTO,2_1,unknown,2.528,0.02778,0.5,,,,0,0,0,alarm,0,1,2.528,1,0
+"Own maximum, after 100 recordings",FEMTO,2_2,unknown,2.211,0.02778,0.5,0.05278,2.158,777,0,0,0,caution,1,0,0.3028,1,129.5
+"Own maximum, after 100 recordings",FEMTO,2_2,unknown,2.211,0.02778,0.5,2.067,0.1444,52,0,0,0,alarm,0,1,2.211,1,8.667
+"Own maximum, after 100 recordings",FEMTO,3_1,unknown,1.428,1.336,0.5,1.369,0.05833,21,0,471,0,caution,0,1,1.428,1,3.5
+"Own maximum, after 100 recordings",FEMTO,3_1,unknown,1.428,1.336,0.5,1.381,0.04722,17,0,471,0,alarm,0,1,1.428,1,2.833
+"Own maximum, after 100 recordings",FEMTO,3_2,unknown,4.544,4.4,0.5,4.406,0.1389,50,3,1574,84,caution,1,0,0.4306,1,8.333
+"Own maximum, after 100 recordings",FEMTO,3_2,unknown,4.544,4.4,0.5,,,,0,1574,0,alarm,0,1,4.544,1,0
+"Own maximum, after 100 recordings",FEMTO,1_3,unknown,6.594,3.794,0.5,4.228,2.367,852,1,1356,9,caution,1,0,0.3583,1,142
+"Own maximum, after 100 recordings",FEMTO,1_3,unknown,6.594,3.794,0.5,,,,0,1356,0,alarm,0,1,6.594,1,0
+"Own maximum, after 100 recordings",FEMTO,1_4,unknown,3.964,2.719,0.5,3.025,0.9389,338,1,969,42,caution,1,0,0.3944,1,56.33
+"Own maximum, after 100 recordings",FEMTO,1_4,unknown,3.964,2.719,0.5,3.094,0.8694,313,0,969,0,alarm,1,0,3.344,1,52.17
+"Own maximum, after 100 recordings",FEMTO,1_5,unknown,6.839,6.683,0.5,6.703,0.1361,49,1,2396,47,caution,1,0,0.425,1,8.167
+"Own maximum, after 100 recordings",FEMTO,1_5,unknown,6.839,6.683,0.5,6.722,0.1167,42,0,2396,0,alarm,0,1,6.839,1,7
+"Own maximum, after 100 recordings",FEMTO,1_6,unknown,6.797,6.683,0.5,6.714,0.08333,30,4,2396,27,caution,1,0,4.789,1,5
+"Own maximum, after 100 recordings",FEMTO,1_6,unknown,6.797,6.683,0.5,,,,0,2396,0,alarm,0,1,6.797,1,0
+"Own maximum, after 100 recordings",FEMTO,1_7,unknown,6.272,6.056,0.5,6.147,0.125,45,1,2170,3,caution,1,0,0.2917,1,7.5
+"Own maximum, after 100 recordings",FEMTO,1_7,unknown,6.272,6.056,0.5,6.147,0.125,45,0,2170,0,alarm,0,1,6.272,1,7.5
+"Own maximum, after 100 recordings",FEMTO,2_3,unknown,5.428,5.392,0.5,5.411,0.01667,6,19,1931,198,caution,1,0,0.4417,1,1
+"Own maximum, after 100 recordings",FEMTO,2_3,unknown,5.428,5.392,0.5,,,,0,1931,0,alarm,0,1,5.428,1,0
+"Own maximum, after 100 recordings",FEMTO,2_4,unknown,2.083,2.053,0.5,2.053,0.03056,11,3,729,7,caution,1,0,1.3,1,1.833
+"Own maximum, after 100 recordings",FEMTO,2_4,unknown,2.083,2.053,0.5,2.053,0.03056,11,1,729,1,alarm,0,1,2.083,1,1.833
+"Own maximum, after 100 recordings",FEMTO,2_5,unknown,6.417,6.383,0.5,6.394,0.02222,8,3,2288,218,caution,1,0,0.4,1,1.333
+"Own maximum, after 100 recordings",FEMTO,2_5,unknown,6.417,6.383,0.5,,,,0,2288,0,alarm,0,1,6.417,1,0
+"Own maximum, after 100 recordings",FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,caution,0,1,1.944,1,1.833
+"Own maximum, after 100 recordings",FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,alarm,0,1,1.944,1,1.833
+"Own maximum, after 100 recordings",FEMTO,2_7,unknown,0.6361,0.6139,0.5,0.6222,0.01389,5,1,211,2,caution,0,1,0.6361,1,0.8333
+"Own maximum, after 100 recordings",FEMTO,2_7,unknown,0.6361,0.6139,0.5,,,,0,211,0,alarm,0,1,0.6361,1,0
+"Own maximum, after 100 recordings",FEMTO,3_3,unknown,1.203,0.8028,0.5,0.8861,0.3167,114,1,279,33,caution,1,0,0.4639,1,19
+"Own maximum, after 100 recordings",FEMTO,3_3,unknown,1.203,0.8028,0.5,1.147,0.05556,20,0,279,0,alarm,0,1,1.203,1,3.333
+"Own maximum, after 200 recordings",XJTU,1_1,outer,2.05,0.9667,0.5,1,1.05,63,1,47,4,caution,1,0,0.8833,1,63
+"Own maximum, after 200 recordings",XJTU,1_1,outer,2.05,0.9667,0.5,1.317,0.7333,44,0,47,0,alarm,1,0,1.567,1,44
+"Own maximum, after 200 recordings",XJTU,1_2,outer,2.683,0.1833,0.5,0.5667,2.117,127,0,0,0,caution,1,0,0.8167,1,127
+"Own maximum, after 200 recordings",XJTU,1_2,outer,2.683,0.1833,0.5,0.9833,1.7,102,0,0,0,alarm,1,0,1.233,1,102
+"Own maximum, after 200 recordings",XJTU,1_3,outer,2.633,1.2,0.5,1.233,1.4,84,0,61,0,caution,1,0,1.483,1,84
+"Own maximum, after 200 recordings",XJTU,1_3,outer,2.633,1.2,0.5,1.3,1.333,80,0,61,0,alarm,1,0,1.55,1,80
+"Own maximum, after 200 recordings",XJTU,1_4,cage,2.033,2.017,0.5,,,,0,110,0,caution,0,1,2.033,1,0
+"Own maximum, after 200 recordings",XJTU,1_4,cage,2.033,2.017,0.5,,,,0,110,0,alarm,0,1,2.033,1,0
+"Own maximum, after 200 recordings",XJTU,1_5,inner+outer,0.8667,0.5167,0.5,0.6167,0.25,15,0,20,0,caution,0,1,0.8667,1,15
+"Own maximum, after 200 recordings",XJTU,1_5,inner+outer,0.8667,0.5167,0.5,0.7333,0.1333,8,0,20,0,alarm,0,1,0.8667,1,8
+"Own maximum, after 200 recordings",XJTU,2_1,inner,8.183,7.417,0.5,7.583,0.6,36,0,434,0,caution,1,0,7.833,1,36
+"Own maximum, after 200 recordings",XJTU,2_1,inner,8.183,7.417,0.5,7.617,0.5667,34,0,434,0,alarm,1,0,7.867,1,34
+"Own maximum, after 200 recordings",XJTU,2_2,outer,2.683,0.3667,0.5,0.8833,1.8,108,0,11,0,caution,1,0,1.133,1,108
+"Own maximum, after 200 recordings",XJTU,2_2,outer,2.683,0.3667,0.5,0.9333,1.75,105,0,11,0,alarm,1,0,1.183,1,105
+"Own maximum, after 200 recordings",XJTU,2_3,cage,8.883,3.733,0.5,5.083,3.8,228,1,213,2,caution,1,0,3.583,1,228
+"Own maximum, after 200 recordings",XJTU,2_3,cage,8.883,3.733,0.5,5.433,3.45,207,1,213,2,alarm,1,0,3.583,1,207
+"Own maximum, after 200 recordings",XJTU,2_4,outer,0.7,0.4333,0.5,0.55,0.15,9,0,15,0,caution,0,1,0.7,1,9
+"Own maximum, after 200 recordings",XJTU,2_4,outer,0.7,0.4333,0.5,0.6333,0.06667,4,0,15,0,alarm,0,1,0.7,1,4
+"Own maximum, after 200 recordings",XJTU,2_5,outer,5.65,1.8,0.5,2.5,3.15,189,0,97,0,caution,1,0,2.75,1,189
+"Own maximum, after 200 recordings",XJTU,2_5,outer,5.65,1.8,0.5,3.217,2.433,146,0,97,0,alarm,1,0,3.467,1,146
+"Own maximum, after 200 recordings",XJTU,3_1,outer,42.3,39.48,0.5,39.48,2.817,169,1,2358,19,caution,1,0,39.42,1,169
+"Own maximum, after 200 recordings",XJTU,3_1,outer,42.3,39.48,0.5,39.68,2.617,157,0,2358,0,alarm,1,0,39.93,1,157
+"Own maximum, after 200 recordings",XJTU,3_2,several,41.6,22.18,0.5,23.05,18.55,1113,4,1320,42,caution,1,0,1.533,1,1113
+"Own maximum, after 200 recordings",XJTU,3_2,several,41.6,22.18,0.5,23.05,18.55,1113,0,1320,0,alarm,1,0,23.3,1,1113
+"Own maximum, after 200 recordings",XJTU,3_3,inner,6.183,5.533,0.5,5.733,0.45,27,0,321,0,caution,1,0,5.983,1,27
+"Own maximum, after 200 recordings",XJTU,3_3,inner,6.183,5.533,0.5,5.767,0.4167,25,0,321,0,alarm,1,0,6.017,1,25
+"Own maximum, after 200 recordings",XJTU,3_4,inner,25.25,23.32,0.5,23.33,1.917,115,4,1388,123,caution,1,0,17,1,115
+"Own maximum, after 200 recordings",XJTU,3_4,inner,25.25,23.32,0.5,23.67,1.583,95,0,1388,0,alarm,1,0,23.92,1,95
+"Own maximum, after 200 recordings",XJTU,3_5,outer,1.9,0.1833,0.5,0.1833,1.717,103,0,0,0,caution,1,0,0.4333,1,103
+"Own maximum, after 200 recordings",XJTU,3_5,outer,1.9,0.1833,0.5,0.1833,1.717,103,0,0,0,alarm,1,0,0.4333,1,103
+"Own maximum, after 200 recordings",IMS,1-1,,827.6,599.9,0.5,,,,1,1040,16,caution,1,0,288.3,0,0
+"Own maximum, after 200 recordings",IMS,1-1,,827.6,599.9,0.5,,,,0,1040,0,alarm,1,0,820.1,0,0
+"Own maximum, after 200 recordings",IMS,1-2,,827.6,599.9,0.5,,,,0,1040,0,caution,1,0,800.8,0,0
+"Own maximum, after 200 recordings",IMS,1-2,,827.6,599.9,0.5,,,,0,1040,0,alarm,1,0,802.9,0,0
+"Own maximum, after 200 recordings",IMS,1-3,inner,827.6,800.2,0.5,800.2,27.37,59,1,1952,257,caution,1,0,747.8,1,1642
+"Own maximum, after 200 recordings",IMS,1-3,inner,827.6,800.2,0.5,800.2,27.37,59,2,1952,42,alarm,1,0,785,1,1642
+"Own maximum, after 200 recordings",IMS,1-4,ball,827.6,599.9,0.5,629.3,198.3,876,0,1040,0,caution,1,0,629.5,1,1.19e+04
+"Own maximum, after 200 recordings",IMS,1-4,ball,827.6,599.9,0.5,786.6,40.98,122,0,1040,0,alarm,1,0,786.8,1,2459
+"Own maximum, after 200 recordings",IMS,2-1,outer,163.5,87,0.5,89.17,74.33,446,0,378,0,caution,1,0,89.42,1,4460
+"Own maximum, after 200 recordings",IMS,2-1,outer,163.5,87,0.5,89.17,74.33,446,0,378,0,alarm,1,0,89.42,1,4460
+"Own maximum, after 200 recordings",IMS,2-2,,163.5,87,0.5,,,,0,378,0,caution,1,0,138.6,0,0
+"Own maximum, after 200 recordings",IMS,2-2,,163.5,87,0.5,,,,0,378,0,alarm,1,0,138.6,0,0
+"Own maximum, after 200 recordings",IMS,2-3,,163.5,87,0.5,,,,0,378,0,caution,1,0,146.6,0,0
+"Own maximum, after 200 recordings",IMS,2-3,,163.5,87,0.5,,,,0,378,0,alarm,1,0,162.2,0,0
+"Own maximum, after 200 recordings",IMS,2-4,,163.5,87,0.5,,,,0,378,0,caution,1,0,117.4,0,0
+"Own maximum, after 200 recordings",IMS,2-4,,163.5,87,0.5,,,,0,378,0,alarm,1,0,117.4,0,0
+"Own maximum, after 200 recordings",IMS,3-1,,1073,1035,0.5,,,,1,5952,4,caution,1,0,1015,0,0
+"Own maximum, after 200 recordings",IMS,3-1,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1048,0,0
+"Own maximum, after 200 recordings",IMS,3-2,,1073,1035,0.5,,,,0,5952,0,caution,1,0,1047,0,0
+"Own maximum, after 200 recordings",IMS,3-2,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1047,0,0
+"Own maximum, after 200 recordings",IMS,3-3,outer,1073,1035,0.5,1035,37.67,226,16,5952,280,caution,1,0,558.5,1,2260
+"Own maximum, after 200 recordings",IMS,3-3,outer,1073,1035,0.5,1035,37.67,226,1,5952,25,alarm,1,0,1032,1,2260
+"Own maximum, after 200 recordings",IMS,3-4,,1073,1035,0.5,,,,40,5952,1281,caution,1,0,344.2,0,0
+"Own maximum, after 200 recordings",IMS,3-4,,1073,1035,0.5,,,,1,5952,25,alarm,1,0,1032,0,0
+"Own maximum, after 200 recordings",FEMTO,1_1,unknown,7.783,3.467,0.5,3.664,4.119,1483,0,1238,0,caution,1,0,3.914,1,247.2
+"Own maximum, after 200 recordings",FEMTO,1_1,unknown,7.783,3.467,0.5,,,,0,1238,0,alarm,0,1,7.783,1,0
+"Own maximum, after 200 recordings",FEMTO,1_2,unknown,2.417,2.25,0.5,2.308,0.1083,39,4,800,55,caution,1,0,0.4194,1,6.5
+"Own maximum, after 200 recordings",FEMTO,1_2,unknown,2.417,2.25,0.5,2.361,0.05556,20,0,800,0,alarm,0,1,2.417,1,3.333
+"Own maximum, after 200 recordings",FEMTO,2_1,unknown,2.528,0.02778,0.5,0.3861,2.142,771,0,0,0,caution,1,0,0.6361,1,128.5
+"Own maximum, after 200 recordings",FEMTO,2_1,unknown,2.528,0.02778,0.5,,,,0,0,0,alarm,0,1,2.528,1,0
+"Own maximum, after 200 recordings",FEMTO,2_2,unknown,2.211,0.02778,0.5,0.05278,2.158,777,0,0,0,caution,1,0,0.3028,1,129.5
+"Own maximum, after 200 recordings",FEMTO,2_2,unknown,2.211,0.02778,0.5,2.067,0.1444,52,0,0,0,alarm,0,1,2.211,1,8.667
+"Own maximum, after 200 recordings",FEMTO,3_1,unknown,1.428,1.336,0.5,1.369,0.05833,21,0,471,0,caution,0,1,1.428,1,3.5
+"Own maximum, after 200 recordings",FEMTO,3_1,unknown,1.428,1.336,0.5,1.381,0.04722,17,0,471,0,alarm,0,1,1.428,1,2.833
+"Own maximum, after 200 recordings",FEMTO,3_2,unknown,4.544,4.4,0.5,4.403,0.1417,51,3,1574,86,caution,1,0,0.4306,1,8.5
+"Own maximum, after 200 recordings",FEMTO,3_2,unknown,4.544,4.4,0.5,,,,1,1574,2,alarm,1,0,4.306,1,0
+"Own maximum, after 200 recordings",FEMTO,1_3,unknown,6.594,3.794,0.5,4.094,2.5,900,1,1356,9,caution,1,0,0.3583,1,150
+"Own maximum, after 200 recordings",FEMTO,1_3,unknown,6.594,3.794,0.5,,,,0,1356,0,alarm,0,1,6.594,1,0
+"Own maximum, after 200 recordings",FEMTO,1_4,unknown,3.964,2.719,0.5,3.025,0.9389,338,4,969,63,caution,1,0,0.3944,1,56.33
+"Own maximum, after 200 recordings",FEMTO,1_4,unknown,3.964,2.719,0.5,3.078,0.8861,319,0,969,0,alarm,1,0,3.328,1,53.17
+"Own maximum, after 200 recordings",FEMTO,1_5,unknown,6.839,6.683,0.5,6.703,0.1361,49,1,2396,147,caution,1,0,0.425,1,8.167
+"Own maximum, after 200 recordings",FEMTO,1_5,unknown,6.839,6.683,0.5,6.722,0.1167,42,0,2396,0,alarm,0,1,6.839,1,7
+"Own maximum, after 200 recordings",FEMTO,1_6,unknown,6.797,6.683,0.5,6.714,0.08333,30,4,2396,29,caution,1,0,4.786,1,5
+"Own maximum, after 200 recordings",FEMTO,1_6,unknown,6.797,6.683,0.5,,,,0,2396,0,alarm,0,1,6.797,1,0
+"Own maximum, after 200 recordings",FEMTO,1_7,unknown,6.272,6.056,0.5,6.142,0.1306,47,1,2170,3,caution,1,0,0.2917,1,7.833
+"Own maximum, after 200 recordings",FEMTO,1_7,unknown,6.272,6.056,0.5,6.142,0.1306,47,0,2170,0,alarm,0,1,6.272,1,7.833
+"Own maximum, after 200 recordings",FEMTO,2_3,unknown,5.428,5.392,0.5,5.411,0.01667,6,18,1931,284,caution,1,0,0.4417,1,1
+"Own maximum, after 200 recordings",FEMTO,2_3,unknown,5.428,5.392,0.5,,,,0,1931,0,alarm,0,1,5.428,1,0
+"Own maximum, after 200 recordings",FEMTO,2_4,unknown,2.083,2.053,0.5,2.053,0.03056,11,2,729,12,caution,1,0,1.275,1,1.833
+"Own maximum, after 200 recordings",FEMTO,2_4,unknown,2.083,2.053,0.5,2.053,0.03056,11,1,729,2,alarm,0,1,2.083,1,1.833
+"Own maximum, after 200 recordings",FEMTO,2_5,unknown,6.417,6.383,0.5,6.394,0.02222,8,3,2288,238,caution,1,0,0.4,1,1.333
+"Own maximum, after 200 recordings",FEMTO,2_5,unknown,6.417,6.383,0.5,,,,0,2288,0,alarm,0,1,6.417,1,0
+"Own maximum, after 200 recordings",FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,caution,0,1,1.944,1,1.833
+"Own maximum, after 200 recordings",FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,alarm,0,1,1.944,1,1.833
+"Own maximum, after 200 recordings",FEMTO,2_7,unknown,0.6361,0.6139,0.5,0.625,0.01111,4,0,211,0,caution,0,1,0.6361,1,0.6667
+"Own maximum, after 200 recordings",FEMTO,2_7,unknown,0.6361,0.6139,0.5,,,,0,211,0,alarm,0,1,0.6361,1,0
+"Own maximum, after 200 recordings",FEMTO,3_3,unknown,1.203,0.8028,0.5,0.8861,0.3167,114,2,279,63,caution,1,0,0.4639,1,19
+"Own maximum, after 200 recordings",FEMTO,3_3,unknown,1.203,0.8028,0.5,1.147,0.05556,20,0,279,0,alarm,0,1,1.203,1,3.333
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,1_1,outer,2.05,0.9667,0.5,1.3,0.75,45,0,47,0,caution,1,0,1.55,1,45
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,1_1,outer,2.05,0.9667,0.5,1.317,0.7333,44,0,47,0,alarm,1,0,1.567,1,44
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,1_2,outer,2.683,0.1833,0.5,0.5667,2.117,127,0,0,0,caution,1,0,0.8167,1,127
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,1_2,outer,2.683,0.1833,0.5,0.9833,1.7,102,0,0,0,alarm,1,0,1.233,1,102
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,1_3,outer,2.633,1.2,0.5,1.2,1.433,86,1,61,11,caution,1,0,1.267,1,86
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,1_3,outer,2.633,1.2,0.5,1.3,1.333,80,0,61,0,alarm,1,0,1.55,1,80
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,1_4,cage,2.033,2.017,0.5,2.017,0.01667,1,1,110,14,caution,0,1,2.033,1,1
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,1_4,cage,2.033,2.017,0.5,,,,0,110,0,alarm,0,1,2.033,1,0
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,1_5,inner+outer,0.8667,0.5167,0.5,0.6,0.2667,16,0,20,0,caution,1,0,0.85,1,16
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,1_5,inner+outer,0.8667,0.5167,0.5,0.7333,0.1333,8,0,20,0,alarm,0,1,0.8667,1,8
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,2_1,inner,8.183,7.417,0.5,7.617,0.5667,34,0,434,0,caution,1,0,7.867,1,34
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,2_1,inner,8.183,7.417,0.5,7.833,0.35,21,0,434,0,alarm,1,0,8.083,1,21
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,2_2,outer,2.683,0.3667,0.5,0.8167,1.867,112,0,11,0,caution,1,0,1.067,1,112
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,2_2,outer,2.683,0.3667,0.5,0.9333,1.75,105,0,11,0,alarm,1,0,1.183,1,105
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,2_3,cage,8.883,3.733,0.5,3.733,5.15,309,2,213,96,caution,1,0,1.9,1,309
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,2_3,cage,8.883,3.733,0.5,3.733,5.15,309,2,213,64,alarm,1,0,1.9,1,309
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,2_4,outer,0.7,0.4333,0.5,0.4333,0.2667,16,1,15,13,caution,1,0,0.4667,1,16
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,2_4,outer,0.7,0.4333,0.5,0.6333,0.06667,4,0,15,0,alarm,0,1,0.7,1,4
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,2_5,outer,5.65,1.8,0.5,2.317,3.333,200,0,97,0,caution,1,0,2.567,1,200
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,2_5,outer,5.65,1.8,0.5,2.317,3.333,200,0,97,0,alarm,1,0,2.567,1,200
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,3_1,outer,42.3,39.48,0.5,39.73,2.567,154,0,2358,0,caution,1,0,39.98,1,154
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,3_1,outer,42.3,39.48,0.5,39.85,2.45,147,0,2358,0,alarm,1,0,40.1,1,147
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,3_2,several,41.6,22.18,0.5,27.6,14,840,0,1320,0,caution,1,0,27.85,1,840
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,3_2,several,41.6,22.18,0.5,27.6,14,840,0,1320,0,alarm,1,0,27.85,1,840
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,3_3,inner,6.183,5.533,0.5,5.733,0.45,27,0,321,0,caution,1,0,5.983,1,27
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,3_3,inner,6.183,5.533,0.5,,,,0,321,0,alarm,0,1,6.183,1,0
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,3_4,inner,25.25,23.32,0.5,23.67,1.583,95,0,1388,0,caution,1,0,23.92,1,95
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,3_4,inner,25.25,23.32,0.5,23.67,1.583,95,0,1388,0,alarm,1,0,23.92,1,95
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,3_5,outer,1.9,0.1833,0.5,0.1833,1.717,103,0,0,0,caution,1,0,0.4333,1,103
+"Below 6.4 kHz, limits from XJTU-SY",XJTU,3_5,outer,1.9,0.1833,0.5,0.1833,1.717,103,0,0,0,alarm,1,0,0.4333,1,103
+"Below 6.4 kHz, limits from XJTU-SY",IMS,1-1,,827.6,599.9,0.5,,,,2,1040,750,caution,1,0,171.5,0,0
+"Below 6.4 kHz, limits from XJTU-SY",IMS,1-1,,827.6,599.9,0.5,,,,0,1040,0,alarm,0,0,827.6,0,0
+"Below 6.4 kHz, limits from XJTU-SY",IMS,1-2,,827.6,599.9,0.5,,,,0,1040,0,caution,1,0,744.8,0,0
+"Below 6.4 kHz, limits from XJTU-SY",IMS,1-2,,827.6,599.9,0.5,,,,0,1040,0,alarm,1,0,815.3,0,0
+"Below 6.4 kHz, limits from XJTU-SY",IMS,1-3,inner,827.6,800.2,0.5,800.2,27.37,59,1,1952,1938,caution,1,0,171.1,1,1642
+"Below 6.4 kHz, limits from XJTU-SY",IMS,1-3,inner,827.6,800.2,0.5,817,10.54,22,0,1952,0,alarm,1,0,817.3,1,632.4
+"Below 6.4 kHz, limits from XJTU-SY",IMS,1-4,ball,827.6,599.9,0.5,599.9,227.7,971,1,1040,1024,caution,1,0,171.5,1,1.366e+04
+"Below 6.4 kHz, limits from XJTU-SY",IMS,1-4,ball,827.6,599.9,0.5,815,12.54,34,0,1040,0,alarm,1,0,815.3,1,752.4
+"Below 6.4 kHz, limits from XJTU-SY",IMS,2-1,outer,163.5,87,0.5,93.17,70.33,422,0,378,0,caution,1,0,93.42,1,4220
+"Below 6.4 kHz, limits from XJTU-SY",IMS,2-1,outer,163.5,87,0.5,93.17,70.33,422,0,378,0,alarm,1,0,93.42,1,4220
+"Below 6.4 kHz, limits from XJTU-SY",IMS,2-2,,163.5,87,0.5,,,,0,378,0,caution,1,0,146.1,0,0
+"Below 6.4 kHz, limits from XJTU-SY",IMS,2-2,,163.5,87,0.5,,,,0,378,0,alarm,1,0,151.4,0,0
+"Below 6.4 kHz, limits from XJTU-SY",IMS,2-3,,163.5,87,0.5,,,,0,378,0,caution,1,0,146.9,0,0
+"Below 6.4 kHz, limits from XJTU-SY",IMS,2-3,,163.5,87,0.5,,,,0,378,0,alarm,1,0,162.6,0,0
+"Below 6.4 kHz, limits from XJTU-SY",IMS,2-4,,163.5,87,0.5,,,,0,378,0,caution,1,0,117.6,0,0
+"Below 6.4 kHz, limits from XJTU-SY",IMS,2-4,,163.5,87,0.5,,,,0,378,0,alarm,1,0,117.6,0,0
+"Below 6.4 kHz, limits from XJTU-SY",IMS,3-1,,1073,1035,0.5,,,,0,5952,0,caution,1,0,1056,0,0
+"Below 6.4 kHz, limits from XJTU-SY",IMS,3-1,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1060,0,0
+"Below 6.4 kHz, limits from XJTU-SY",IMS,3-2,,1073,1035,0.5,,,,0,5952,0,caution,1,0,1047,0,0
+"Below 6.4 kHz, limits from XJTU-SY",IMS,3-2,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1047,0,0
+"Below 6.4 kHz, limits from XJTU-SY",IMS,3-3,outer,1073,1035,0.5,1035,37.67,226,1,5952,127,caution,1,0,1015,1,2260
+"Below 6.4 kHz, limits from XJTU-SY",IMS,3-3,outer,1073,1035,0.5,1035,37.67,226,1,5952,24,alarm,1,0,1032,1,2260
+"Below 6.4 kHz, limits from XJTU-SY",IMS,3-4,,1073,1035,0.5,,,,2,5952,49,caution,1,0,400.3,0,0
+"Below 6.4 kHz, limits from XJTU-SY",IMS,3-4,,1073,1035,0.5,,,,1,5952,24,alarm,1,0,1032,0,0
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,1_1,unknown,7.783,3.467,0.5,3.664,4.119,1483,1,1238,1,caution,1,0,0.3417,1,247.2
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,1_1,unknown,7.783,3.467,0.5,,,,0,1238,0,alarm,0,1,7.783,1,0
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,1_2,unknown,2.417,2.25,0.5,2.297,0.1194,43,5,800,127,caution,1,0,0.4056,1,7.167
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,1_2,unknown,2.417,2.25,0.5,,,,0,800,0,alarm,0,1,2.417,1,0
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,2_1,unknown,2.528,0.02778,0.5,0.09722,2.431,875,0,0,0,caution,1,0,0.3472,1,145.8
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,2_1,unknown,2.528,0.02778,0.5,,,,0,0,0,alarm,0,1,2.528,1,0
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,2_2,unknown,2.211,0.02778,0.5,0.03889,2.172,782,0,0,0,caution,1,0,0.2889,1,130.3
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,2_2,unknown,2.211,0.02778,0.5,2.069,0.1417,51,0,0,0,alarm,0,1,2.211,1,8.5
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,3_1,unknown,1.428,1.336,0.5,1.372,0.05556,20,0,471,0,caution,0,1,1.428,1,3.333
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,3_1,unknown,1.428,1.336,0.5,,,,0,471,0,alarm,0,1,1.428,1,0
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,3_2,unknown,4.544,4.4,0.5,4.406,0.1389,50,2,1574,87,caution,1,0,0.3139,1,8.333
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,3_2,unknown,4.544,4.4,0.5,,,,0,1574,0,alarm,0,1,4.544,1,0
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,1_3,unknown,6.594,3.794,0.5,3.794,2.8,1008,4,1356,22,caution,1,0,0.3667,1,168
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,1_3,unknown,6.594,3.794,0.5,,,,0,1356,0,alarm,0,1,6.594,1,0
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,1_4,unknown,3.964,2.719,0.5,3.017,0.9472,341,2,969,211,caution,1,0,0.3056,1,56.83
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,1_4,unknown,3.964,2.719,0.5,,,,0,969,0,alarm,0,1,3.964,1,0
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,1_5,unknown,6.839,6.683,0.5,6.703,0.1361,49,3,2396,265,caution,1,0,0.3444,1,8.167
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,1_5,unknown,6.839,6.683,0.5,6.722,0.1167,42,0,2396,0,alarm,0,1,6.839,1,7
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,1_6,unknown,6.797,6.683,0.5,6.719,0.07778,28,3,2396,108,caution,1,0,0.3861,1,4.667
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,1_6,unknown,6.797,6.683,0.5,,,,0,2396,0,alarm,0,1,6.797,1,0
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,1_7,unknown,6.272,6.056,0.5,6.142,0.1306,47,1,2170,128,caution,1,0,0.2917,1,7.833
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,1_7,unknown,6.272,6.056,0.5,,,,0,2170,0,alarm,0,1,6.272,1,0
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,2_3,unknown,5.428,5.392,0.5,5.411,0.01667,6,4,1931,319,caution,1,0,0.3056,1,1
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,2_3,unknown,5.428,5.392,0.5,,,,0,1931,0,alarm,0,1,5.428,1,0
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,2_4,unknown,2.083,2.053,0.5,2.053,0.03056,11,6,729,84,caution,1,0,0.3694,1,1.833
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,2_4,unknown,2.083,2.053,0.5,2.053,0.03056,11,1,729,1,alarm,0,1,2.083,1,1.833
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,2_5,unknown,6.417,6.383,0.5,6.383,0.03333,12,9,2288,1045,caution,1,0,0.3111,1,2
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,2_5,unknown,6.417,6.383,0.5,,,,0,2288,0,alarm,0,1,6.417,1,0
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,caution,0,1,1.944,1,1.833
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,alarm,0,1,1.944,1,1.833
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,2_7,unknown,0.6361,0.6139,0.5,0.6222,0.01389,5,0,211,0,caution,0,1,0.6361,1,0.8333
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,2_7,unknown,0.6361,0.6139,0.5,,,,0,211,0,alarm,0,1,0.6361,1,0
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,3_3,unknown,1.203,0.8028,0.5,1.178,0.025,9,2,279,35,caution,1,0,0.2806,1,1.5
+"Below 6.4 kHz, limits from XJTU-SY",FEMTO,3_3,unknown,1.203,0.8028,0.5,1.178,0.025,9,0,279,0,alarm,0,1,1.203,1,1.5
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,1_1,outer,2.05,0.9667,0.5,1.35,0.7,42,0,47,0,caution,1,0,1.6,1,42
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,1_1,outer,2.05,0.9667,0.5,1.35,0.7,42,0,47,0,alarm,1,0,1.6,1,42
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,1_2,outer,2.683,0.1833,0.5,0.5667,2.117,127,0,0,0,caution,1,0,0.8167,1,127
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,1_2,outer,2.683,0.1833,0.5,1.083,1.6,96,0,0,0,alarm,1,0,1.333,1,96
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,1_3,outer,2.633,1.2,0.5,1.2,1.433,86,1,61,11,caution,1,0,1.267,1,86
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,1_3,outer,2.633,1.2,0.5,2.25,0.3833,23,0,61,0,alarm,1,0,2.5,1,23
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,1_4,cage,2.033,2.017,0.5,2.017,0.01667,1,1,110,15,caution,1,0,2.017,1,1
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,1_4,cage,2.033,2.017,0.5,,,,0,110,0,alarm,0,1,2.033,1,0
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,1_5,inner+outer,0.8667,0.5167,0.5,0.5833,0.2833,17,0,20,0,caution,1,0,0.8333,1,17
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,1_5,inner+outer,0.8667,0.5167,0.5,0.6333,0.2333,14,0,20,0,alarm,0,1,0.8667,1,14
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,2_1,inner,8.183,7.417,0.5,7.617,0.5667,34,0,434,0,caution,1,0,7.867,1,34
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,2_1,inner,8.183,7.417,0.5,,,,0,434,0,alarm,0,1,8.183,1,0
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,2_2,outer,2.683,0.3667,0.5,0.8167,1.867,112,0,11,0,caution,1,0,1.067,1,112
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,2_2,outer,2.683,0.3667,0.5,0.9333,1.75,105,0,11,0,alarm,1,0,1.183,1,105
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,2_3,cage,8.883,3.733,0.5,3.733,5.15,309,2,213,52,caution,1,0,1.9,1,309
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,2_3,cage,8.883,3.733,0.5,5.367,3.517,211,0,213,0,alarm,1,0,5.617,1,211
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,2_4,outer,0.7,0.4333,0.5,0.4333,0.2667,16,1,15,13,caution,1,0,0.4667,1,16
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,2_4,outer,0.7,0.4333,0.5,,,,0,15,0,alarm,0,1,0.7,1,0
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,2_5,outer,5.65,1.8,0.5,2.4,3.25,195,0,97,0,caution,1,0,2.65,1,195
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,2_5,outer,5.65,1.8,0.5,2.4,3.25,195,0,97,0,alarm,1,0,2.65,1,195
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,3_1,outer,42.3,39.48,0.5,39.68,2.617,157,0,2358,0,caution,1,0,39.93,1,157
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,3_1,outer,42.3,39.48,0.5,40.7,1.6,96,0,2358,0,alarm,1,0,40.95,1,96
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,3_2,several,41.6,22.18,0.5,34.6,7,420,0,1320,0,caution,1,0,34.85,1,420
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,3_2,several,41.6,22.18,0.5,34.87,6.733,404,0,1320,0,alarm,1,0,35.12,1,404
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,3_3,inner,6.183,5.533,0.5,5.733,0.45,27,0,321,0,caution,1,0,5.983,1,27
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,3_3,inner,6.183,5.533,0.5,,,,0,321,0,alarm,0,1,6.183,1,0
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,3_4,inner,25.25,23.32,0.5,23.67,1.583,95,0,1388,0,caution,1,0,23.92,1,95
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,3_4,inner,25.25,23.32,0.5,23.67,1.583,95,0,1388,0,alarm,1,0,23.92,1,95
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,3_5,outer,1.9,0.1833,0.5,0.1833,1.717,103,0,0,0,caution,1,0,0.4333,1,103
+"Below 3.2 kHz, limits from XJTU-SY",XJTU,3_5,outer,1.9,0.1833,0.5,0.3,1.6,96,0,0,0,alarm,1,0,0.55,1,96
+"Below 3.2 kHz, limits from XJTU-SY",IMS,1-1,,827.6,599.9,0.5,,,,2,1040,51,caution,1,0,173.1,0,0
+"Below 3.2 kHz, limits from XJTU-SY",IMS,1-1,,827.6,599.9,0.5,,,,0,1040,0,alarm,0,0,827.6,0,0
+"Below 3.2 kHz, limits from XJTU-SY",IMS,1-2,,827.6,599.9,0.5,,,,0,1040,0,caution,1,0,816.4,0,0
+"Below 3.2 kHz, limits from XJTU-SY",IMS,1-2,,827.6,599.9,0.5,,,,0,1040,0,alarm,0,0,827.6,0,0
+"Below 3.2 kHz, limits from XJTU-SY",IMS,1-3,inner,827.6,800.2,0.5,800.2,27.37,59,14,1952,1069,caution,1,0,171.3,1,1642
+"Below 3.2 kHz, limits from XJTU-SY",IMS,1-3,inner,827.6,800.2,0.5,,,,0,1952,0,alarm,0,1,827.6,1,0
+"Below 3.2 kHz, limits from XJTU-SY",IMS,1-4,ball,827.6,599.9,0.5,602.9,224.7,953,1,1040,291,caution,1,0,286.2,1,1.348e+04
+"Below 3.2 kHz, limits from XJTU-SY",IMS,1-4,ball,827.6,599.9,0.5,803.7,23.87,38,0,1040,0,alarm,1,0,803.9,1,1432
+"Below 3.2 kHz, limits from XJTU-SY",IMS,2-1,outer,163.5,87,0.5,121.8,41.67,250,0,378,0,caution,1,0,122.1,1,2500
+"Below 3.2 kHz, limits from XJTU-SY",IMS,2-1,outer,163.5,87,0.5,121.8,41.67,250,0,378,0,alarm,1,0,122.1,1,2500
+"Below 3.2 kHz, limits from XJTU-SY",IMS,2-2,,163.5,87,0.5,,,,0,378,0,caution,1,0,145.8,0,0
+"Below 3.2 kHz, limits from XJTU-SY",IMS,2-2,,163.5,87,0.5,,,,0,378,0,alarm,1,0,153.4,0,0
+"Below 3.2 kHz, limits from XJTU-SY",IMS,2-3,,163.5,87,0.5,,,,0,378,0,caution,1,0,144.9,0,0
+"Below 3.2 kHz, limits from XJTU-SY",IMS,2-3,,163.5,87,0.5,,,,0,378,0,alarm,0,0,163.5,0,0
+"Below 3.2 kHz, limits from XJTU-SY",IMS,2-4,,163.5,87,0.5,,,,0,378,0,caution,1,0,139.8,0,0
+"Below 3.2 kHz, limits from XJTU-SY",IMS,2-4,,163.5,87,0.5,,,,0,378,0,alarm,1,0,139.9,0,0
+"Below 3.2 kHz, limits from XJTU-SY",IMS,3-1,,1073,1035,0.5,,,,0,5952,0,caution,1,0,1050,0,0
+"Below 3.2 kHz, limits from XJTU-SY",IMS,3-1,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1063,0,0
+"Below 3.2 kHz, limits from XJTU-SY",IMS,3-2,,1073,1035,0.5,,,,0,5952,0,caution,1,0,1048,0,0
+"Below 3.2 kHz, limits from XJTU-SY",IMS,3-2,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1053,0,0
+"Below 3.2 kHz, limits from XJTU-SY",IMS,3-3,outer,1073,1035,0.5,1046,27.33,164,0,5952,0,caution,1,0,1046,1,1640
+"Below 3.2 kHz, limits from XJTU-SY",IMS,3-3,outer,1073,1035,0.5,1049,24.17,145,0,5952,0,alarm,1,0,1049,1,1450
+"Below 3.2 kHz, limits from XJTU-SY",IMS,3-4,,1073,1035,0.5,,,,1,5952,25,caution,1,0,400.3,0,0
+"Below 3.2 kHz, limits from XJTU-SY",IMS,3-4,,1073,1035,0.5,,,,0,5952,0,alarm,1,0,1047,0,0
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,1_1,unknown,7.783,3.467,0.5,3.467,4.317,1554,10,1238,382,caution,1,0,0.3444,1,259
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,1_1,unknown,7.783,3.467,0.5,,,,0,1238,0,alarm,0,1,7.783,1,0
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,1_2,unknown,2.417,2.25,0.5,2.294,0.1222,44,2,800,3,caution,1,0,0.9083,1,7.333
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,1_2,unknown,2.417,2.25,0.5,,,,0,800,0,alarm,0,1,2.417,1,0
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,2_1,unknown,2.528,0.02778,0.5,0.04444,2.483,894,0,0,0,caution,1,0,0.2944,1,149
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,2_1,unknown,2.528,0.02778,0.5,,,,0,0,0,alarm,0,1,2.528,1,0
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,2_2,unknown,2.211,0.02778,0.5,0.05,2.161,778,0,0,0,caution,1,0,0.3,1,129.7
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,2_2,unknown,2.211,0.02778,0.5,2.067,0.1444,52,0,0,0,alarm,0,1,2.211,1,8.667
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,3_1,unknown,1.428,1.336,0.5,1.369,0.05833,21,1,471,3,caution,1,0,0.3139,1,3.5
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,3_1,unknown,1.428,1.336,0.5,,,,0,471,0,alarm,0,1,1.428,1,0
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,3_2,unknown,4.544,4.4,0.5,4.406,0.1389,50,2,1574,1251,caution,1,0,0.325,1,8.333
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,3_2,unknown,4.544,4.4,0.5,,,,0,1574,0,alarm,0,1,4.544,1,0
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,1_3,unknown,6.594,3.794,0.5,3.794,2.8,1008,7,1356,324,caution,1,0,2.739,1,168
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,1_3,unknown,6.594,3.794,0.5,,,,0,1356,0,alarm,0,1,6.594,1,0
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,1_4,unknown,3.964,2.719,0.5,3.017,0.9472,341,9,969,305,caution,1,0,0.3611,1,56.83
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,1_4,unknown,3.964,2.719,0.5,,,,0,969,0,alarm,0,1,3.964,1,0
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,1_5,unknown,6.839,6.683,0.5,6.703,0.1361,49,0,2396,0,caution,0,1,6.839,1,8.167
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,1_5,unknown,6.839,6.683,0.5,6.706,0.1333,48,0,2396,0,alarm,0,1,6.839,1,8
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,1_6,unknown,6.797,6.683,0.5,6.717,0.08056,29,5,2396,58,caution,1,0,0.9056,1,4.833
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,1_6,unknown,6.797,6.683,0.5,,,,0,2396,0,alarm,0,1,6.797,1,0
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,1_7,unknown,6.272,6.056,0.5,6.147,0.125,45,0,2170,0,caution,0,1,6.272,1,7.5
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,1_7,unknown,6.272,6.056,0.5,,,,0,2170,0,alarm,0,1,6.272,1,0
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,2_3,unknown,5.428,5.392,0.5,5.408,0.01944,7,2,1931,188,caution,1,0,0.2778,1,1.167
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,2_3,unknown,5.428,5.392,0.5,,,,0,1931,0,alarm,0,1,5.428,1,0
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,2_4,unknown,2.083,2.053,0.5,2.053,0.03056,11,7,729,88,caution,1,0,1,1,1.833
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,2_4,unknown,2.083,2.053,0.5,2.053,0.03056,11,1,729,4,alarm,0,1,2.083,1,1.833
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,2_5,unknown,6.417,6.383,0.5,6.406,0.01111,4,7,2288,84,caution,1,0,0.3722,1,0.6667
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,2_5,unknown,6.417,6.383,0.5,,,,0,2288,0,alarm,0,1,6.417,1,0
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,1,671,27,caution,1,0,0.4694,1,1.833
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,2_6,unknown,1.944,1.892,0.5,1.914,0.03056,11,0,671,0,alarm,0,1,1.944,1,1.833
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,2_7,unknown,0.6361,0.6139,0.5,0.6139,0.02222,8,1,211,16,caution,0,1,0.6361,1,1.333
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,2_7,unknown,0.6361,0.6139,0.5,,,,0,211,0,alarm,0,1,0.6361,1,0
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,3_3,unknown,1.203,0.8028,0.5,1.181,0.02222,8,0,279,0,caution,0,1,1.203,1,1.333
+"Below 3.2 kHz, limits from XJTU-SY",FEMTO,3_3,unknown,1.203,0.8028,0.5,1.181,0.02222,8,0,279,0,alarm,0,1,1.203,1,1.333

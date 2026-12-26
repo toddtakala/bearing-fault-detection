@@ -1,0 +1,29 @@
+running_time,model,trained_on,loss,covered,above,below,within_2x,log_error,width
+False,"Bayesian, own rate",XJTU-SY,0.62,0.4816,0.04371,0.4746,0.1796,1.726,2.761
+False,"Bayesian, own rate",both,0.5952,0.5286,0.001908,0.4695,0.2284,1.686,3.009
+False,"Bayesian, own rate",other IMS tests,0.4473,0.6734,0.02636,0.3002,0.3632,1.293,3.573
+False,"Bayesian, two signals",XJTU-SY,0.4461,0.4356,0.0584,0.506,0.2538,1.303,2.46
+False,"Bayesian, two signals",both,0.4325,0.5123,0.01236,0.4754,0.2623,1.293,2.702
+False,"Bayesian, two signals",other IMS tests,0.3928,0.655,0.02658,0.3184,0.2395,1.189,3.339
+False,Boosting,XJTU-SY,1.037,0.07015,0.9253,0.00451,0.01974,2.611,3.374
+False,Boosting,both,0.6798,0.308,0.6785,0.01353,0.1916,1.844,3.455
+False,Brownian motion with drift,XJTU-SY,1.003,0.05166,0.9341,0.01428,0.02303,2.391,1.749
+False,Brownian motion with drift,both,0.4697,0.6466,0.3376,0.01574,0.2496,1.352,2.902
+False,Brownian motion with drift,other IMS tests,0.3359,0.4751,0.1925,0.3324,0.2876,0.9727,1.819
+False,"No vibration, survival only",XJTU-SY,0.4258,0.8159,0.155,0.02908,0.3922,1.299,5.193
+False,"No vibration, survival only",both,0.3848,0.9348,0.02017,0.04498,0.3878,1.204,5.734
+False,"No vibration, survival only",other IMS tests,0.4737,0.9113,0,0.08872,0.238,1.474,6.835
+True,"Bayesian, own rate",XJTU-SY,0.6884,0.4628,0.01802,0.5192,0.1836,1.87,2.765
+True,"Bayesian, own rate",both,0.6848,0.4707,0.001908,0.5274,0.2331,1.872,3.008
+True,"Bayesian, own rate",other IMS tests,0.5747,0.5139,0.02861,0.4575,0.3369,1.594,3.568
+True,"Bayesian, two signals",XJTU-SY,0.5557,0.3997,0.03271,0.5676,0.2327,1.536,2.465
+True,"Bayesian, two signals",both,0.5569,0.4428,0.01354,0.5436,0.2343,1.554,2.7
+True,"Bayesian, two signals",other IMS tests,0.531,0.5667,0.03611,0.3972,0.1994,1.524,3.338
+True,Boosting,XJTU-SY,0.8606,0.1962,0.7993,0.00451,0.07016,2.184,3.4
+True,Boosting,both,0.5381,0.5288,0.4577,0.01353,0.2479,1.507,3.49
+True,Brownian motion with drift,XJTU-SY,0.8273,0.1856,0.7956,0.01879,0.1124,2.014,1.749
+True,Brownian motion with drift,both,0.3999,0.6677,0.2985,0.03378,0.3566,1.153,2.746
+True,Brownian motion with drift,other IMS tests,0.395,0.3496,0.1576,0.4928,0.2994,1.076,1.727
+True,"No vibration, survival only",XJTU-SY,0.395,0.8866,0.0815,0.03193,0.3335,1.262,5.184
+True,"No vibration, survival only",both,0.3711,0.9392,0.01172,0.04911,0.3783,1.168,5.661
+True,"No vibration, survival only",other IMS tests,0.5856,0.7793,0,0.2207,0.1739,1.749,7.308

@@ -1,0 +1,24 @@
+[project]
+name = "bvib"
+version = "0.1.0"
+description = "Bearing fault detection and remaining life from vibration data, evaluated by bearing and by rig"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+  "numpy", "scipy", "pandas", "pyarrow", "duckdb>=1.0", "matplotlib",
+  "scikit-learn", "statsmodels", "lifelines", "PyWavelets",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

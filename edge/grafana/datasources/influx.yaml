@@ -1,0 +1,10 @@
+apiVersion: 1
+datasources:
+  - name: bvib
+    uid: bvib
+    type: influxdb
+    access: proxy
+    url: http://influxdb:8086
+    isDefault: true
+    jsonData: {version: Flux, organization: bvib, defaultBucket: bvib}
+    secureJsonData: {token: "$__file{/secrets/influx.token}"}

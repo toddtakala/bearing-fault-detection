@@ -1,0 +1,6 @@
+at_s,who,what
+2.7,detector,stream is back (recording 0)
+18.7,test,detector's network cut
+34.0,broker,detector offline
+48.9,test,detector's network restored
+58.7,broker,detector online

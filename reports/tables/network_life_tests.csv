@@ -1,0 +1,124 @@
+seed,rig,bearing,fault,when,inner,said
+0,IMS,1-3,inner,RMS alarm,0.191,outer
+0,IMS,1-3,inner,confirmed alarm,0.148,outer
+0,IMS,1-3,inner,end,0.0942,outer
+0,IMS,2-1,outer,RMS alarm,0.0232,outer
+0,IMS,2-1,outer,confirmed alarm,0.0232,outer
+0,IMS,2-1,outer,end,0.0215,outer
+0,IMS,3-3,outer,RMS alarm,0.0189,outer
+0,IMS,3-3,outer,confirmed alarm,0.0189,outer
+0,IMS,3-3,outer,end,0.328,outer
+0,XJTU,1_1,outer,RMS alarm,0.348,outer
+0,XJTU,1_1,outer,confirmed alarm,0.184,outer
+0,XJTU,1_1,outer,end,0.203,outer
+0,XJTU,1_2,outer,RMS alarm,0.0916,outer
+0,XJTU,1_2,outer,confirmed alarm,0.27,outer
+0,XJTU,1_2,outer,end,0.054,outer
+0,XJTU,1_3,outer,RMS alarm,0.103,outer
+0,XJTU,1_3,outer,confirmed alarm,0.179,outer
+0,XJTU,1_3,outer,end,0.382,outer
+0,XJTU,2_1,inner,RMS alarm,0.335,outer
+0,XJTU,2_1,inner,confirmed alarm,0.598,inner
+0,XJTU,2_1,inner,end,0.392,outer
+0,XJTU,2_2,outer,RMS alarm,0.0132,outer
+0,XJTU,2_2,outer,confirmed alarm,0.00236,outer
+0,XJTU,2_2,outer,end,0.0502,outer
+0,XJTU,2_4,outer,RMS alarm,0.103,outer
+0,XJTU,2_4,outer,confirmed alarm,0.291,outer
+0,XJTU,2_4,outer,end,0.178,outer
+0,XJTU,2_5,outer,RMS alarm,0.0137,outer
+0,XJTU,2_5,outer,confirmed alarm,0.00149,outer
+0,XJTU,2_5,outer,end,0.0117,outer
+0,XJTU,3_1,outer,RMS alarm,0.000574,outer
+0,XJTU,3_1,outer,confirmed alarm,0.000574,outer
+0,XJTU,3_1,outer,end,0.387,outer
+0,XJTU,3_3,inner,RMS alarm,0.0142,outer
+0,XJTU,3_3,inner,end,5.21e-05,outer
+0,XJTU,3_4,inner,RMS alarm,0.251,outer
+0,XJTU,3_4,inner,confirmed alarm,0.251,outer
+0,XJTU,3_4,inner,end,0.473,outer
+0,XJTU,3_5,outer,RMS alarm,0.0123,outer
+0,XJTU,3_5,outer,confirmed alarm,0.0123,outer
+0,XJTU,3_5,outer,end,0.0656,outer
+1,IMS,1-3,inner,RMS alarm,0.184,outer
+1,IMS,1-3,inner,confirmed alarm,0.0753,outer
+1,IMS,1-3,inner,end,0.343,outer
+1,IMS,2-1,outer,RMS alarm,0.0752,outer
+1,IMS,2-1,outer,confirmed alarm,0.0752,outer
+1,IMS,2-1,outer,end,0.71,inner
+1,IMS,3-3,outer,RMS alarm,0.00422,outer
+1,IMS,3-3,outer,confirmed alarm,0.00422,outer
+1,IMS,3-3,outer,end,0.255,outer
+1,XJTU,1_1,outer,RMS alarm,0.0991,outer
+1,XJTU,1_1,outer,confirmed alarm,0.112,outer
+1,XJTU,1_1,outer,end,6.14e-07,outer
+1,XJTU,1_2,outer,RMS alarm,0.00365,outer
+1,XJTU,1_2,outer,confirmed alarm,1.08e-05,outer
+1,XJTU,1_2,outer,end,0.00937,outer
+1,XJTU,1_3,outer,RMS alarm,0.000441,outer
+1,XJTU,1_3,outer,confirmed alarm,2.08e-06,outer
+1,XJTU,1_3,outer,end,2.59e-05,outer
+1,XJTU,2_1,inner,RMS alarm,0.0793,outer
+1,XJTU,2_1,inner,confirmed alarm,0.158,outer
+1,XJTU,2_1,inner,end,0.18,outer
+1,XJTU,2_2,outer,RMS alarm,0.00326,outer
+1,XJTU,2_2,outer,confirmed alarm,0.00327,outer
+1,XJTU,2_2,outer,end,0.000871,outer
+1,XJTU,2_4,outer,RMS alarm,0.00146,outer
+1,XJTU,2_4,outer,confirmed alarm,0.000165,outer
+1,XJTU,2_4,outer,end,0.019,outer
+1,XJTU,2_5,outer,RMS alarm,0.0114,outer
+1,XJTU,2_5,outer,confirmed alarm,0.0022,outer
+1,XJTU,2_5,outer,end,0.00128,outer
+1,XJTU,3_1,outer,RMS alarm,1e-06,outer
+1,XJTU,3_1,outer,confirmed alarm,1e-06,outer
+1,XJTU,3_1,outer,end,0.00831,outer
+1,XJTU,3_3,inner,RMS alarm,0.00145,outer
+1,XJTU,3_3,inner,end,0.00143,outer
+1,XJTU,3_4,inner,RMS alarm,0.00392,outer
+1,XJTU,3_4,inner,confirmed alarm,0.00392,outer
+1,XJTU,3_4,inner,end,0.301,outer
+1,XJTU,3_5,outer,RMS alarm,6.39e-05,outer
+1,XJTU,3_5,outer,confirmed alarm,6.39e-05,outer
+1,XJTU,3_5,outer,end,0.00103,outer
+2,IMS,1-3,inner,RMS alarm,0.028,outer
+2,IMS,1-3,inner,confirmed alarm,0.0848,outer
+2,IMS,1-3,inner,end,0.0977,outer
+2,IMS,2-1,outer,RMS alarm,0.969,inner
+2,IMS,2-1,outer,confirmed alarm,0.969,inner
+2,IMS,2-1,outer,end,0.581,inner
+2,IMS,3-3,outer,RMS alarm,0.603,inner
+2,IMS,3-3,outer,confirmed alarm,0.603,inner
+2,IMS,3-3,outer,end,0.561,inner
+2,XJTU,1_1,outer,RMS alarm,0.494,outer
+2,XJTU,1_1,outer,confirmed alarm,0.141,outer
+2,XJTU,1_1,outer,end,9.78e-05,outer
+2,XJTU,1_2,outer,RMS alarm,0.00177,outer
+2,XJTU,1_2,outer,confirmed alarm,0.00432,outer
+2,XJTU,1_2,outer,end,0.0403,outer
+2,XJTU,1_3,outer,RMS alarm,0.000415,outer
+2,XJTU,1_3,outer,confirmed alarm,3.04e-05,outer
+2,XJTU,1_3,outer,end,3.69e-05,outer
+2,XJTU,2_1,inner,RMS alarm,0.477,outer
+2,XJTU,2_1,inner,confirmed alarm,0.761,inner
+2,XJTU,2_1,inner,end,0.189,outer
+2,XJTU,2_2,outer,RMS alarm,0.0283,outer
+2,XJTU,2_2,outer,confirmed alarm,0.00322,outer
+2,XJTU,2_2,outer,end,0.00112,outer
+2,XJTU,2_4,outer,RMS alarm,0.175,outer
+2,XJTU,2_4,outer,confirmed alarm,0.228,outer
+2,XJTU,2_4,outer,end,0.231,outer
+2,XJTU,2_5,outer,RMS alarm,0.0133,outer
+2,XJTU,2_5,outer,confirmed alarm,9.75e-06,outer
+2,XJTU,2_5,outer,end,4.63e-05,outer
+2,XJTU,3_1,outer,RMS alarm,0.000242,outer
+2,XJTU,3_1,outer,confirmed alarm,0.000242,outer
+2,XJTU,3_1,outer,end,0.0433,outer
+2,XJTU,3_3,inner,RMS alarm,0.0313,outer
+2,XJTU,3_3,inner,end,0.000746,outer
+2,XJTU,3_4,inner,RMS alarm,0.0222,outer
+2,XJTU,3_4,inner,confirmed alarm,0.0222,outer
+2,XJTU,3_4,inner,end,0.792,inner
+2,XJTU,3_5,outer,RMS alarm,0.203,outer
+2,XJTU,3_5,outer,confirmed alarm,0.203,outer
+2,XJTU,3_5,outer,end,0.372,outer

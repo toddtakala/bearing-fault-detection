@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+data/raw/
+data/processed/
+reports/audit_*.csv
+edge/secrets/
+edge/load-machines.json
+figures_dark/
