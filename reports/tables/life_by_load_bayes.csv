@@ -1,0 +1,15 @@
+rig,lives used,prior,shape,lo,hi,chance_of_wear_out
+XJTU,own lives,flat,1.358,0.8649,2.004,0.8775
+XJTU,all three rigs,published shapes,1.455,1.039,1.932,0.9665
+XJTU,all three rigs,"published shapes, rigs closer",1.497,1.131,1.929,0.99
+XJTU,all three rigs,vague,1.487,1,2.042,0.952
+XJTU,without FEMTO,published shapes,1.33,0.9215,1.858,0.9059
+FEMTO,own lives,flat,1.803,1.229,2.506,0.9926
+FEMTO,all three rigs,published shapes,1.595,1.182,2.145,0.9941
+FEMTO,all three rigs,"published shapes, rigs closer",1.549,1.18,2.003,0.9954
+FEMTO,all three rigs,vague,1.714,1.233,2.342,0.9952
+Ferrara,own lives,flat,1.763,0.5109,3.903,0.8033
+Ferrara,all three rigs,published shapes,1.521,0.9877,2.29,0.9478
+Ferrara,all three rigs,"published shapes, rigs closer",1.521,1.122,2.025,0.9862
+Ferrara,all three rigs,vague,1.66,0.9029,2.956,0.9279
+Ferrara,without FEMTO,published shapes,1.358,0.8322,2.231,0.8642

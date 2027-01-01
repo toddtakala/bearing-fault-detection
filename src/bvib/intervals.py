@@ -184,23 +184,53 @@ def percentile_interval(x, q, level=LEVEL, floor=0.0, ceiling=np.inf):
 # --- the shape of a Weibull fitted to lives: the estimate over the truth has the same distribution whatever the truth is ---------------------
 
 
-def weibull_shape(x):
-    """Maximum likelihood shape. x: ... x n, all positive."""
-    y = np.log(x)
-    y = y - y.max(-1, keepdims=True)
-    k = 1.2 / np.maximum(y.std(-1), 1e-9)
+def weibull_shape(*groups):
+    """Maximum likelihood shape. Each group is ... x n, all positive. With several groups, one shape is fitted and each group keeps its own scale."""
+    y = [np.log(x) - np.log(x).max(-1, keepdims=True) for x in map(np.asarray, groups)]
+    n = np.array([v.shape[-1] for v in y])
+    share = n / n.sum()
+    k = 1.2 / np.maximum(np.sqrt(sum(w * v.var(-1) for w, v in zip(share, y))), 1e-9)
+    mean = sum(w * v.mean(-1) for w, v in zip(share, y))
     for _ in range(60):                                                       # Newton's method on 1/k + mean(y) - weighted mean(y)
-        e = np.exp(k[..., None] * y)
-        a, b, c = e.sum(-1), (e * y).sum(-1), (e * y * y).sum(-1)
-        f, df = 1 / k + y.mean(-1) - b / a, -1 / k**2 - (c / a - (b / a)**2)
+        f, df = 1 / k + mean, -1 / k**2
+        for w, v in zip(share, y):
+            e = np.exp(k[..., None] * v)
+            a, b, c = e.sum(-1), (e * v).sum(-1), (e * v * v).sum(-1)
+            f, df = f - w * b / a, df - w * (c / a - (b / a)**2)
         k = np.maximum(k - f / df, k / 3)
     return k
 
 
-def shape_interval(x, level=LEVEL, reps=20000, seed=0):
-    """Exact for Weibull lives (Thoman, Bain and Antle, 1969)."""
-    n = np.shape(x)[-1]
-    pivot = weibull_shape(np.random.default_rng(seed).weibull(1.0, (reps, n)))
-    k = weibull_shape(np.asarray(x, float))
+def _drawn(groups, reps, seed):
+    rng = np.random.default_rng(seed)
+    return [rng.weibull(1.0, (reps, np.shape(x)[-1])) for x in groups]
+
+
+def shape_interval(*groups, level=LEVEL, reps=20000, seed=0):
+    """Exact for Weibull lives (Thoman, Bain and Antle, 1969), and for groups that share a shape but not a scale."""
+    pivot, k = weibull_shape(*_drawn(groups, reps, seed)), weibull_shape(*groups)
     lo, hi = np.quantile(pivot, [(1 - level) / 2, (1 + level) / 2])
     return k / hi, k / lo
+
+
+def shape_centered(*groups, reps=20000, seed=0):
+    """The shape corrected for running high in small samples: as likely to be above the truth as below it."""
+    return weibull_shape(*groups) / np.median(weibull_shape(*_drawn(groups, reps, seed)))
+
+
+def _loglik(k, groups):
+    return sum(v.shape[-1] * (np.log(k) - np.log((v**k[..., None]).mean(-1)) - 1) + (k - 1) * np.log(v).sum(-1) for v in groups)
+
+
+def groups_differ(groups, what="scale", reps=20000, seed=0):
+    """Likelihood ratio test on Weibull lives, and its chance under no difference, simulated (the statistic doesn't depend on the true shape or
+    scales). what="scale": do the groups need their own scales, given one shape? "shape": do they need their own shapes as well?"""
+    def ratio(g):
+        g = [np.asarray(v, float) for v in g]
+        own = _loglik(weibull_shape(*g), g)
+        if what == "scale":
+            one = np.concatenate(g, -1)
+            return 2 * (own - _loglik(weibull_shape(one), [one]))
+        return 2 * (sum(_loglik(weibull_shape(v), [v]) for v in g) - own)
+    seen, null = ratio(groups), ratio(_drawn(groups, reps, seed))
+    return float(seen), float((1 + (null >= seen).sum()) / (1 + reps))

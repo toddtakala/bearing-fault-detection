@@ -53,12 +53,13 @@ if none does. Two choices depart from it, and both were made before seeing what 
 | 25th percentile of warning, hours | 0.5 | 0.2–1.5 | 0–1.6 |
 | Accuracy of the fault-line rule, new Paderborn bearings | 80% | 72–88 | 63–85 |
 | Accuracy of the shape classifier, same test | 44% | 31–56 | 31–58 |
-| Weibull shape of life | 0.8 | 0.7–1.1 | 0.5–1.0 |
+| Weibull shape of life, all loads on one line | 0.8 | 0.7–1.1 | 0.5–1.0 |
 
 `paper_intervals.csv` has them all.
 
 **What still stands.** The confirmed alarm's interval stays below 100% from a failure cost of 5 upward. Both Ferrara predictions held, and both costs stay under
-100%. On new Paderborn bearings the fault-line rule and the shape classifier still don't overlap. Lives still show no wear-out age.
+100%. On new Paderborn bearings the fault-line rule and the shape classifier still don't overlap. This page also said that lives still show no wear-out age.
+That was wrong: the fit mixed three loads ([decision.md](decision.md#do-these-bearings-wear-out)).
 
 **What got weaker.** The caution's interval still passes 100% when a failure costs 20; before, it stopped there. The Ferrara cost of 10% could be as high as 46%. The
 savings from the cost-chosen limit on XJTU-SY and IMS no longer carry an interval that excludes zero.

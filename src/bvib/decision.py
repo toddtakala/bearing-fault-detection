@@ -6,6 +6,7 @@ over the total running time, which is the long-run average when every change put
 from dataclasses import dataclass
 
 import numpy as np
+from scipy.special import gamma
 from scipy.stats import weibull_min
 
 # --- delay-time model: a fault starts at X, and failure follows Y later (Aven and Jensen, Stochastic Models in Reliability, 5.5.1) ----------
@@ -120,6 +121,16 @@ def outcome(b, lead, every=None, phases=8):
 
 def age_change(b, T):
     return np.array([1, 0, T, 0]) if T < b.hours[-1] else np.array([0, int(b.failed), b.hours[-1], 0])
+
+
+def best_age(shape, scale, r):
+    """The change age with the lowest long-run cost for Weibull lives, when a failure costs r planned changes. Infinite when waiting for failure is cheapest."""
+    t = np.geomspace(1e-3, 8, 4000)                                           # in units of the scale
+    S = np.exp(-t**shape)
+    up = t[0] + np.concatenate([[0], np.cumsum(np.diff(t) * (S[1:] + S[:-1]) / 2)])
+    c = (S + r * (1 - S)) / up
+    i = int(c.argmin())
+    return scale * t[i] if c[i] < (1 - 1e-4) * r / gamma(1 + 1 / shape) else np.inf
 
 
 def rate(o, r, ci=0.0):

@@ -71,3 +71,28 @@ def test_weibull_shape_matches_scipy():
     assert I.weibull_shape(x) == pytest.approx(weibull_min.fit(x, floc=0)[0], rel=1e-3)
     lo, hi = I.shape_interval(x)
     assert lo < 0.8 < hi
+
+
+def test_one_shape_for_groups_with_their_own_scales():
+    rng = np.random.default_rng(1)
+    g = [s * rng.weibull(1.6, 400) for s in (2, 6, 30)]
+    assert I.weibull_shape(g[0]) == pytest.approx(weibull_min.fit(g[0], floc=0)[0], rel=1e-3)
+    assert I.weibull_shape(*g) == pytest.approx(1.6, rel=0.06)
+    assert I.weibull_shape(*g) == pytest.approx(I.weibull_shape(g[0], 7 * g[1], g[2] / 9), rel=1e-9)     # units don't matter
+    assert I.weibull_shape(np.concatenate(g)) < 1                                                       # pooled, wear-out is hidden
+
+
+def test_grouped_shape_interval_holds_the_truth():
+    rng = np.random.default_rng(2)
+    g = [s * rng.weibull(1.6, (1500, 5)) for s in (2, 6, 30)]
+    lo, hi = I.shape_interval(*g, reps=6000)
+    assert np.mean((lo < 1.6) & (1.6 < hi)) == pytest.approx(0.9, abs=0.025)
+    assert np.mean(I.shape_centered(*g, reps=6000) > 1.6) == pytest.approx(0.5, abs=0.04)
+
+
+def test_groups_differ_only_when_they_do():
+    rng = np.random.default_rng(3)
+    u = [rng.weibull(1.6, 5) for _ in range(3)]
+    assert I.groups_differ([s * v for s, v in zip((2, 12, 90), u)], reps=3000)[1] < 0.01
+    false = [I.groups_differ(list(rng.weibull(0.8, (3, 5))), w, reps=400, seed=i)[1] < 0.1 for i in range(150) for w in ("scale", "shape")]
+    assert np.mean(false[::2]) == pytest.approx(0.1, abs=0.07) and np.mean(false[1::2]) == pytest.approx(0.1, abs=0.07)

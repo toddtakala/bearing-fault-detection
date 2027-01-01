@@ -91,7 +91,7 @@ python scripts/diagnose_reference.py
 python scripts/extract_waves.py; python scripts/diagnose_network.py        # PyTorch on the CPU, up to an hour on 20 cores
 python scripts/predict_life.py; python scripts/predict_life.py --running-time; python scripts/finish_life.py; python scripts/phase4_figures.py
 python scripts/life_risk.py; python scripts/risk_figure.py; python scripts/tune_life.py
-python scripts/decide.py; python scripts/finish_decision.py; python scripts/phase5_figures.py
+python scripts/decide.py; python scripts/finish_decision.py; python scripts/phase5_figures.py; python scripts/life_by_load.py
 python scripts/detect_onset.py; python scripts/network_seeds.py          # the second takes about an hour on 22 cores
 python scripts/extract_ferrara.py; python scripts/detect_ferrara.py; python scripts/detect_windturbine.py; python scripts/fourth_rig_figure.py   # docs/fourth-rig.md says where the data comes from
 python scripts/extract_impacts.py xjtu ims femto ferrara windturbine; python scripts/detect_impacts.py; python scripts/detect_windturbine_impacts.py; python scripts/check_impacts.py; python scripts/impact_figure.py   # docs/impact-alarm.md

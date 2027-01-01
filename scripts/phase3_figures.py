@@ -12,7 +12,7 @@ PANELS = [("CWRU", 4, "CWRU: 4 classes, 30 bearings", ["CWRU: windows shuffled",
            ["Paderborn: windows shuffled", "Paderborn: new load or speed, same bearings", "Paderborn: new bearings", "Paderborn: machined to real damage", "CWRU to Paderborn, real damage"],
            ["shuffled\nwindows", "new setting,\nsame bearings", "new\nbearings", "machined to\nreal damage", "trained on\nCWRU"])]
 s = pd.read_csv("reports/tables/diagnosis.csv").set_index(["model", "experiment"])
-p = pd.read_csv("reports/tables/paper_intervals.csv").query("where == 'Table 9'")      # the corrected intervals (docs/intervals.md)
+p = pd.read_csv("reports/tables/paper_intervals.csv").query("where == 'Table 10'")      # the corrected intervals (docs/intervals.md)
 p[["experiment", "model"]] = p.what.str.split(" | ", regex=False, expand=True).to_numpy()
 p = p.set_index(["model", "experiment"])
 s[["lo", "hi"]] = p[["lo", "hi"]].reindex(s.index)

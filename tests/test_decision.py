@@ -77,3 +77,10 @@ def test_threshold_model_reduces_to_delay_time_and_failure_chance_agrees():
 def test_luck_is_certain_when_every_bearing_is_the_same():
     good, base = np.array([[1, 0, 9, 0]] * 3), np.array([[0, 1, 10, 0]] * 3)
     assert C.luck(good, base, 5, 10, np.random.default_rng(0), 200) == 1
+
+
+def test_best_age_is_the_cheapest_and_needs_wear_out():
+    assert C.best_age(0.8, 5, 10) == np.inf and C.best_age(1.0, 5, 10) == np.inf
+    a, x = C.best_age(2.5, 4, 10), weibull_min(2.5, scale=4).rvs(200000, random_state=0)
+    cost = {t: (1 + 9 * (x <= t).mean()) / np.minimum(x, t).mean() for t in (0.7 * a, a, 1.4 * a)}
+    assert min(cost, key=cost.get) == a and a < 4

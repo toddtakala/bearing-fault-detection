@@ -2,7 +2,7 @@
 
 > The 90% intervals on this page are the plain bootstrap, which is too narrow for so few bearings. [intervals.md](intervals.md) has the corrected ones.
 
-Code: `src/bvib/decision.py`, `scripts/decide.py`, `scripts/finish_decision.py`, `scripts/phase5_figures.py`. Tests: `tests/test_decision.py`.
+Code: `src/bvib/decision.py`, `src/bvib/bayes.py`, `scripts/decide.py`, `scripts/finish_decision.py`, `scripts/phase5_figures.py`, `scripts/life_by_load.py`. Tests: `tests/test_decision.py`, `tests/test_bayes.py`.
 
 ## Rules, set before looking at results
 
@@ -31,10 +31,65 @@ XJTU-SY, 15-minute reaction time, cost against run to failure (100%):
 - **Acting on the alarm pays once a failure costs about twice a planned change.** At 10 times, it halves the cost.
 - **The two alarms cost about the same, but the confirmed one is the safer bet.** From a cost of 5 upward its 90% interval stays below 100%. The RMS alarm's reaches past
   100% until a failure costs 20 (and still does at 20 with the corrected intervals), because its false alarms on one long-lived bearing (3_2) throw away much of the running time.
-- **Changing at a fixed age doesn't work.** Lives fit a Weibull shape of 0.8 (0.7–1.1), so there is no clear wear-out age to change at. Tuning one on 14 bearings can cost far more than doing nothing.
+- **Changing at a fixed age didn't pay dependably.** Tuning one on 14 bearings can cost far more than doing nothing. Setting the age load by load was no more dependable
+  ([Do these bearings wear out?](#do-these-bearings-wear-out)).
 - **Tuning the alarm to the cost backfires.** With settings chosen on the other 14 bearings, the RMS alarm costs 79%, 107% and 83% at ratios of 3, 5 and 10, and 9% at 50. The choice hangs on one or two
   bearings. With this little data, a setting fixed in advance is more dependable. It could be improved, but these records can't say how.
 - **Reaction time matters as much as the alarm.** At a cost of 10, the confirmed alarm costs 31% with no delay, 47% with 15 minutes and 59% with an hour. Failures left go from 2 to 4 to 6.
+
+## Do these bearings wear out?
+
+**Corrected on January 1, 2027.** This page used to say that the lives fit a Weibull shape of 0.8, "so there is no clear wear-out age to change at". That was wrong. The fit put all 15 bearings on one
+line, and they ran at three loads with very different lives. Mixing short and long lives stretches the spread, which pulls the shape down and hides wear-out.
+
+![Weibull plots of the lives](../reports/figures/52_weibull_lives.png)
+
+| Weibull shape (90% interval) | All on one line | A scale for each load | Corrected for running high in small samples |
+|---|---|---|---|
+| XJTU-SY, 15 lives | 0.8 (0.5–1.0) | **1.7** (0.9–2.0) | 1.4 |
+| FEMTO, 17 lives | 1.8 (1.2–2.3) | **2.1** (1.2–2.5) | 1.8 |
+
+A shape above 1 means that failure gets more likely with age.
+
+- **XJTU-SY leans toward wear-out but doesn't settle it.** The interval still includes 1.
+- **FEMTO shows it,** pooled or not. Its loads are closer together in life, about 2 times apart against 12. Four of its runs never reached the level at which tests were said to stop, so some of those lives
+  may be cut short.
+- **The loads do differ on XJTU-SY.** If all three had the same typical life, a gap this large would turn up about twice in 1,000 tries. Nothing says that they need different shapes (p = 0.17).
+- **Pooling explains the 0.8.** Made-up bearings with a shape of 1.4 and these three typical lives read 0.8 when pooled.
+
+### With Bayes, the rigs inform each other
+
+Few lives are the problem here, so this fit brings in more: one shape for each rig, drawn around a shape common to all three, with a scale for every load. It starts from published shapes, about 1.1 for ball and
+roller bearings and 1.6 for one large group of rollers (Moyer, *ASM Handbook*, volume 19). Ferrara adds only its three bearings at 4 kN, because its other three ran at loads of their own.
+
+| XJTU-SY | Shape (90% range) | Chance that they wear out |
+|---|---|---|
+| Its own 15 lives, flat prior | 1.4 (0.9–2.0) | 88% |
+| **All three rigs, published shapes** | **1.5** (1.0–1.9) | **97%** |
+| The same, other reasonable priors | 1.5 | 95% and 99% |
+| The same without FEMTO | 1.3 (0.9–1.9) | 91% |
+
+On FEMTO the chance is above 99% every way. The priors were chosen after the lives had been seen, so this supports wear-out on XJTU-SY and doesn't prove it. In simulation at this shape, 5 bearings a load show wear-out
+in 42% of studies, 10 in 74% and 20 in 99%.
+
+### Wearing out made a change age worth setting on FEMTO, not on XJTU-SY
+
+Each bearing's age comes from the other bearings, and cost is a share of running to failure. The first row is the table above.
+
+| | XJTU-SY, failure costs 10 | 20 | FEMTO, failure costs 10 | 20 |
+|---|---|---|---|---|
+| Any load, cheapest age | 91% | 271% | 112% | 108% |
+| Own load, cheapest age | 80% | 142% | 68% | 63% |
+| Own load, best age for the fitted Weibull | 92% | 115% | 42% | 42% |
+| Own load, Bayes on this rig's lives | 84% | 76% | 53% | 41% |
+| Own load, Bayes on all three rigs | 107% | 98% | 64% | 42% |
+
+- **On XJTU-SY no age comes near the alarms,** which cost 46% and 47% at 10. Having few lives is not the main reason. In simulation at a shape of 1.45 the *right* age costs 78%, and one fitted to five bearings a
+  load averages 81%. Lives at one load vary too much.
+- **On FEMTO a change age does as well as the alarm,** whose caution costs 76% with a limit learned there and 96% with the frozen one. Its lives are closer together and its damage leaves little time to act.
+- **The scores are noisy.** At a shape of 1.45, a test on 15 bearings could put the cost at 10 anywhere from 42% to 117% by luck, so the order of the methods means little.
+
+All of this was worked out after seeing the results. Code: `src/bvib/bayes.py`, `scripts/life_by_load.py`. Tables: `life_by_load.csv`, `life_by_load_bayes.csv`, `life_by_load_cost.csv`, `life_by_load_worth.csv`.
 
 ## On the other rig
 
@@ -153,7 +208,7 @@ This treats the 15 as the whole truth, so it shows luck only, not doubt about th
 - **Failure costs 3 to 10 planned changes:** act when RMS and the fault line agree.
 - **A failure must not happen, or costs far more:** act on RMS, watched continuously or every 10 to 15 minutes on this rig, and check before changing if the check is good.
 - **Repair is slow:** start preparing at the RMS alarm.
-- **Don't change bearings by age,** and don't tune the alarm to cost on a handful of failures.
+- **Don't count on a change age** unless lives at one load sit close together, as on FEMTO. And don't tune the alarm to cost on a handful of failures.
 
 ## Checked
 
@@ -173,3 +228,4 @@ This treats the 15 as the whole truth, so it shows luck only, not doubt about th
 - The check's quality and all costs except the failure ratio are assumed, not measured.
 - An IMS bearing that hadn't failed when its test stopped counts as healthy, though some may have been damaged.
 - The theory assumes that the time to a fault and the time from fault to failure are unrelated. Their rank correlation is 0.23 (p = 0.41), which 15 bearings can't settle.
+  It also fits all three loads as one.

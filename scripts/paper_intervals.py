@@ -69,25 +69,25 @@ def main():
             cost("Table 6", f"XJTU-SY {level}, a failure costs {price}", lives([y for g, y in b if g == "XJTU"], price), price)
     b = np.array([y.hours[-1] for g, y in v["RMS alarm"] if g == "XJTU"])
     pick = np.random.default_rng(0).integers(0, 15, (4000, 15))
-    add("Section 4.4", "Weibull shape of life", I.weibull_shape(b), np.quantile(I.weibull_shape(b[pick]), [0.05, 0.95]), I.shape_interval(b))
+    add("Section 4.4", "Weibull shape of life, all loads on one line", I.weibull_shape(b), np.quantile(I.weibull_shape(b[pick]), [0.05, 0.95]), I.shape_interval(b))
 
-    # Table 9 and figure 6: balanced accuracy. The network has one run for each split; repeats are averaged as in diagnose_faults.summary
+    # Table 10: balanced accuracy. The network has one run for each split; repeats are averaged as in diagnose_faults.summary
     d = pd.concat([pd.read_csv(TABLES + n) for n in ("diagnosis_by_bearing.csv", "network_by_bearing.csv")])
     was = pd.concat([pd.read_csv(TABLES + n) for n in ("diagnosis.csv", "network.csv")]).drop_duplicates(["experiment", "model"]).set_index(["experiment", "model"])
     for (e, m), g in d.groupby(["experiment", "model"], sort=False):
         cls = [c.to_numpy() for _, c in g.groupby(["fault", "bearing"]).right.mean().groupby("fault")]
         if (e, m) in was.index and min(map(len, cls)) > 1:
             o = was.loc[(e, m)]
-            add("Table 9", f"{e} | {m}", np.mean([c.mean() for c in cls]), (o.lo, o.hi), I.balanced_interval(cls))
+            add("Table 10", f"{e} | {m}", np.mean([c.mean() for c in cls]), (o.lo, o.hi), I.balanced_interval(cls))
     h = pd.read_csv(TABLES + "healthy_reference_by_bearing.csv").groupby(["experiment", "model", "fault", "bearing"]).right.mean().unstack(0)
     e = (h["real|with"] - h["real|without"]).loc["Rule, strongest band"].dropna()
     cls = [c.to_numpy() for _, c in e.groupby("fault")]
-    add("Section 4.6", "gain from a healthy reference, real damage", np.mean([c.mean() for c in cls]), I.balanced_interval(cls, "percentile"), I.balanced_interval(cls, "t", bounds=(-1, 1)))
+    add("Section 4.8", "gain from a healthy reference, real damage", np.mean([c.mean() for c in cls]), I.balanced_interval(cls, "percentile"), I.balanced_interval(cls, "t", bounds=(-1, 1)))
 
     t = pd.DataFrame(rows)
     t.to_csv(TABLES + "paper_intervals.csv", index=False, float_format="%.4g")
     pd.set_option("display.width", 250, "display.max_rows", 500, "display.max_colwidth", 90)
-    print(t[(t["where"] != "Table 9") | t.what.str.contains("Paderborn")].round(3).to_string(index=False))
+    print(t[(t["where"] != "Table 10") | t.what.str.contains("Paderborn")].round(3).to_string(index=False))
 
     # Differences between two alarms: no method holds, so count the bearings instead
     recs = D.load_records() + FE.records()

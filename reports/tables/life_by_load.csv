@@ -1,0 +1,5 @@
+rig,fit,bearings,shape,lo,hi,centered,pooled_would_read,chance_same_scale,chance_same_shape,longest_over_shortest_scale
+XJTU,pooled,15,0.7987,0.5148,1.038,0.7487,,,,
+XJTU,each load its own scale,15,1.654,0.9144,1.99,1.401,0.8127,0.0015,0.1733,12.44
+FEMTO,pooled,17,1.802,1.201,2.311,1.71,,,,
+FEMTO,each load its own scale,17,2.087,1.223,2.506,1.809,1.629,0.1048,0.2269,2.188
