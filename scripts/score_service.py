@@ -3,7 +3,8 @@
     python scripts/score_service.py turbines      reads data/processed/service_turbines.parquet: machine, t (days), speed (rpm), rms, impact
     python scripts/score_service.py mill          reads data/processed/service_mill.parquet: the same, with machine the case number and after (True: after the repair)
 
-rms and impact are logs, from bvib.service.levels. Writes reports/tables/service_turbines.csv and service_mill.csv.
+rms and impact are logs, from bvib.service.levels. Writes reports/tables/service_turbines.csv, service_mill.csv and
+service_mill_other.csv.
 """
 import sys
 
@@ -110,6 +111,10 @@ def main():
     r.to_csv(io.ROOT / f"reports/tables/service_{which}.csv", index=False, float_format="%.4g")
     print(r.round(3).to_string(index=False), "\n")
     print({"turbines": judge_turbines, "mill": judge_mill}[which](r).round(3).to_string(index=False))
+    if which == "mill":   # the bearings at the machines' other ends, which were not changed: no prediction
+        o = mill(pd.read_parquet(io.ROOT / "data/processed/service_mill_other.parquet"))
+        o.to_csv(io.ROOT / "reports/tables/service_mill_other.csv", index=False, float_format="%.4g")
+        print("\nThe bearings at the other end\n", o.round(3).to_string(index=False))
 
 
 if __name__ == "__main__":

@@ -2,7 +2,9 @@
 import numpy as np
 import pandas as pd
 import pytest
+from scipy.io import savemat
 
+import extract_service as X
 import score_service as Q
 from bvib import service as S
 
@@ -101,3 +103,29 @@ def test_levels_leave_impacts_out_below_four_kilohertz():
 def test_scoring_stops_if_the_turbines_cannot_be_told_apart():
     with pytest.raises(SystemExit):
         Q.check_counts(farm())
+
+
+def test_turbine_five_is_timed_from_the_end_of_its_long_gap():
+    years = np.r_[np.linspace(0, 0.015, 35), 0.3327 + np.arange(100) / 730]
+    assert (X.paper_clock(years, 5)[:35] < 0).all() and X.paper_clock(years, 5)[35] == 0
+    assert X.paper_clock(years, 1)[35] == pytest.approx(0.3327 * X.YEAR)
+
+
+def test_mill_reader_takes_the_changed_bearing_and_the_lowest_rate(tmp_path, monkeypatch):
+    rng = np.random.default_rng(0)
+
+    def side(rates, label):
+        raw = np.empty((1, len(rates)), object)
+        for i, fs in enumerate(rates):
+            raw[0, i] = 2 * rng.standard_normal((1, 4 * fs))
+        n = len(rates)
+        return {"rawData": raw, "samplingRate": np.array([rates], float), "RPM": np.full((1, n), 1000.0), "time": np.array([f"2022-01-{i + 1:02d}T00:00:00" for i in range(n)]), "label": np.array([label])}
+
+    (tmp_path / "sca/9").mkdir(parents=True)
+    savemat(tmp_path / "sca/9/test.mat", {"faultOrigin": "FS", "DS": side([5120, 5120, 5120], [0, 0, 0]), "FS": side([5120, 2560, 5120], [3, 3, -1])})
+    savemat(tmp_path / "sca/9/train.mat", {"faultOrigin": "FS", "DS": side([5120, 5120], [0, 0]), "FS": side([5120, 5120], [0, 0])})
+    monkeypatch.setattr(X.io, "RAW", tmp_path)
+    d = pd.DataFrame(X._mill_case(9), columns=["machine", "changed", "after", "time", "speed", "rms", "impact"])
+    assert d.groupby(["changed", "after"]).size().to_dict() == {(False, False): 3, (False, True): 2, (True, False): 2, (True, True): 2}   # the machine-off recording is dropped
+    assert d[d.changed].impact.isna().all() and d[~d.changed].impact.notna().all()
+    assert d.rms[~d.changed].to_numpy() == pytest.approx(np.log(2), abs=0.03)

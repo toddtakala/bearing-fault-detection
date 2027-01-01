@@ -100,3 +100,26 @@ differs from its description, the change is written below the line, with its rea
 ---
 
 *Results are added below this line.*
+
+## Before scoring: what the turbine files showed (January 1, 2027)
+
+Written after the download and before any vibration level was computed. Only the number of recordings, their times and the shaft speeds had been read.
+
+- **Which turbine is which:** all six counts match the paper's Table 1 exactly, in order. DATASET06 is turbine 5, the faulty one.
+- **Turbine 5's clock.** Its file starts with 35 recordings over 5 days, then nothing for 116 days. The paper's Figure 8 starts its clock after that gap, 0.3327 years
+  into the file: with that shift every point drawn for turbine 5 falls on a recording, and with no shift they don't. The dates in the table above were read off that figure, so they are
+  on the paper's clock. Turbine 5's times are therefore counted from the first recording after the gap, and the 35 before it aren't used. The rules, dates and pass marks are unchanged.
+- **The other five** need no change. Their points match the files directly, turbine 1 after a shift of one day, which is ignored.
+- **How much can be scored,** worked out from speeds alone: 59% to 81% of the recordings at 1,000 rpm or more on the five healthy turbines, and 71% on turbine 5's first bearing.
+  The 30 days before its fault report hold 74 recordings, but only 13 at 1,000 rpm or more, so that prediction rests on 13 at most.
+
+## Before scoring: what the pulp mill files showed (January 1, 2027)
+
+Again written before any vibration level was computed, from dates, shaft speeds, sampling rates and the files' own descriptions.
+
+- **Two bearings to a case.** In eight cases the files hold the bearings at both ends of the machine, which the rules above didn't foresee. The one scored is the one each file names
+  as the fault's origin, because that is the bearing that was changed. The one at the other end is reported beside it, with no prediction.
+- **Case 9 has two sampling rates,** 2,560 and 5,120 Hz. By the rule above all of it is brought down to 2,560 Hz, which is too low for impacts. So impacts can be scored in 7 of the 10 bearing faults, not 8.
+- **Case 11's normal data comes first,** a year before its fault, and not after a repair. It is scored the same way, still with no prediction.
+- **"After the repair" isn't always right after.** It starts within 15 days in seven of the ten cases, but 2 months later in case 3, 4 months in case 7 and 9 months in case 5.
+- **How much can be scored,** worked out from dates and speeds alone: all 10 bearing faults for overall vibration and 7 for impacts. To pass, an alarm has to catch at least 6 of 10, or 4 of 7.
