@@ -1,0 +1,21 @@
+limit,level,caught,failures_left,false_per_1000,healthy_time_in_alarm_pct,cost_pct
+1.1,caution,6,0,2.421,75.3,142
+1.1,confirmed alarm,6,0,0,0,10.96
+1.2,caution,6,0,1.312,68.45,47.62
+1.2,confirmed alarm,6,0,0,0,10.96
+1.29,caution,6,0,1.513,60.01,36.96
+1.29,confirmed alarm,6,0,0,0,10.96
+1.4,caution,6,0,3.329,40.48,17.32
+1.4,confirmed alarm,6,0,0,0,10.95
+1.5,caution,6,0,1.009,7.133,16.08
+1.5,confirmed alarm,6,0,0,0,10.34
+1.75,caution,6,0,0,0,10.33
+1.75,confirmed alarm,6,0,0,0,10.33
+2,caution,6,0,0,0,10.31
+2,confirmed alarm,6,0,0,0,10.31
+2.5,caution,6,0,0,0,10.27
+2.5,confirmed alarm,6,0,0,0,10.27
+3,caution,6,0,0,0,10.23
+3,confirmed alarm,6,0,0,0,10.23
+4,caution,4,2,0,0,40.25
+4,confirmed alarm,4,2,0,0,40.25

@@ -1,5 +1,7 @@
 # What to do about an alarm (Phase 5)
 
+> The 90% intervals on this page are the plain bootstrap, which is too narrow for so few bearings. [intervals.md](intervals.md) has the corrected ones.
+
 Code: `src/bvib/decision.py`, `scripts/decide.py`, `scripts/finish_decision.py`, `scripts/phase5_figures.py`. Tests: `tests/test_decision.py`.
 
 ## Rules, set before looking at results
@@ -28,7 +30,7 @@ XJTU-SY, 15-minute reaction time, cost against run to failure (100%):
 
 - **Acting on the alarm pays once a failure costs about twice a planned change.** At 10 times, it halves the cost.
 - **The two alarms cost about the same, but the confirmed one is the safer bet.** From a cost of 5 upward its 90% interval stays below 100%. The RMS alarm's reaches past
-  100% until a failure costs 20, because its false alarms on one long-lived bearing (3_2) throw away much of the running time.
+  100% until a failure costs 20 (and still does at 20 with the corrected intervals), because its false alarms on one long-lived bearing (3_2) throw away much of the running time.
 - **Changing at a fixed age doesn't work.** Lives fit a Weibull shape of 0.8 (0.7–1.1), so there is no clear wear-out age to change at. Tuning one on 14 bearings can cost far more than doing nothing.
 - **Tuning the alarm to the cost backfires.** With settings chosen on the other 14 bearings, the RMS alarm costs 79%, 107% and 83% at ratios of 3, 5 and 10, and 9% at 50. The choice hangs on one or two
   bearings. With this little data, a setting fixed in advance is more dependable. It could be improved, but these records can't say how.

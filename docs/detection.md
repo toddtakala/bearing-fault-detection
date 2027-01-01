@@ -1,5 +1,7 @@
 # Detection and alarm limits (Phase 2)
 
+> The 90% intervals on this page are the plain bootstrap, which is too narrow for so few bearings. [intervals.md](intervals.md) has the corrected ones.
+
 Code: `src/bvib/detect.py`, `scripts/detect_faults.py`, `scripts/detect_sensitivity.py`, `scripts/finish_detection.py`. Tests: `tests/test_detect.py`.
 
 ## Rules, set before looking at results
@@ -62,7 +64,7 @@ with 41–47% of life as median warning. The second rule for when damage began g
 ## Limits
 
 - 15 failures on one rig and 4 on another, all accelerated.
-- Both rules for when damage began use RMS, which favors RMS as a detector.
+- Both rules for when damage began use RMS, which favors RMS as a detector. Section 13 of [checks.md](checks.md) repeats the results with rules that don't: the caution stands, and the confirmed alarm is less sure.
 - Short-lived bearings have few healthy recordings after their baseline, and 1_2 and 3_5 have none, so they say nothing about false alarms.
 
 ## How much warning to plan on (the P-F interval)

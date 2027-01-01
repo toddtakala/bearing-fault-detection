@@ -1,6 +1,6 @@
 import pytest
 
-from bvib.geometry import CWRU_DE, CWRU_FE
+from bvib.geometry import CWRU_DE, CWRU_FE, FERRARA
 
 
 # CWRU's own table: inner ring, outer ring, cage train, rolling element (which is 2 x BSF)
@@ -22,3 +22,11 @@ def test_femto_defect_orders():
     from bvib.geometry import FEMTO
     o = FEMTO.orders
     assert abs(o["bpfo"] - 5.611) < 0.002 and abs(o["bpfi"] - 7.389) < 0.002 and abs(o["bpfo"] + o["bpfi"] - 13) < 1e-9
+
+
+def test_ferrara_orders_match_the_data_paper():
+    # Table 3 of the data paper, at a shaft speed of 40 Hz
+    f = FERRARA.frequencies(40)
+    assert abs(f["bpfo"] - 195.8) < 0.1 and abs(f["bpfi"] - 284.2) < 0.1
+    assert abs(f["ftf"] - 16.3) < 0.1 and abs(f["bsf"] - 103.2) < 0.1
+

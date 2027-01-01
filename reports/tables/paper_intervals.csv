@@ -1,0 +1,135 @@
+where,what,value,old_lo,old_hi,lo,hi
+Table 3,"XJTU-SY Caution, start from rms",0.4571,0.2019,1.074,0.2105,1.232
+Table 3,"XJTU-SY Confirmed alarm, start from rms",0.4659,0.2455,0.7685,0.2349,0.8213
+Table 3,"XJTU-SY Caution, start from rms, lasting rise",0.4424,0.1946,1.003,0.21,1.202
+Table 3,"XJTU-SY Confirmed alarm, start from rms, lasting rise",0.5369,0.3051,0.8342,0.2813,0.8659
+Table 3,"XJTU-SY Caution, start from line",0.4525,0.1997,1.05,0.2112,1.224
+Table 3,"XJTU-SY Confirmed alarm, start from line",0.615,0.321,1.222,0.3148,1.234
+Table 3,"XJTU-SY Caution, start from kurtosis",0.5992,0.411,0.7824,0.3867,0.7955
+Table 3,"XJTU-SY Confirmed alarm, start from kurtosis",0.8304,0.6662,0.9467,0.6254,0.9595
+Table 3,"XJTU-SY Caution, start from latest",0.4876,0.2992,0.685,0.2935,0.7011
+Table 3,"XJTU-SY Confirmed alarm, start from latest",0.7234,0.5528,0.8895,0.5077,0.8826
+Table 4,hours P10,0.19,0,0.69,0,0.5667
+Table 4,hours P25,0.5083,0.2,1.49,0,1.583
+Table 4,hours P50,1.583,0.567,2.12,0.45,2.45
+Table 4,hours P75,2.284,1.65,4.02,1.583,19.27
+Table 4,hours P90,4.19,2.12,19.3,2.117,inf
+Table 4,share P10,0.05983,0,0.129,0,0.07278
+Table 4,share P25,0.07102,0.0603,0.376,0,0.4632
+Table 4,share P50,0.4632,0.0728,0.55,0.06925,0.5575
+Table 4,share P75,0.5536,0.488,0.73,0.4632,0.9037
+Table 4,share P90,0.7418,0.547,0.904,0.5497,1
+Table 5,Frozen,0.9627,0.5121,1.63,0.4225,1.746
+Table 5,Limits for the length,0.6755,0.3519,1.142,0.3522,1.276
+Table 5,One value a minute,0.6324,0.4118,0.8597,0.4152,0.8674
+Table 5,Learned on FEMTO,0.757,0.5626,0.9411,0.5547,0.9357
+Table 7,"caution, x1.75 (chosen by cost)",0.1033,0.1018,0.1073,0.101,0.4628
+Table 7,"confirmed alarm, x1.75 (chosen by cost)",0.1033,0.1018,0.1073,0.101,0.4628
+Table 7,"caution, x1.29 (set in advance)",0.3695,0.1904,0.7587,0.1,0.9471
+Table 7,"confirmed alarm, x1.29 (set in advance)",0.1096,0.102,0.1294,0.1006,0.4792
+Table 6,"XJTU-SY RMS alarm, a failure costs 2",0.9796,0.6575,2.075,0.579,3.865
+Table 6,"XJTU-SY RMS alarm, a failure costs 3",0.7619,0.4817,1.646,0.4322,2.204
+Table 6,"XJTU-SY RMS alarm, a failure costs 5",0.5877,0.3344,1.305,0.3107,1.458
+Table 6,"XJTU-SY RMS alarm, a failure costs 10",0.4571,0.2019,1.074,0.2105,1.232
+Table 6,"XJTU-SY RMS alarm, a failure costs 20",0.3918,0.1376,0.9641,0.1597,1.054
+Table 6,"XJTU-SY RMS alarm, a failure costs 50",0.3526,0.1015,0.8981,0.125,0.8979
+Table 6,"XJTU-SY Confirmed alarm, a failure costs 2",0.8679,0.6777,1.211,0.5592,1.351
+Table 6,"XJTU-SY Confirmed alarm, a failure costs 3",0.7004,0.5084,1.013,0.4368,1.075
+Table 6,"XJTU-SY Confirmed alarm, a failure costs 5",0.5664,0.3579,0.8685,0.3283,0.9396
+Table 6,"XJTU-SY Confirmed alarm, a failure costs 10",0.4659,0.2455,0.7685,0.2349,0.8213
+Table 6,"XJTU-SY Confirmed alarm, a failure costs 20",0.4157,0.179,0.7217,0.1878,0.7539
+Table 6,"XJTU-SY Confirmed alarm, a failure costs 50",0.3855,0.1347,0.6951,0.16,0.7025
+Section 4.4,Weibull shape of life,0.7987,0.7068,1.138,0.5148,1.038
+Table 9,"CWRU to Paderborn, machined | Boosting, lines",0.6809,0.6122,0.7622,0.5088,0.7647
+Table 9,"CWRU to Paderborn, machined | Boosting, lines + shape",0.3529,0.2322,0.4781,0.2365,0.5493
+Table 9,"CWRU to Paderborn, machined | Boosting, shape only",0.2466,0.1642,0.3163,0.1775,0.4533
+Table 9,"CWRU to Paderborn, machined | Logistic, lines",0.8073,0.7299,0.8842,0.5976,0.8628
+Table 9,"CWRU to Paderborn, machined | Rule, 2-5.5 kHz",0.766,0.685,0.8562,0.5613,0.8413
+Table 9,"CWRU to Paderborn, machined | Rule, strongest band",0.5842,0.4617,0.7222,0.4094,0.724
+Table 9,"CWRU to Paderborn, real damage | Boosting, lines",0.5553,0.4519,0.66,0.4046,0.675
+Table 9,"CWRU to Paderborn, real damage | Boosting, lines + shape",0.3076,0.191,0.4224,0.204,0.5027
+Table 9,"CWRU to Paderborn, real damage | Boosting, shape only",0.2384,0.1166,0.3589,0.1512,0.4547
+Table 9,"CWRU to Paderborn, real damage | Logistic, lines",0.6704,0.5394,0.7983,0.4733,0.7831
+Table 9,"CWRU to Paderborn, real damage | Rule, 2-5.5 kHz",0.6041,0.4569,0.7596,0.4147,0.7439
+Table 9,"CWRU to Paderborn, real damage | Rule, strongest band",0.6031,0.45,0.7611,0.4075,0.7494
+Table 9,"CWRU: new bearings | Boosting, lines",0.5086,0.427,0.5886,0.3967,0.7001
+Table 9,"CWRU: new bearings | Boosting, lines + shape",0.5943,0.4629,0.7306,0.439,0.7454
+Table 9,"CWRU: new bearings | Boosting, shape only",0.4644,0.3795,0.5495,0.3072,0.5895
+Table 9,"CWRU: new bearings | Logistic, lines",0.5415,0.466,0.6151,0.4228,0.7245
+Table 9,"CWRU: new bearings | Rule, 2-5.5 kHz",0.6076,0.4465,0.7717,0.421,0.7613
+Table 9,"CWRU: new bearings | Rule, strongest band",0.6123,0.5319,0.6918,0.422,0.7125
+Table 9,"CWRU: new load or speed, same bearings | Boosting, lines",0.7703,0.643,0.8989,0.5607,0.8731
+Table 9,"CWRU: new load or speed, same bearings | Boosting, lines + shape",0.8715,0.838,0.9005,0.6551,0.9117
+Table 9,"CWRU: new load or speed, same bearings | Boosting, shape only",0.7782,0.7299,0.8242,0.5854,0.839
+Table 9,"CWRU: new load or speed, same bearings | Logistic, lines",0.721,0.6149,0.8296,0.5329,0.8188
+Table 9,"CWRU: new load or speed, same bearings | Rule, 2-5.5 kHz",0.6055,0.4484,0.7611,0.4235,0.7579
+Table 9,"CWRU: new load or speed, same bearings | Rule, strongest band",0.6,0.5255,0.6682,0.4316,0.7045
+Table 9,"CWRU: windows shuffled | Boosting, lines",0.8249,0.7202,0.93,0.6084,0.9003
+Table 9,"CWRU: windows shuffled | Boosting, lines + shape",0.9819,0.9723,0.9905,0.7087,0.9972
+Table 9,"CWRU: windows shuffled | Boosting, shape only",0.9745,0.9649,0.9829,0.7003,0.9912
+Table 9,"CWRU: windows shuffled | Logistic, lines",0.7654,0.6513,0.8774,0.5524,0.8472
+Table 9,"CWRU: windows shuffled | Rule, 2-5.5 kHz",0.6042,0.4446,0.7606,0.4224,0.7571
+Table 9,"CWRU: windows shuffled | Rule, strongest band",0.615,0.5391,0.6851,0.4368,0.7158
+Table 9,"Paderborn to CWRU | Boosting, lines",0.7708,0.6838,0.8548,0.5419,0.8793
+Table 9,"Paderborn to CWRU | Boosting, lines + shape",0.6408,0.547,0.7325,0.4651,0.8301
+Table 9,"Paderborn to CWRU | Boosting, shape only",0.391,0.2953,0.4918,0.274,0.6666
+Table 9,"Paderborn to CWRU | Logistic, lines",0.7373,0.6351,0.8366,0.4926,0.8463
+Table 9,"Paderborn to CWRU | Rule, 2-5.5 kHz",0.8615,0.7706,0.9416,0.5593,0.9398
+Table 9,"Paderborn to CWRU | Rule, strongest band",0.7438,0.6823,0.7963,0.5434,0.8648
+Table 9,"Paderborn: machined to real damage | Boosting, lines",0.6759,0.5551,0.8048,0.4831,0.7816
+Table 9,"Paderborn: machined to real damage | Boosting, lines + shape",0.5787,0.4277,0.7334,0.3964,0.7234
+Table 9,"Paderborn: machined to real damage | Boosting, shape only",0.3981,0.2606,0.5412,0.2684,0.5785
+Table 9,"Paderborn: machined to real damage | Boosting, unfiltered shape",0.5323,0.4354,0.6268,0.3943,0.6505
+Table 9,"Paderborn: machined to real damage | Logistic, lines",0.7367,0.6274,0.8563,0.5306,0.825
+Table 9,"Paderborn: machined to real damage | Rule, 2-5.5 kHz",0.6795,0.5535,0.8115,0.482,0.7877
+Table 9,"Paderborn: machined to real damage | Rule, strongest band",0.7692,0.6667,0.8746,0.5597,0.8426
+Table 9,"Paderborn: new bearings | Boosting, lines",0.7979,0.7109,0.8804,0.6353,0.8523
+Table 9,"Paderborn: new bearings | Boosting, lines + shape",0.6745,0.5489,0.7948,0.5173,0.7762
+Table 9,"Paderborn: new bearings | Boosting, shape only",0.4364,0.3122,0.5629,0.314,0.5792
+Table 9,"Paderborn: new bearings | Boosting, unfiltered shape",0.4688,0.3589,0.5761,0.3518,0.5937
+Table 9,"Paderborn: new bearings | Logistic, lines",0.8212,0.7329,0.8988,0.6529,0.8722
+Table 9,"Paderborn: new bearings | Rule, 2-5.5 kHz",0.7528,0.6598,0.835,0.5889,0.8144
+Table 9,"Paderborn: new bearings | Rule, strongest band",0.7972,0.7156,0.8753,0.6299,0.8486
+Table 9,"Paderborn: new load or speed, same bearings | Boosting, lines",0.8612,0.8015,0.914,0.698,0.8926
+Table 9,"Paderborn: new load or speed, same bearings | Boosting, lines + shape",0.8956,0.8439,0.9397,0.7238,0.9186
+Table 9,"Paderborn: new load or speed, same bearings | Boosting, shape only",0.8231,0.7724,0.8696,0.6671,0.8562
+Table 9,"Paderborn: new load or speed, same bearings | Boosting, unfiltered shape",0.6623,0.6062,0.716,0.5386,0.7192
+Table 9,"Paderborn: new load or speed, same bearings | Logistic, lines",0.8628,0.8028,0.9187,0.6973,0.8943
+Table 9,"Paderborn: new load or speed, same bearings | Rule, 2-5.5 kHz",0.7614,0.6732,0.8409,0.5974,0.8196
+Table 9,"Paderborn: new load or speed, same bearings | Rule, strongest band",0.8062,0.7243,0.8816,0.6385,0.8544
+Table 9,"Paderborn: windows shuffled | Boosting, lines",0.8837,0.8312,0.9315,0.7161,0.9093
+Table 9,"Paderborn: windows shuffled | Boosting, lines + shape",0.9831,0.9749,0.9903,0.7987,0.9877
+Table 9,"Paderborn: windows shuffled | Boosting, shape only",0.9736,0.9637,0.9828,0.7912,0.9794
+Table 9,"Paderborn: windows shuffled | Boosting, unfiltered shape",0.7905,0.7441,0.8344,0.639,0.8258
+Table 9,"Paderborn: windows shuffled | Logistic, lines",0.871,0.8143,0.9235,0.7039,0.9004
+Table 9,"Paderborn: windows shuffled | Rule, 2-5.5 kHz",0.762,0.675,0.8417,0.5969,0.8202
+Table 9,"Paderborn: windows shuffled | Rule, strongest band",0.807,0.7287,0.8828,0.638,0.8552
+Table 9,"CWRU to Paderborn, machined | Network",0.2302,0.1354,0.3336,0.1606,0.4393
+Table 9,"CWRU to Paderborn, machined | Network, scrambled",0.3572,0.2681,0.4459,0.258,0.5322
+Table 9,"CWRU to Paderborn, real damage | Network",0.1825,0.08239,0.2866,0.1183,0.406
+Table 9,"CWRU to Paderborn, real damage | Network, scrambled",0.2118,0.1336,0.2917,0.1476,0.4182
+Table 9,CWRU: new bearings | Network,0.4477,0.3307,0.564,0.3168,0.6111
+Table 9,"CWRU: new bearings | Network, scrambled",0.2716,0.161,0.3813,0.1795,0.4751
+Table 9,"CWRU: new load or speed, same bearings | Network",0.9685,0.936,0.9923,0.693,0.9861
+Table 9,"CWRU: new load or speed, same bearings | Network, scrambled",0.6785,0.6034,0.7586,0.4501,0.7557
+Table 9,CWRU: windows shuffled | Network,0.9995,0.9984,1,0.72,1
+Table 9,"CWRU: windows shuffled | Network, scrambled",0.6988,0.6226,0.7793,0.4654,0.7719
+Table 9,Paderborn to CWRU | Network,0.5583,0.469,0.639,0.3577,0.6926
+Table 9,"Paderborn to CWRU | Network, scrambled",0.5396,0.4437,0.6265,0.346,0.6832
+Table 9,Paderborn: machined to real damage | Network,0.5801,0.439,0.7145,0.4046,0.7184
+Table 9,"Paderborn: machined to real damage | Network, scrambled",0.4826,0.3678,0.5916,0.3498,0.6286
+Table 9,"Paderborn: machined to real damage | Network, unfiltered",0.5346,0.4161,0.649,0.388,0.6671
+Table 9,"Paderborn: machined to real damage | Network, unfiltered, scrambled",0.5099,0.4057,0.6142,0.3754,0.6443
+Table 9,Paderborn: new bearings | Network,0.6083,0.4644,0.741,0.4446,0.7261
+Table 9,"Paderborn: new bearings | Network, scrambled",0.4336,0.3203,0.5497,0.3197,0.5662
+Table 9,"Paderborn: new bearings | Network, unfiltered",0.6488,0.519,0.7767,0.4841,0.7527
+Table 9,"Paderborn: new bearings | Network, unfiltered, scrambled",0.5581,0.4397,0.675,0.4129,0.6696
+Table 9,"Paderborn: new load or speed, same bearings | Network",0.8778,0.8405,0.9139,0.7103,0.8995
+Table 9,"Paderborn: new load or speed, same bearings | Network, scrambled",0.783,0.7181,0.8439,0.6258,0.8275
+Table 9,"Paderborn: new load or speed, same bearings | Network, unfiltered",0.8981,0.8635,0.9303,0.7267,0.9164
+Table 9,"Paderborn: new load or speed, same bearings | Network, unfiltered, scrambled",0.8488,0.798,0.8989,0.6802,0.8789
+Table 9,Paderborn: windows shuffled | Network,0.9835,0.9745,0.9917,0.7985,0.9882
+Table 9,"Paderborn: windows shuffled | Network, scrambled",0.8452,0.7684,0.9149,0.6713,0.8866
+Table 9,"Paderborn: windows shuffled | Network, unfiltered",0.989,0.9802,0.9962,0.803,0.9931
+Table 9,"Paderborn: windows shuffled | Network, unfiltered, scrambled",0.8789,0.8195,0.933,0.701,0.9082
+Section 4.6,"gain from a healthy reference, real damage",0.1536,0.07006,0.2346,0.0528,0.2545

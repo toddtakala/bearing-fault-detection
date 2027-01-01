@@ -1,5 +1,7 @@
 # Naming the fault (Phase 3)
 
+> The 90% intervals on this page are the plain bootstrap, which is too narrow for so few bearings. [intervals.md](intervals.md) has the corrected ones.
+
 Code: `src/bvib/windows.py`, `src/bvib/diagnose.py`, `scripts/extract_windows.py`, `scripts/diagnose_faults.py`, `scripts/diagnose_reference.py`,
 `scripts/diagnose_network.py`. Tests: `tests/test_diagnose.py`, `tests/test_network.py`.
 
@@ -131,4 +133,4 @@ heavy inner race damage only (KI16, KI18). Two strong lines therefore mean heavy
 - Each CWRU fault size and position is assumed to be a separate bearing. CWRU publishes no serial numbers.
 - Earlier phases had already looked at line strength on these rigs, so the choice of features is not blind, although the models are.
 - One classifier setting was tried. Tuning could help, but it would need its own held-out bearings.
-- Most network results come from one training run per split. The cross-rig and life-test results average or repeat three.
+- Most network results come from one training run per split. The cross-rig and life-test results average or repeat three. Section 14 of [checks.md](checks.md) trains every split three times: no conclusion changes, and the 45% on new CWRU bearings was the best of three runs (mean 40%).

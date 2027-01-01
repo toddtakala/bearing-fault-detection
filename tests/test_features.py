@@ -84,3 +84,56 @@ def test_whitening_flattens_the_spectrum_and_keeps_the_impacts():
     assert np.median(np.abs(y[hits])) > 4 * y.std() and np.median(np.abs(x[hits])) < 2 * x.std()   # the impacts stand out more than before
     z = W.noshaft(x, 30.0)
     assert np.abs(np.fft.rfft(z))[np.argmin(np.abs(f - 30))] < 1e-6
+
+
+# --- impact level ------------------------------------------------------------------------------------------------------
+
+def knocks(n, fs, rate, size, rng, hz=8000, decay=1200):
+    """Ringing at `hz`, struck `rate` times a second with 1% slip."""
+    x, t, k = np.zeros(n), 0.0, np.arange(int(0.006 * fs)) / fs
+    ring = np.exp(-decay * k) * np.sin(2 * np.pi * hz * k)
+    while (i := int(t * fs)) + ring.size < n:
+        x[i:i + ring.size] += size * ring
+        t += (1 + 0.01 * rng.standard_normal()) / rate
+    return x
+
+
+def gears(n, fs, size):
+    """A 900 Hz gear mesh, 12 harmonics with sidebands at the shaft speed, which drifts by half a percent."""
+    t = np.arange(n) / fs
+    turn = 2 * np.pi * (30 * t + 0.08 * np.sin(2 * np.pi * 0.3 * t))
+    return sum(size / h**0.5 * (1 + 0.4 * np.cos(turn)) * np.cos(30 * h * turn + h) for h in range(1, 13))
+
+
+@pytest.mark.parametrize("fs", [25600, 97656])
+def test_impact_level_rises_while_overall_vibration_barely_moves(fs):
+    rng = np.random.default_rng(0)
+    noise = rng.standard_normal(5 * fs)
+    hit = noise + knocks(noise.size, fs, 150, 3.0, rng)
+    level, lo, hi = F.impact_level(hit, fs)
+    assert F.impact_level(noise, fs)[0] < 2.3
+    assert hit.std() / noise.std() < 1.2
+    assert level > 3 and lo <= 8000 <= hi
+
+
+@pytest.mark.parametrize("fs", [25600, 97656])
+def test_impact_level_sees_impacts_under_gear_tones_that_hide_them_from_overall_vibration(fs):
+    rng, n = np.random.default_rng(0), 4 * fs
+    machine = rng.standard_normal(n) + gears(n, fs, 3.0)
+    hit = machine + knocks(n, fs, 285, 4.0, rng)
+    assert hit.std() / machine.std() < 1.05
+    assert F.impact_level(machine, fs)[0] < 2.3                        # the tones alone don't count as impacts
+    assert F.impact_level(hit, fs)[0] > 1.15 * F.impact_level(machine, fs)[0]
+    assert abs(F.impact_level(hit, fs, clean=False)[0] / F.impact_level(machine, fs, clean=False)[0] - 1) < 0.03  # unseen if they stay in
+
+
+def test_impact_level_is_not_set_by_one_knock_in_a_long_recording():
+    x = np.random.default_rng(1).standard_normal(5 * FS)
+    x[2 * FS + 5000:2 * FS + 5100] += 60 * np.exp(-np.arange(100) / 15) * np.sin(np.arange(100))
+    assert F.impact_level(x, FS)[0] < 2.3
+
+
+def test_impact_level_is_the_same_at_any_gain():
+    rng = np.random.default_rng(2)
+    x = rng.standard_normal(3 * FS) + knocks(3 * FS, FS, 150, 3.0, rng)
+    assert F.impact_level(50 * x + 7, FS)[0] == pytest.approx(F.impact_level(x, FS)[0])

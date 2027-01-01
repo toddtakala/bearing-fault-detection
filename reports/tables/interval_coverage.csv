@@ -1,0 +1,539 @@
+what,population,n,method,truth,coverage,truth_above,truth_below,median_width,same_every_time
+cost,FEMTO alarm: Limits from XJTU-SY (published),17,percentile,9.894,0.6045,0.012,0.3835,0.4241,0.377
+cost,FEMTO alarm: Limits from XJTU-SY (published),17,wider,9.894,0.614,0.006,0.38,0.4946,0.377
+cost,FEMTO alarm: Limits from XJTU-SY (published),17,t,9.894,0.618,0,0.382,0.4441,0.377
+cost,FEMTO alarm: Limits from XJTU-SY (published),17,boot-t,9.894,0.5825,0.0155,0.402,9.983,0.377
+cost,FEMTO alarm: Limits from XJTU-SY (published),17,misses,9.894,0.6065,0.0155,0.378,8.983,0.377
+cost,FEMTO alarm: Limits from the other two rigs,17,percentile,8.719,0.8665,0.041,0.0925,2.817,0.011
+cost,FEMTO alarm: Limits from the other two rigs,17,wider,8.719,0.8995,0.031,0.0695,3,0.011
+cost,FEMTO alarm: Limits from the other two rigs,17,t,8.719,0.851,0.008,0.141,3.009,0.011
+cost,FEMTO alarm: Limits from the other two rigs,17,boot-t,8.719,0.885,0.044,0.071,3.509,0.011
+cost,FEMTO alarm: Limits from the other two rigs,17,misses,8.719,0.8875,0.0415,0.071,3.538,0.011
+change,FEMTO alarm: Limits from the other two rigs,17,percentile,1.175,0.852,0.1115,0.0365,2.907,0.011
+change,FEMTO alarm: Limits from the other two rigs,17,wider,1.175,0.8825,0.087,0.0305,3.076,0.011
+change,FEMTO alarm: Limits from the other two rigs,17,t,1.175,0.8825,0.0995,0.018,3.091,0.011
+change,FEMTO alarm: Limits from the other two rigs,17,boot-t,1.175,0.8755,0.088,0.0365,3.447,0.011
+cost,FEMTO alarm: Limits from all three rigs,17,percentile,9.766,0.5895,0.035,0.3755,1.668,0.12
+cost,FEMTO alarm: Limits from all three rigs,17,wider,9.766,0.6005,0.024,0.3755,1.814,0.12
+cost,FEMTO alarm: Limits from all three rigs,17,t,9.766,0.6685,0.002,0.3295,1.796,0.12
+cost,FEMTO alarm: Limits from all three rigs,17,boot-t,9.766,0.586,0.0385,0.3755,9.814,0.12
+cost,FEMTO alarm: Limits from all three rigs,17,misses,9.766,0.586,0.0385,0.3755,8.848,0.12
+change,FEMTO alarm: Limits from all three rigs,17,percentile,0.1278,0.5935,0.3755,0.031,1.838,0.12
+change,FEMTO alarm: Limits from all three rigs,17,wider,0.1278,0.6025,0.3755,0.022,2.071,0.12
+change,FEMTO alarm: Limits from all three rigs,17,t,0.1278,0.8395,0.1525,0.008,2.04,0.12
+change,FEMTO alarm: Limits from all three rigs,17,boot-t,0.1278,0.5365,0.3755,0.088,2.925,0.12
+cost,FEMTO caution: Limits from XJTU-SY (published),17,percentile,9.627,0.8645,0.0595,0.076,10.08,0
+cost,FEMTO caution: Limits from XJTU-SY (published),17,wider,9.627,0.893,0.0455,0.0615,11.04,0
+cost,FEMTO caution: Limits from XJTU-SY (published),17,t,9.627,0.8675,0.0455,0.087,11.16,0
+cost,FEMTO caution: Limits from XJTU-SY (published),17,boot-t,9.627,0.9075,0.026,0.0665,13.36,0
+cost,FEMTO caution: Limits from XJTU-SY (published),17,misses,9.627,0.9075,0.026,0.0665,13.36,0
+cost,FEMTO caution: Limits from the other two rigs,17,percentile,9.763,0.829,0.0725,0.0985,10.39,0
+cost,FEMTO caution: Limits from the other two rigs,17,wider,9.763,0.8655,0.055,0.0795,11.42,0
+cost,FEMTO caution: Limits from the other two rigs,17,t,9.763,0.836,0.0515,0.1125,11.49,0
+cost,FEMTO caution: Limits from the other two rigs,17,boot-t,9.763,0.881,0.0315,0.0875,13.78,0
+cost,FEMTO caution: Limits from the other two rigs,17,misses,9.763,0.881,0.0315,0.0875,13.78,0
+change,FEMTO caution: Limits from the other two rigs,17,percentile,-0.1359,0.8415,0.0855,0.073,0.3862,0
+change,FEMTO caution: Limits from the other two rigs,17,wider,-0.1359,0.8665,0.0775,0.056,0.4367,0
+change,FEMTO caution: Limits from the other two rigs,17,t,-0.1359,0.8365,0.0175,0.146,0.3376,0
+change,FEMTO caution: Limits from the other two rigs,17,boot-t,-0.1359,0.865,0.087,0.048,0.4871,0
+cost,FEMTO caution: Limits from all three rigs,17,percentile,6.532,0.8785,0.0715,0.05,4.346,0
+cost,FEMTO caution: Limits from all three rigs,17,wider,6.532,0.9115,0.053,0.0355,4.772,0
+cost,FEMTO caution: Limits from all three rigs,17,t,6.532,0.92,0.0265,0.0535,4.784,0
+cost,FEMTO caution: Limits from all three rigs,17,boot-t,6.532,0.95,0.0085,0.0415,4.541,0
+cost,FEMTO caution: Limits from all three rigs,17,misses,6.532,0.951,0.008,0.041,4.552,0
+change,FEMTO caution: Limits from all three rigs,17,percentile,3.095,0.8675,0.0685,0.064,8.822,0
+change,FEMTO caution: Limits from all three rigs,17,wider,3.095,0.894,0.0515,0.0545,9.704,0
+change,FEMTO caution: Limits from all three rigs,17,t,3.095,0.8595,0.0925,0.048,9.132,0
+change,FEMTO caution: Limits from all three rigs,17,boot-t,3.095,0.8725,0.0815,0.046,10.8,0
+cost,IMS alarm: Limits from XJTU-SY (published),12,percentile,2.817,0.8781,0.04129,0.08056,4.574,0
+cost,IMS alarm: Limits from XJTU-SY (published),12,wider,2.817,0.927,0.0292,0.04381,8.54,0
+cost,IMS alarm: Limits from XJTU-SY (published),12,t,2.817,0.923,0.07704,0,4.596,0
+cost,IMS alarm: Limits from XJTU-SY (published),12,boot-t,2.817,0.8006,0.02417,0.1752,4.979,0
+cost,IMS alarm: Limits from XJTU-SY (published),12,misses,2.817,0.8248,0,0.1752,5.899,0
+cost,IMS alarm: Limits from the other two rigs,12,percentile,1.773,0.8855,0.08174,0.0328,2.727,0
+cost,IMS alarm: Limits from the other two rigs,12,wider,1.773,0.9117,0.06408,0.02422,3.026,0
+cost,IMS alarm: Limits from the other two rigs,12,t,1.773,0.8875,0.1125,0,2.294,0
+cost,IMS alarm: Limits from the other two rigs,12,boot-t,1.773,0.8451,0.0328,0.1221,10.28,0
+cost,IMS alarm: Limits from the other two rigs,12,misses,1.773,0.8779,0,0.1221,10.28,0
+change,IMS alarm: Limits from the other two rigs,12,percentile,1.044,0.889,0.0555,0.0555,3.337,0
+change,IMS alarm: Limits from the other two rigs,12,wider,1.044,0.9243,0.03784,0.03784,4.426,0
+change,IMS alarm: Limits from the other two rigs,12,t,1.044,0.8855,0.1145,0,2.726,0
+change,IMS alarm: Limits from the other two rigs,12,boot-t,1.044,0.833,0.005045,0.162,4.22,0
+cost,IMS alarm: Limits from all three rigs,12,percentile,2.295,0.8709,0.0603,0.06884,4.096,0
+cost,IMS alarm: Limits from all three rigs,12,wider,2.295,0.9206,0.03417,0.04523,5.732,0
+cost,IMS alarm: Limits from all three rigs,12,t,2.295,0.9201,0.0799,0,3.438,0
+cost,IMS alarm: Limits from all three rigs,12,boot-t,2.295,0.8442,0.005025,0.1508,4.498,0
+cost,IMS alarm: Limits from all three rigs,12,misses,2.295,0.8492,0,0.1508,5.796,0
+change,IMS alarm: Limits from all three rigs,12,percentile,0.522,0.8503,0.1171,0.03266,2.063,0
+change,IMS alarm: Limits from all three rigs,12,wider,0.522,0.8653,0.1101,0.02462,2.461,0
+change,IMS alarm: Limits from all three rigs,12,t,0.522,0.8503,0.1497,0,1.684,0
+change,IMS alarm: Limits from all three rigs,12,boot-t,0.522,0.7467,0.1055,0.1477,7.824,0
+cost,IMS caution: Limits from XJTU-SY (published),12,percentile,3.988,0.8964,0.03438,0.06926,8.959,0
+cost,IMS caution: Limits from XJTU-SY (published),12,wider,3.988,0.9181,0.02528,0.05662,11.66,0
+cost,IMS caution: Limits from XJTU-SY (published),12,t,3.988,0.9383,0.06168,0,6.867,0
+cost,IMS caution: Limits from XJTU-SY (published),12,boot-t,3.988,0.8079,0.04146,0.1507,6.951,0
+cost,IMS caution: Limits from XJTU-SY (published),12,misses,3.988,0.8493,0,0.1507,7.454,0
+cost,IMS caution: Limits from the other two rigs,12,percentile,1.794,0.8669,0.08825,0.04488,2.79,0
+cost,IMS caution: Limits from the other two rigs,12,wider,1.794,0.9022,0.06909,0.02874,3.044,0
+cost,IMS caution: Limits from the other two rigs,12,t,1.794,0.879,0.121,0,2.291,0
+cost,IMS caution: Limits from the other two rigs,12,boot-t,1.794,0.8467,0.0353,0.118,6.731,0
+cost,IMS caution: Limits from the other two rigs,12,misses,1.794,0.882,0,0.118,6.833,0
+change,IMS caution: Limits from the other two rigs,12,percentile,2.194,0.8739,0.05345,0.07262,6.408,0
+change,IMS caution: Limits from the other two rigs,12,wider,2.194,0.9213,0.03429,0.04438,8.6,0
+change,IMS caution: Limits from the other two rigs,12,t,2.194,0.8961,0.1039,0,4.957,0
+change,IMS caution: Limits from the other two rigs,12,boot-t,2.194,0.7771,0.05043,0.1725,4.923,0
+cost,IMS caution: Limits from all three rigs,12,percentile,2.317,0.8805,0.05951,0.06001,3.866,0
+cost,IMS caution: Limits from all three rigs,12,wider,2.317,0.9233,0.04186,0.0348,5.575,0
+cost,IMS caution: Limits from all three rigs,12,t,2.317,0.9208,0.07917,0,3.414,0
+cost,IMS caution: Limits from all three rigs,12,boot-t,2.317,0.8568,0.008573,0.1346,4.328,0
+cost,IMS caution: Limits from all three rigs,12,misses,2.317,0.8654,0,0.1346,5.745,0
+change,IMS caution: Limits from all three rigs,12,percentile,1.671,0.8679,0.06152,0.0706,4.924,0
+change,IMS caution: Limits from all three rigs,12,wider,1.671,0.9032,0.04589,0.05093,6.136,0
+change,IMS caution: Limits from all three rigs,12,t,1.671,0.878,0.122,0,3.969,0
+change,IMS caution: Limits from all three rigs,12,boot-t,1.671,0.8149,0.02521,0.1599,4.682,0
+cost,XJTU alarm: Limits from XJTU-SY (published),15,percentile,4.659,0.8775,0.07,0.0525,4.732,0
+cost,XJTU alarm: Limits from XJTU-SY (published),15,wider,4.659,0.905,0.055,0.04,5.259,0
+cost,XJTU alarm: Limits from XJTU-SY (published),15,t,4.659,0.9055,0.0365,0.058,5.384,0
+cost,XJTU alarm: Limits from XJTU-SY (published),15,boot-t,4.659,0.9555,0.008,0.0365,6.009,0
+cost,XJTU alarm: Limits from XJTU-SY (published),15,misses,4.659,0.9595,0.008,0.0325,6.025,0
+cost,XJTU alarm: Limits from the other two rigs,15,percentile,3.323,0.8615,0.101,0.0375,3.519,0
+cost,XJTU alarm: Limits from the other two rigs,15,wider,3.323,0.9025,0.0685,0.029,4.001,0
+cost,XJTU alarm: Limits from the other two rigs,15,t,3.323,0.9165,0.035,0.0485,4.245,0
+cost,XJTU alarm: Limits from the other two rigs,15,boot-t,3.323,0.9365,0.0345,0.029,4.963,0
+cost,XJTU alarm: Limits from the other two rigs,15,misses,3.323,0.939,0.033,0.028,5.003,0
+change,XJTU alarm: Limits from the other two rigs,15,percentile,1.336,0.796,0.171,0.033,2.806,0
+change,XJTU alarm: Limits from the other two rigs,15,wider,1.336,0.8255,0.152,0.0225,3.112,0
+change,XJTU alarm: Limits from the other two rigs,15,t,1.336,0.778,0.1965,0.0255,3.098,0
+change,XJTU alarm: Limits from the other two rigs,15,boot-t,1.336,0.871,0.087,0.042,9.479,0
+cost,XJTU alarm: Limits from all three rigs,15,percentile,3.323,0.869,0.0955,0.0355,3.539,0
+cost,XJTU alarm: Limits from all three rigs,15,wider,3.323,0.908,0.065,0.027,3.985,0
+cost,XJTU alarm: Limits from all three rigs,15,t,3.323,0.9155,0.032,0.0525,4.271,0
+cost,XJTU alarm: Limits from all three rigs,15,boot-t,3.323,0.945,0.032,0.023,4.957,0
+cost,XJTU alarm: Limits from all three rigs,15,misses,3.323,0.9495,0.0285,0.022,4.995,0
+change,XJTU alarm: Limits from all three rigs,15,percentile,1.336,0.818,0.1535,0.0285,2.839,0
+change,XJTU alarm: Limits from all three rigs,15,wider,1.336,0.843,0.138,0.019,3.137,0
+change,XJTU alarm: Limits from all three rigs,15,t,1.336,0.798,0.18,0.022,3.133,0
+change,XJTU alarm: Limits from all three rigs,15,boot-t,1.336,0.8775,0.0745,0.048,9.4,0
+cost,XJTU caution: Limits from XJTU-SY (published),15,percentile,4.571,0.843,0.1155,0.0415,6.432,0
+cost,XJTU caution: Limits from XJTU-SY (published),15,wider,4.571,0.8865,0.088,0.0255,7.362,0
+cost,XJTU caution: Limits from XJTU-SY (published),15,t,4.571,0.891,0.0765,0.0325,6.696,0
+cost,XJTU caution: Limits from XJTU-SY (published),15,boot-t,4.571,0.9595,0.008,0.0325,16.22,0
+cost,XJTU caution: Limits from XJTU-SY (published),15,misses,4.571,0.9595,0.008,0.0325,16.22,0
+cost,XJTU caution: Limits from the other two rigs,15,percentile,3.339,0.8675,0.096,0.0365,3.59,0
+cost,XJTU caution: Limits from the other two rigs,15,wider,3.339,0.902,0.07,0.028,4.057,0
+cost,XJTU caution: Limits from the other two rigs,15,t,3.339,0.912,0.034,0.054,4.283,0
+cost,XJTU caution: Limits from the other two rigs,15,boot-t,3.339,0.9405,0.034,0.0255,5,0
+cost,XJTU caution: Limits from the other two rigs,15,misses,3.339,0.943,0.033,0.024,5.044,0
+change,XJTU caution: Limits from the other two rigs,15,percentile,1.232,0.663,0.3135,0.0235,4.101,0
+change,XJTU caution: Limits from the other two rigs,15,wider,1.232,0.694,0.293,0.013,4.927,0
+change,XJTU caution: Limits from the other two rigs,15,t,1.232,0.6335,0.365,0.0015,3.596,0
+change,XJTU caution: Limits from the other two rigs,15,boot-t,1.232,0.6955,0.2825,0.022,23.98,0
+cost,XJTU caution: Limits from all three rigs,15,percentile,3.34,0.855,0.0995,0.0455,3.601,0
+cost,XJTU caution: Limits from all three rigs,15,wider,3.34,0.895,0.068,0.037,4.08,0
+cost,XJTU caution: Limits from all three rigs,15,t,3.34,0.8935,0.039,0.0675,4.301,0
+cost,XJTU caution: Limits from all three rigs,15,boot-t,3.34,0.9285,0.038,0.0335,4.963,0
+cost,XJTU caution: Limits from all three rigs,15,misses,3.34,0.9305,0.0375,0.032,4.991,0
+change,XJTU caution: Limits from all three rigs,15,percentile,1.231,0.6675,0.309,0.0235,4.141,0
+change,XJTU caution: Limits from all three rigs,15,wider,1.231,0.695,0.2885,0.0165,4.945,0
+change,XJTU caution: Limits from all three rigs,15,t,1.231,0.643,0.355,0.002,3.555,0
+change,XJTU caution: Limits from all three rigs,15,boot-t,1.231,0.6975,0.2785,0.024,26.02,0
+cost,FEMTO alarm: Frozen,17,percentile,9.894,0.616,0.012,0.372,0.4225,0.3645
+cost,FEMTO alarm: Frozen,17,wider,9.894,0.625,0.006,0.369,0.4841,0.3645
+cost,FEMTO alarm: Frozen,17,t,9.894,0.626,0.0005,0.3735,0.4411,0.3645
+cost,FEMTO alarm: Frozen,17,boot-t,9.894,0.5905,0.0145,0.395,9.991,0.3645
+cost,FEMTO alarm: Frozen,17,misses,9.894,0.6195,0.0145,0.366,8.991,0.3645
+cost,FEMTO alarm: Learned on FEMTO,17,percentile,9.556,0.627,0.018,0.355,1.334,0.355
+cost,FEMTO alarm: Learned on FEMTO,17,wider,9.556,0.6325,0.0125,0.355,1.357,0.355
+cost,FEMTO alarm: Learned on FEMTO,17,t,9.556,0.6425,0.0025,0.355,1.552,0.355
+cost,FEMTO alarm: Learned on FEMTO,17,boot-t,9.556,0.622,0.023,0.355,9.79,0.355
+cost,FEMTO alarm: Learned on FEMTO,17,misses,9.556,0.6285,0.0165,0.355,8.839,0.355
+change,FEMTO alarm: Learned on FEMTO,17,percentile,0.3376,0.6145,0.35,0.0355,1.388,0.1195
+change,FEMTO alarm: Learned on FEMTO,17,wider,0.3376,0.6315,0.347,0.0215,1.467,0.1195
+change,FEMTO alarm: Learned on FEMTO,17,t,0.3376,0.651,0.3445,0.0045,1.578,0.1195
+change,FEMTO alarm: Learned on FEMTO,17,boot-t,0.3376,0.6385,0.34,0.0215,2.683,0.1195
+cost,FEMTO caution: Frozen,17,percentile,9.627,0.848,0.0665,0.0855,10.03,0
+cost,FEMTO caution: Frozen,17,wider,9.627,0.8735,0.0495,0.077,10.98,0
+cost,FEMTO caution: Frozen,17,t,9.627,0.852,0.047,0.101,11.12,0
+cost,FEMTO caution: Frozen,17,boot-t,9.627,0.8945,0.027,0.0785,13.38,0
+cost,FEMTO caution: Frozen,17,misses,9.627,0.8945,0.027,0.0785,13.38,0
+cost,FEMTO caution: Learned on FEMTO,17,percentile,7.57,0.878,0.052,0.07,3.663,0
+cost,FEMTO caution: Learned on FEMTO,17,wider,7.57,0.9095,0.0425,0.048,4.012,0
+cost,FEMTO caution: Learned on FEMTO,17,t,7.57,0.913,0.0155,0.0715,3.996,0
+cost,FEMTO caution: Learned on FEMTO,17,boot-t,7.57,0.9135,0.032,0.0545,3.725,0
+cost,FEMTO caution: Learned on FEMTO,17,misses,7.57,0.9145,0.031,0.0545,3.731,0
+change,FEMTO caution: Learned on FEMTO,17,percentile,2.056,0.865,0.06,0.075,9.396,0
+change,FEMTO caution: Learned on FEMTO,17,wider,2.056,0.886,0.0465,0.0675,10.34,0
+change,FEMTO caution: Learned on FEMTO,17,t,2.056,0.863,0.086,0.051,9.856,0
+change,FEMTO caution: Learned on FEMTO,17,boot-t,2.056,0.886,0.0635,0.0505,11.42,0
+cost,FERRARA caution: x1.75 (chosen by cost),6,percentile,1.033,0.831,0.0725,0.0965,0.05246,0.0005
+cost,FERRARA caution: x1.75 (chosen by cost),6,wider,1.033,0.875,0.0425,0.0825,0.0748,0.0005
+cost,FERRARA caution: x1.75 (chosen by cost),6,t,1.033,0.91,0.0785,0.0115,0.05587,0.0005
+cost,FERRARA caution: x1.75 (chosen by cost),6,boot-t,1.033,0.8825,0.035,0.0825,0.0802,0.0005
+cost,FERRARA caution: x1.75 (chosen by cost),6,misses,1.033,0.9175,0,0.0825,3.618,0
+change,FERRARA caution: x1.75 (chosen by cost),6,percentile,2.662,0.8115,0.0685,0.12,4.718,0.0005
+change,FERRARA caution: x1.75 (chosen by cost),6,wider,2.662,0.8705,0.0295,0.1,6.161,0.0005
+change,FERRARA caution: x1.75 (chosen by cost),6,t,2.662,0.812,0.0915,0.0965,5.501,0.0005
+change,FERRARA caution: x1.75 (chosen by cost),6,boot-t,2.662,0.886,0.0465,0.0675,10.95,0.0005
+cost,FERRARA caution: x1.29 (set in advance),6,percentile,3.695,0.807,0.0675,0.1255,4.772,0
+cost,FERRARA caution: x1.29 (set in advance),6,wider,3.695,0.864,0.033,0.103,6.211,0
+cost,FERRARA caution: x1.29 (set in advance),6,t,3.695,0.8435,0.0525,0.104,6.147,0
+cost,FERRARA caution: x1.29 (set in advance),6,boot-t,3.695,0.8955,0.0385,0.066,8.777,0
+cost,FERRARA caution: x1.29 (set in advance),6,misses,3.695,0.934,0,0.066,8.472,0
+cost,FERRARA confirmed alarm: x1.75 (chosen by cost),6,percentile,1.033,0.8285,0.0845,0.087,0.05211,0
+cost,FERRARA confirmed alarm: x1.75 (chosen by cost),6,wider,1.033,0.871,0.051,0.078,0.07512,0
+cost,FERRARA confirmed alarm: x1.75 (chosen by cost),6,t,1.033,0.896,0.093,0.011,0.05579,0
+cost,FERRARA confirmed alarm: x1.75 (chosen by cost),6,boot-t,1.033,0.8765,0.0435,0.08,0.07849,0
+cost,FERRARA confirmed alarm: x1.75 (chosen by cost),6,misses,1.033,0.92,0,0.08,3.618,0
+change,FERRARA confirmed alarm: x1.75 (chosen by cost),6,percentile,0.06265,0.6485,0.329,0.0225,0.2175,0
+change,FERRARA confirmed alarm: x1.75 (chosen by cost),6,wider,0.06265,0.6625,0.329,0.0085,0.3187,0
+change,FERRARA confirmed alarm: x1.75 (chosen by cost),6,t,0.06265,0.6655,0.329,0.0055,0.2715,0
+change,FERRARA confirmed alarm: x1.75 (chosen by cost),6,boot-t,0.06265,0.669,0.325,0.006,22.14,0
+cost,FERRARA confirmed alarm: x1.29 (set in advance),6,percentile,1.096,0.717,0.237,0.046,0.2464,0
+cost,FERRARA confirmed alarm: x1.29 (set in advance),6,wider,1.096,0.8085,0.171,0.0205,0.3825,0
+cost,FERRARA confirmed alarm: x1.29 (set in advance),6,t,1.096,0.7165,0.2685,0.015,0.3084,0
+cost,FERRARA confirmed alarm: x1.29 (set in advance),6,boot-t,1.096,0.8525,0.144,0.0035,1.872,0
+cost,FERRARA confirmed alarm: x1.29 (set in advance),6,misses,1.096,0.9965,0,0.0035,3.859,0
+cost,"made up: spread 0.8, missed 0.03, early 0.0",6,percentile,1.422,0.213,0.7865,0.0005,0.1578,0
+cost,"made up: spread 0.8, missed 0.03, early 0.0",6,wider,1.422,0.2485,0.751,0.0005,0.2046,0
+cost,"made up: spread 0.8, missed 0.03, early 0.0",6,t,1.422,0.2175,0.7665,0.016,0.1961,0
+cost,"made up: spread 0.8, missed 0.03, early 0.0",6,boot-t,1.422,0.4425,0.536,0.0215,0.3585,0
+cost,"made up: spread 0.8, missed 0.03, early 0.0",6,misses,1.422,0.984,0,0.016,3.844,0
+change,"made up: spread 0.8, missed 0.03, early 0.0",6,percentile,0.1437,0.09,0.91,0,0,0.91
+change,"made up: spread 0.8, missed 0.03, early 0.0",6,wider,0.1437,0.09,0.91,0,0,0.91
+change,"made up: spread 0.8, missed 0.03, early 0.0",6,t,0.1437,0.09,0.91,0,0,0.91
+change,"made up: spread 0.8, missed 0.03, early 0.0",6,boot-t,0.1437,0.0895,0.91,0.0005,0,0.91
+cost,"made up: spread 0.8, missed 0.03, early 0.0",15,percentile,1.422,0.354,0.6345,0.0115,0.1488,0
+cost,"made up: spread 0.8, missed 0.03, early 0.0",15,wider,1.422,0.364,0.6315,0.0045,0.1639,0
+cost,"made up: spread 0.8, missed 0.03, early 0.0",15,t,1.422,0.355,0.631,0.014,0.1624,0
+cost,"made up: spread 0.8, missed 0.03, early 0.0",15,boot-t,1.422,0.391,0.5755,0.0335,0.2405,0
+cost,"made up: spread 0.8, missed 0.03, early 0.0",15,misses,1.422,0.981,0,0.019,1.875,0
+change,"made up: spread 0.8, missed 0.03, early 0.0",15,percentile,0.1437,0.1985,0.801,0.0005,0,0.801
+change,"made up: spread 0.8, missed 0.03, early 0.0",15,wider,0.1437,0.199,0.801,0,0,0.801
+change,"made up: spread 0.8, missed 0.03, early 0.0",15,t,0.1437,0.199,0.801,0,0,0.801
+change,"made up: spread 0.8, missed 0.03, early 0.0",15,boot-t,0.1437,0.1705,0.801,0.0285,0,0.801
+cost,"made up: spread 0.8, missed 0.03, early 0.3",6,percentile,1.642,0.6555,0.3285,0.016,0.9371,0
+cost,"made up: spread 0.8, missed 0.03, early 0.3",6,wider,1.642,0.7495,0.246,0.0045,1.387,0
+cost,"made up: spread 0.8, missed 0.03, early 0.3",6,t,1.642,0.637,0.35,0.013,1.032,0
+cost,"made up: spread 0.8, missed 0.03, early 0.3",6,boot-t,1.642,0.8105,0.1775,0.012,3.916,0
+cost,"made up: spread 0.8, missed 0.03, early 0.3",6,misses,1.642,0.988,0,0.012,4.897,0
+change,"made up: spread 0.8, missed 0.03, early 0.3",6,percentile,-0.07592,0.7205,0.1145,0.165,0.9721,0.108
+change,"made up: spread 0.8, missed 0.03, early 0.3",6,wider,-0.07592,0.81,0.0365,0.1535,1.433,0.108
+change,"made up: spread 0.8, missed 0.03, early 0.3",6,t,-0.07592,0.8545,0.009,0.1365,1.047,0.108
+change,"made up: spread 0.8, missed 0.03, early 0.3",6,boot-t,-0.07592,0.828,0.054,0.118,7.193,0.108
+cost,"made up: spread 0.8, missed 0.03, early 0.3",15,percentile,1.642,0.6835,0.2965,0.02,0.7572,0
+cost,"made up: spread 0.8, missed 0.03, early 0.3",15,wider,1.642,0.723,0.266,0.011,0.8529,0
+cost,"made up: spread 0.8, missed 0.03, early 0.3",15,t,1.642,0.644,0.3335,0.0225,0.7852,0
+cost,"made up: spread 0.8, missed 0.03, early 0.3",15,boot-t,1.642,0.792,0.1745,0.0335,1.277,0
+cost,"made up: spread 0.8, missed 0.03, early 0.3",15,misses,1.642,0.967,0,0.033,2.431,0
+change,"made up: spread 0.8, missed 0.03, early 0.3",15,percentile,-0.07592,0.721,0.2435,0.0355,0.8742,0.005
+change,"made up: spread 0.8, missed 0.03, early 0.3",15,wider,-0.07592,0.7755,0.195,0.0295,0.9822,0.005
+change,"made up: spread 0.8, missed 0.03, early 0.3",15,t,-0.07592,0.95,0.0295,0.0205,0.9059,0.005
+change,"made up: spread 0.8, missed 0.03, early 0.3",15,boot-t,-0.07592,0.732,0.2365,0.0315,2.088,0.005
+cost,"made up: spread 0.8, missed 0.2, early 0.0",6,percentile,3.072,0.717,0.2635,0.0195,4.61,0
+cost,"made up: spread 0.8, missed 0.2, early 0.0",6,wider,3.072,0.7315,0.2635,0.005,5.139,0
+cost,"made up: spread 0.8, missed 0.2, early 0.0",6,t,3.072,0.7055,0.2635,0.031,8.069,0
+cost,"made up: spread 0.8, missed 0.2, early 0.0",6,boot-t,3.072,0.7445,0.248,0.0075,2.121e+08,0
+cost,"made up: spread 0.8, missed 0.2, early 0.0",6,misses,3.072,0.9945,0,0.0055,2.121e+08,0
+change,"made up: spread 0.8, missed 0.2, early 0.0",6,percentile,0.7528,0.3615,0.6265,0.012,0,0.6265
+change,"made up: spread 0.8, missed 0.2, early 0.0",6,wider,0.7528,0.37,0.6265,0.0035,0,0.6265
+change,"made up: spread 0.8, missed 0.2, early 0.0",6,t,0.7528,0.3695,0.6265,0.004,0,0.6265
+change,"made up: spread 0.8, missed 0.2, early 0.0",6,boot-t,0.7528,0.3725,0.6265,0.001,0,0.6265
+cost,"made up: spread 0.8, missed 0.2, early 0.0",15,percentile,3.072,0.8585,0.115,0.0265,3.092,0
+cost,"made up: spread 0.8, missed 0.2, early 0.0",15,wider,3.072,0.8885,0.093,0.0185,3.399,0
+cost,"made up: spread 0.8, missed 0.2, early 0.0",15,t,3.072,0.902,0.0425,0.0555,3.776,0
+cost,"made up: spread 0.8, missed 0.2, early 0.0",15,boot-t,3.072,0.9175,0.0425,0.04,4.282,0
+cost,"made up: spread 0.8, missed 0.2, early 0.0",15,misses,3.072,0.9355,0.042,0.0225,4.335,0
+change,"made up: spread 0.8, missed 0.2, early 0.0",15,percentile,0.7528,0.717,0.276,0.007,1.88,0.276
+change,"made up: spread 0.8, missed 0.2, early 0.0",15,wider,0.7528,0.718,0.276,0.006,1.917,0.276
+change,"made up: spread 0.8, missed 0.2, early 0.0",15,t,0.7528,0.718,0.276,0.006,2.238,0.276
+change,"made up: spread 0.8, missed 0.2, early 0.0",15,boot-t,0.7528,0.695,0.276,0.029,1.586e+07,0.276
+cost,"made up: spread 0.8, missed 0.2, early 0.3",6,percentile,3.064,0.6405,0.33,0.0295,4.599,0
+cost,"made up: spread 0.8, missed 0.2, early 0.3",6,wider,3.064,0.7205,0.2735,0.006,5.488,0
+cost,"made up: spread 0.8, missed 0.2, early 0.3",6,t,3.064,0.621,0.335,0.044,7.93,0
+cost,"made up: spread 0.8, missed 0.2, early 0.3",6,boot-t,3.064,0.805,0.1795,0.0155,84.12,0
+cost,"made up: spread 0.8, missed 0.2, early 0.3",6,misses,3.064,0.9865,0,0.0135,83.97,0
+change,"made up: spread 0.8, missed 0.2, early 0.3",6,percentile,0.7606,0.5575,0.4215,0.021,4.138,0.0765
+change,"made up: spread 0.8, missed 0.2, early 0.3",6,wider,0.7606,0.577,0.4175,0.0055,5.105,0.0765
+change,"made up: spread 0.8, missed 0.2, early 0.3",6,t,0.7606,0.655,0.3405,0.0045,5.926,0.0765
+change,"made up: spread 0.8, missed 0.2, early 0.3",6,boot-t,0.7606,0.5935,0.4035,0.003,17.27,0.0765
+cost,"made up: spread 0.8, missed 0.2, early 0.3",15,percentile,3.064,0.866,0.102,0.032,3.268,0
+cost,"made up: spread 0.8, missed 0.2, early 0.3",15,wider,3.064,0.8825,0.096,0.0215,3.599,0
+cost,"made up: spread 0.8, missed 0.2, early 0.3",15,t,3.064,0.857,0.093,0.05,3.906,0
+cost,"made up: spread 0.8, missed 0.2, early 0.3",15,boot-t,3.064,0.8765,0.079,0.0445,11.6,0
+cost,"made up: spread 0.8, missed 0.2, early 0.3",15,misses,3.064,0.948,0.01,0.042,11.6,0
+change,"made up: spread 0.8, missed 0.2, early 0.3",15,percentile,0.7606,0.8555,0.1195,0.025,2.816,0.0005
+change,"made up: spread 0.8, missed 0.2, early 0.3",15,wider,0.7606,0.868,0.11,0.022,3.167,0.0005
+change,"made up: spread 0.8, missed 0.2, early 0.3",15,t,0.7606,0.8705,0.1105,0.019,3.167,0.0005
+change,"made up: spread 0.8, missed 0.2, early 0.3",15,boot-t,0.7606,0.8435,0.1215,0.035,4.228,0.0005
+cost,"made up: spread 1.5, missed 0.03, early 0.0",6,percentile,1.422,0.239,0.7595,0.0015,0.1654,0
+cost,"made up: spread 1.5, missed 0.03, early 0.0",6,wider,1.422,0.284,0.716,0,0.2135,0
+cost,"made up: spread 1.5, missed 0.03, early 0.0",6,t,1.422,0.239,0.7435,0.0175,0.1701,0
+cost,"made up: spread 1.5, missed 0.03, early 0.0",6,boot-t,1.422,0.5015,0.4735,0.025,0.4883,0
+cost,"made up: spread 1.5, missed 0.03, early 0.0",6,misses,1.422,0.983,0,0.017,3.844,0
+change,"made up: spread 1.5, missed 0.03, early 0.0",6,percentile,0.1437,0.0805,0.9195,0,0,0.9195
+change,"made up: spread 1.5, missed 0.03, early 0.0",6,wider,0.1437,0.0805,0.9195,0,0,0.9195
+change,"made up: spread 1.5, missed 0.03, early 0.0",6,t,0.1437,0.0805,0.9195,0,0,0.9195
+change,"made up: spread 1.5, missed 0.03, early 0.0",6,boot-t,0.1437,0.0805,0.9195,0,0,0.9195
+cost,"made up: spread 1.5, missed 0.03, early 0.0",15,percentile,1.422,0.3905,0.601,0.0085,0.1792,0
+cost,"made up: spread 1.5, missed 0.03, early 0.0",15,wider,1.422,0.403,0.595,0.002,0.1966,0
+cost,"made up: spread 1.5, missed 0.03, early 0.0",15,t,1.422,0.394,0.594,0.012,0.1833,0
+cost,"made up: spread 1.5, missed 0.03, early 0.0",15,boot-t,1.422,0.474,0.4955,0.0305,0.3809,0
+cost,"made up: spread 1.5, missed 0.03, early 0.0",15,misses,1.422,0.9795,0,0.0205,1.911,0
+change,"made up: spread 1.5, missed 0.03, early 0.0",15,percentile,0.1437,0.2025,0.7955,0.002,0,0.7955
+change,"made up: spread 1.5, missed 0.03, early 0.0",15,wider,0.1437,0.204,0.7955,0.0005,0,0.7955
+change,"made up: spread 1.5, missed 0.03, early 0.0",15,t,0.1437,0.2035,0.7955,0.001,0,0.7955
+change,"made up: spread 1.5, missed 0.03, early 0.0",15,boot-t,0.1437,0.1875,0.7955,0.017,0,0.7955
+cost,"made up: spread 1.5, missed 0.03, early 0.3",6,percentile,1.641,0.6515,0.3205,0.028,1.082,0
+cost,"made up: spread 1.5, missed 0.03, early 0.3",6,wider,1.641,0.7485,0.241,0.0105,1.663,0
+cost,"made up: spread 1.5, missed 0.03, early 0.3",6,t,1.641,0.535,0.417,0.048,0.8913,0
+cost,"made up: spread 1.5, missed 0.03, early 0.3",6,boot-t,1.641,0.736,0.2275,0.0365,5.671,0
+cost,"made up: spread 1.5, missed 0.03, early 0.3",6,misses,1.641,0.9635,0,0.0365,5.855,0
+change,"made up: spread 1.5, missed 0.03, early 0.3",6,percentile,-0.07571,0.7205,0.078,0.2015,1.086,0.1125
+change,"made up: spread 1.5, missed 0.03, early 0.3",6,wider,-0.07571,0.792,0.0315,0.1765,1.691,0.1125
+change,"made up: spread 1.5, missed 0.03, early 0.3",6,t,-0.07571,0.7555,0.0375,0.207,0.8899,0.1125
+change,"made up: spread 1.5, missed 0.03, early 0.3",6,boot-t,-0.07571,0.8155,0.049,0.1355,16.34,0.1125
+cost,"made up: spread 1.5, missed 0.03, early 0.3",15,percentile,1.641,0.692,0.289,0.019,0.9805,0
+cost,"made up: spread 1.5, missed 0.03, early 0.3",15,wider,1.641,0.736,0.255,0.009,1.102,0
+cost,"made up: spread 1.5, missed 0.03, early 0.3",15,t,1.641,0.612,0.359,0.029,0.8793,0
+cost,"made up: spread 1.5, missed 0.03, early 0.3",15,boot-t,1.641,0.753,0.218,0.029,2.252,0
+cost,"made up: spread 1.5, missed 0.03, early 0.3",15,misses,1.641,0.971,0,0.029,2.676,0
+change,"made up: spread 1.5, missed 0.03, early 0.3",15,percentile,-0.07571,0.79,0.1355,0.0745,1.169,0.003
+change,"made up: spread 1.5, missed 0.03, early 0.3",15,wider,-0.07571,0.841,0.099,0.06,1.309,0.003
+change,"made up: spread 1.5, missed 0.03, early 0.3",15,t,-0.07571,0.901,0.0285,0.0705,1.082,0.003
+change,"made up: spread 1.5, missed 0.03, early 0.3",15,boot-t,-0.07571,0.8595,0.0965,0.044,3.531,0.003
+cost,"made up: spread 1.5, missed 0.2, early 0.0",6,percentile,3.071,0.7395,0.239,0.0215,4.607,0.0005
+cost,"made up: spread 1.5, missed 0.2, early 0.0",6,wider,3.071,0.756,0.239,0.005,5.272,0.0005
+cost,"made up: spread 1.5, missed 0.2, early 0.0",6,t,3.071,0.7335,0.2385,0.028,8.187,0.0005
+cost,"made up: spread 1.5, missed 0.2, early 0.0",6,boot-t,3.071,0.773,0.211,0.016,2.586e+11,0.0005
+cost,"made up: spread 1.5, missed 0.2, early 0.0",6,misses,3.071,0.9895,0,0.0105,2.586e+11,0.0005
+change,"made up: spread 1.5, missed 0.2, early 0.0",6,percentile,0.7527,0.394,0.598,0.008,0,0.598
+change,"made up: spread 1.5, missed 0.2, early 0.0",6,wider,0.7527,0.3975,0.598,0.0045,0,0.598
+change,"made up: spread 1.5, missed 0.2, early 0.0",6,t,0.7527,0.3985,0.598,0.0035,0,0.598
+change,"made up: spread 1.5, missed 0.2, early 0.0",6,boot-t,0.7527,0.4005,0.598,0.0015,0,0.598
+cost,"made up: spread 1.5, missed 0.2, early 0.0",15,percentile,3.071,0.862,0.11,0.028,3.083,0
+cost,"made up: spread 1.5, missed 0.2, early 0.0",15,wider,3.071,0.8905,0.0885,0.021,3.486,0
+cost,"made up: spread 1.5, missed 0.2, early 0.0",15,t,3.071,0.918,0.034,0.048,3.771,0
+cost,"made up: spread 1.5, missed 0.2, early 0.0",15,boot-t,3.071,0.931,0.032,0.037,4.362,0
+cost,"made up: spread 1.5, missed 0.2, early 0.0",15,misses,3.071,0.943,0.0295,0.0275,4.436,0
+change,"made up: spread 1.5, missed 0.2, early 0.0",15,percentile,0.7527,0.702,0.289,0.009,1.899,0.2885
+change,"made up: spread 1.5, missed 0.2, early 0.0",15,wider,0.7527,0.705,0.289,0.006,1.953,0.2885
+change,"made up: spread 1.5, missed 0.2, early 0.0",15,t,0.7527,0.705,0.289,0.006,2.269,0.2885
+change,"made up: spread 1.5, missed 0.2, early 0.0",15,boot-t,0.7527,0.682,0.289,0.029,4.653,0.2885
+cost,"made up: spread 1.5, missed 0.2, early 0.3",6,percentile,3.063,0.686,0.283,0.031,4.624,0
+cost,"made up: spread 1.5, missed 0.2, early 0.3",6,wider,3.063,0.7595,0.2305,0.01,5.722,0
+cost,"made up: spread 1.5, missed 0.2, early 0.3",6,t,3.063,0.65,0.306,0.044,7.901,0
+cost,"made up: spread 1.5, missed 0.2, early 0.3",6,boot-t,3.063,0.8065,0.1625,0.031,902,0
+cost,"made up: spread 1.5, missed 0.2, early 0.3",6,misses,3.063,0.97,0,0.03,902.3,0
+change,"made up: spread 1.5, missed 0.2, early 0.3",6,percentile,0.7609,0.5745,0.404,0.0215,4.5,0.071
+change,"made up: spread 1.5, missed 0.2, early 0.3",6,wider,0.7609,0.595,0.401,0.004,5.702,0.071
+change,"made up: spread 1.5, missed 0.2, early 0.3",6,t,0.7609,0.676,0.3185,0.0055,6.215,0.071
+change,"made up: spread 1.5, missed 0.2, early 0.3",6,boot-t,0.7609,0.631,0.36,0.009,28.45,0.071
+cost,"made up: spread 1.5, missed 0.2, early 0.3",15,percentile,3.063,0.85,0.116,0.034,3.401,0
+cost,"made up: spread 1.5, missed 0.2, early 0.3",15,wider,3.063,0.875,0.099,0.026,3.782,0
+cost,"made up: spread 1.5, missed 0.2, early 0.3",15,t,3.063,0.8595,0.0905,0.05,3.946,0
+cost,"made up: spread 1.5, missed 0.2, early 0.3",15,boot-t,3.063,0.89,0.06,0.05,13.85,0
+cost,"made up: spread 1.5, missed 0.2, early 0.3",15,misses,3.063,0.934,0.0185,0.0475,13.85,0
+change,"made up: spread 1.5, missed 0.2, early 0.3",15,percentile,0.7609,0.8315,0.139,0.0295,3.033,0.0005
+change,"made up: spread 1.5, missed 0.2, early 0.3",15,wider,0.7609,0.8455,0.133,0.0215,3.414,0.0005
+change,"made up: spread 1.5, missed 0.2, early 0.3",15,t,0.7609,0.861,0.1155,0.0235,3.3,0.0005
+change,"made up: spread 1.5, missed 0.2, early 0.3",15,boot-t,0.7609,0.808,0.1425,0.0495,4.95,0.0005
+accuracy,"CWRU to Paderborn, machined | Boosting, lines + shape",17,percentile,0.3529,0.7445,0.2015,0.054,0.2409,0
+accuracy,"CWRU to Paderborn, machined | Boosting, lines + shape",17,wider,0.3529,0.835,0.136,0.029,0.2817,0
+accuracy,"CWRU to Paderborn, machined | Boosting, lines + shape",17,t,0.3529,0.927,0.047,0.026,0.308,0
+accuracy,"CWRU to Paderborn, machined | Boosting, lines + shape",17,plus two,0.3529,0.974,0.0005,0.0255,0.3058,0
+accuracy,"CWRU to Paderborn, machined | Rule, 2-5.5 kHz",17,percentile,0.766,0.734,0.216,0.05,0.1687,0
+accuracy,"CWRU to Paderborn, machined | Rule, 2-5.5 kHz",17,wider,0.766,0.833,0.1455,0.0215,0.2192,0
+accuracy,"CWRU to Paderborn, machined | Rule, 2-5.5 kHz",17,t,0.766,0.828,0.1535,0.0185,0.2454,0
+accuracy,"CWRU to Paderborn, machined | Rule, 2-5.5 kHz",17,plus two,0.766,0.966,0.034,0,0.2765,0
+accuracy,"CWRU to Paderborn, machined | Rule, strongest band",17,percentile,0.5842,0.814,0.133,0.053,0.2389,0.0005
+accuracy,"CWRU to Paderborn, machined | Rule, strongest band",17,wider,0.5842,0.8895,0.085,0.0255,0.3003,0.0005
+accuracy,"CWRU to Paderborn, machined | Rule, strongest band",17,t,0.5842,0.89,0.0905,0.0195,0.3082,0.0005
+accuracy,"CWRU to Paderborn, machined | Rule, strongest band",17,plus two,0.5842,0.985,0.0135,0.0015,0.3069,0
+accuracy,"CWRU to Paderborn, real damage | Boosting, lines + shape",17,percentile,0.3076,0.797,0.0685,0.1345,0.2074,0
+accuracy,"CWRU to Paderborn, real damage | Boosting, lines + shape",17,wider,0.3076,0.8725,0.028,0.0995,0.2632,0
+accuracy,"CWRU to Paderborn, real damage | Boosting, lines + shape",17,t,0.3076,0.9,0.0275,0.0725,0.2692,0
+accuracy,"CWRU to Paderborn, real damage | Boosting, lines + shape",17,plus two,0.3076,0.97,0,0.03,0.2895,0
+accuracy,"CWRU to Paderborn, real damage | Rule, 2-5.5 kHz",17,percentile,0.6041,0.839,0.0855,0.0755,0.2646,0
+accuracy,"CWRU to Paderborn, real damage | Rule, 2-5.5 kHz",17,wider,0.6041,0.9125,0.0535,0.034,0.3409,0
+accuracy,"CWRU to Paderborn, real damage | Rule, 2-5.5 kHz",17,t,0.6041,0.8845,0.0775,0.038,0.3454,0
+accuracy,"CWRU to Paderborn, real damage | Rule, 2-5.5 kHz",17,plus two,0.6041,0.9605,0.0355,0.004,0.3187,0
+accuracy,"CWRU to Paderborn, real damage | Rule, strongest band",17,percentile,0.6031,0.8315,0.103,0.0655,0.2873,0.0015
+accuracy,"CWRU to Paderborn, real damage | Rule, strongest band",17,wider,0.6031,0.9175,0.0455,0.037,0.365,0.0015
+accuracy,"CWRU to Paderborn, real damage | Rule, strongest band",17,t,0.6031,0.9055,0.0535,0.041,0.3659,0.0015
+accuracy,"CWRU to Paderborn, real damage | Rule, strongest band",17,plus two,0.6031,0.9565,0.039,0.0045,0.3328,0
+accuracy,"CWRU: new bearings | Boosting, lines + shape",30,percentile,0.5943,0.711,0.148,0.141,0.2257,0
+accuracy,"CWRU: new bearings | Boosting, lines + shape",30,wider,0.5943,0.7595,0.12,0.1205,0.3418,0
+accuracy,"CWRU: new bearings | Boosting, lines + shape",30,t,0.5943,0.7585,0.1175,0.124,0.5689,0
+accuracy,"CWRU: new bearings | Boosting, lines + shape",30,plus two,0.5943,0.993,0.0015,0.0055,0.3014,0
+accuracy,"CWRU: new bearings | Rule, 2-5.5 kHz",30,percentile,0.6076,0.5765,0.218,0.2055,0.2931,0
+accuracy,"CWRU: new bearings | Rule, 2-5.5 kHz",30,wider,0.6076,0.5995,0.207,0.1935,0.3925,0
+accuracy,"CWRU: new bearings | Rule, 2-5.5 kHz",30,t,0.6076,0.5975,0.209,0.1935,0.8752,0
+accuracy,"CWRU: new bearings | Rule, 2-5.5 kHz",30,plus two,0.6076,0.995,0.005,0,0.3337,0
+accuracy,"CWRU: new bearings | Rule, strongest band",30,percentile,0.6123,0.8315,0.045,0.1235,0.1382,0
+accuracy,"CWRU: new bearings | Rule, strongest band",30,wider,0.6123,0.899,0.0265,0.0745,0.1767,0
+accuracy,"CWRU: new bearings | Rule, strongest band",30,t,0.6123,0.901,0.0235,0.0755,0.1855,0
+accuracy,"CWRU: new bearings | Rule, strongest band",30,plus two,0.6123,0.996,0.004,0,0.2888,0
+accuracy,"CWRU: new load or speed, same bearings | Boosting, lines + shape",30,percentile,0.8715,0.84,0.044,0.116,0.05875,0
+accuracy,"CWRU: new load or speed, same bearings | Boosting, lines + shape",30,wider,0.8715,0.889,0.0265,0.0845,0.06563,0
+accuracy,"CWRU: new load or speed, same bearings | Boosting, lines + shape",30,t,0.8715,0.876,0.024,0.1,0.06617,0
+accuracy,"CWRU: new load or speed, same bearings | Boosting, lines + shape",30,plus two,0.8715,0.9885,0.0115,0,0.2563,0
+accuracy,"CWRU: new load or speed, same bearings | Rule, 2-5.5 kHz",30,percentile,0.6055,0.5765,0.2075,0.216,0.2815,0
+accuracy,"CWRU: new load or speed, same bearings | Rule, 2-5.5 kHz",30,wider,0.6055,0.6015,0.19,0.2085,0.3665,0
+accuracy,"CWRU: new load or speed, same bearings | Rule, 2-5.5 kHz",30,t,0.6055,0.597,0.194,0.209,0.8453,0
+accuracy,"CWRU: new load or speed, same bearings | Rule, 2-5.5 kHz",30,plus two,0.6055,0.9925,0.0065,0.001,0.3282,0
+accuracy,"CWRU: new load or speed, same bearings | Rule, strongest band",30,percentile,0.6,0.8385,0.05,0.1115,0.1316,0
+accuracy,"CWRU: new load or speed, same bearings | Rule, strongest band",30,wider,0.6,0.8935,0.037,0.0695,0.1536,0
+accuracy,"CWRU: new load or speed, same bearings | Rule, strongest band",30,t,0.6,0.8955,0.0315,0.073,0.1563,0
+accuracy,"CWRU: new load or speed, same bearings | Rule, strongest band",30,plus two,0.6,0.9965,0.0035,0,0.2709,0
+accuracy,"CWRU: windows shuffled | Boosting, lines + shape",30,percentile,0.9819,0.8085,0.062,0.1295,0.01547,0
+accuracy,"CWRU: windows shuffled | Boosting, lines + shape",30,wider,0.9819,0.8795,0.0375,0.083,0.02135,0
+accuracy,"CWRU: windows shuffled | Boosting, lines + shape",30,t,0.9819,0.887,0.024,0.089,0.02547,0
+accuracy,"CWRU: windows shuffled | Boosting, lines + shape",30,plus two,0.9819,0.9985,0.0015,0,0.2883,0
+accuracy,"CWRU: windows shuffled | Rule, 2-5.5 kHz",30,percentile,0.6042,0.5545,0.2255,0.22,0.182,0
+accuracy,"CWRU: windows shuffled | Rule, 2-5.5 kHz",30,wider,0.6042,0.581,0.2105,0.2085,0.2053,0
+accuracy,"CWRU: windows shuffled | Rule, 2-5.5 kHz",30,t,0.6042,0.5785,0.212,0.2095,0.2044,0
+accuracy,"CWRU: windows shuffled | Rule, 2-5.5 kHz",30,plus two,0.6042,0.9895,0.01,0.0005,0.3091,0
+accuracy,"CWRU: windows shuffled | Rule, strongest band",30,percentile,0.615,0.821,0.0505,0.1285,0.1365,0
+accuracy,"CWRU: windows shuffled | Rule, strongest band",30,wider,0.615,0.8885,0.0345,0.077,0.1626,0
+accuracy,"CWRU: windows shuffled | Rule, strongest band",30,t,0.615,0.8935,0.0275,0.079,0.1643,0
+accuracy,"CWRU: windows shuffled | Rule, strongest band",30,plus two,0.615,0.9945,0.0055,0,0.2778,0
+accuracy,"Paderborn to CWRU | Boosting, lines + shape",23,percentile,0.6408,0.6895,0.1575,0.153,0.1431,0
+accuracy,"Paderborn to CWRU | Boosting, lines + shape",23,wider,0.6408,0.7465,0.1225,0.131,0.1584,0
+accuracy,"Paderborn to CWRU | Boosting, lines + shape",23,t,0.6408,0.7565,0.102,0.1415,0.159,0
+accuracy,"Paderborn to CWRU | Boosting, lines + shape",23,plus two,0.6408,1,0,0,0.3648,0
+accuracy,"Paderborn to CWRU | Rule, 2-5.5 kHz",23,percentile,0.8615,0.843,0.0365,0.1205,0.1656,0.0005
+accuracy,"Paderborn to CWRU | Rule, 2-5.5 kHz",23,wider,0.8615,0.887,0.02,0.093,0.1921,0.0005
+accuracy,"Paderborn to CWRU | Rule, 2-5.5 kHz",23,t,0.8615,0.878,0.0165,0.1055,0.1933,0.0005
+accuracy,"Paderborn to CWRU | Rule, 2-5.5 kHz",23,plus two,0.8615,0.9645,0.0355,0,0.3786,0
+accuracy,"Paderborn to CWRU | Rule, strongest band",23,percentile,0.7438,0.8495,0.036,0.1145,0.1033,0
+accuracy,"Paderborn to CWRU | Rule, strongest band",23,wider,0.7438,0.9125,0.023,0.0645,0.1201,0
+accuracy,"Paderborn to CWRU | Rule, strongest band",23,t,0.7438,0.907,0.0195,0.0735,0.12,0
+accuracy,"Paderborn to CWRU | Rule, strongest band",23,plus two,0.7438,1,0,0,0.3204,0
+accuracy,"Paderborn: machined to real damage | Boosting, lines + shape",17,percentile,0.5787,0.8425,0.0835,0.074,0.2796,0
+accuracy,"Paderborn: machined to real damage | Boosting, lines + shape",17,wider,0.5787,0.9055,0.0575,0.037,0.343,0
+accuracy,"Paderborn: machined to real damage | Boosting, lines + shape",17,t,0.5787,0.899,0.0585,0.0425,0.3491,0
+accuracy,"Paderborn: machined to real damage | Boosting, lines + shape",17,plus two,0.5787,0.969,0.022,0.009,0.3159,0
+accuracy,"Paderborn: machined to real damage | Rule, 2-5.5 kHz",17,percentile,0.6795,0.84,0.0825,0.0775,0.2401,0
+accuracy,"Paderborn: machined to real damage | Rule, 2-5.5 kHz",17,wider,0.6795,0.904,0.056,0.04,0.3002,0
+accuracy,"Paderborn: machined to real damage | Rule, 2-5.5 kHz",17,t,0.6795,0.8955,0.057,0.0475,0.3053,0
+accuracy,"Paderborn: machined to real damage | Rule, 2-5.5 kHz",17,plus two,0.6795,0.9565,0.0425,0.001,0.2964,0
+accuracy,"Paderborn: machined to real damage | Rule, strongest band",17,percentile,0.7692,0.823,0.0885,0.0885,0.1905,0
+accuracy,"Paderborn: machined to real damage | Rule, strongest band",17,wider,0.7692,0.886,0.059,0.055,0.2462,0
+accuracy,"Paderborn: machined to real damage | Rule, strongest band",17,t,0.7692,0.8785,0.0615,0.06,0.2534,0
+accuracy,"Paderborn: machined to real damage | Rule, strongest band",17,plus two,0.7692,0.915,0.085,0,0.2757,0
+accuracy,"Paderborn: new bearings | Boosting, lines + shape",28,percentile,0.6745,0.851,0.0715,0.0775,0.2249,0
+accuracy,"Paderborn: new bearings | Boosting, lines + shape",28,wider,0.6745,0.9045,0.0465,0.049,0.2629,0
+accuracy,"Paderborn: new bearings | Boosting, lines + shape",28,t,0.6745,0.8975,0.047,0.0555,0.2679,0
+accuracy,"Paderborn: new bearings | Boosting, lines + shape",28,plus two,0.6745,0.936,0.0545,0.0095,0.2504,0
+accuracy,"Paderborn: new bearings | Rule, 2-5.5 kHz",28,percentile,0.7528,0.8585,0.05,0.0915,0.1656,0
+accuracy,"Paderborn: new bearings | Rule, 2-5.5 kHz",28,wider,0.7528,0.8975,0.038,0.0645,0.1828,0
+accuracy,"Paderborn: new bearings | Rule, 2-5.5 kHz",28,t,0.7528,0.8915,0.035,0.0735,0.1835,0
+accuracy,"Paderborn: new bearings | Rule, 2-5.5 kHz",28,plus two,0.7528,0.9115,0.0885,0,0.2211,0
+accuracy,"Paderborn: new bearings | Rule, strongest band",28,percentile,0.7972,0.86,0.0435,0.0965,0.152,0
+accuracy,"Paderborn: new bearings | Rule, strongest band",28,wider,0.7972,0.894,0.0335,0.0725,0.1673,0
+accuracy,"Paderborn: new bearings | Rule, strongest band",28,t,0.7972,0.887,0.029,0.084,0.1684,0
+accuracy,"Paderborn: new bearings | Rule, strongest band",28,plus two,0.7972,0.91,0.09,0,0.2147,0
+accuracy,"Paderborn: new load or speed, same bearings | Boosting, lines + shape",28,percentile,0.8956,0.854,0.043,0.103,0.0901,0
+accuracy,"Paderborn: new load or speed, same bearings | Boosting, lines + shape",28,wider,0.8956,0.8905,0.0265,0.083,0.1021,0
+accuracy,"Paderborn: new load or speed, same bearings | Boosting, lines + shape",28,t,0.8956,0.883,0.0235,0.0935,0.1039,0
+accuracy,"Paderborn: new load or speed, same bearings | Boosting, lines + shape",28,plus two,0.8956,0.835,0.165,0,0.1932,0
+accuracy,"Paderborn: new load or speed, same bearings | Rule, 2-5.5 kHz",28,percentile,0.7614,0.873,0.0485,0.0785,0.1605,0
+accuracy,"Paderborn: new load or speed, same bearings | Rule, 2-5.5 kHz",28,wider,0.7614,0.9085,0.0345,0.057,0.1763,0
+accuracy,"Paderborn: new load or speed, same bearings | Rule, 2-5.5 kHz",28,t,0.7614,0.8985,0.035,0.0665,0.1771,0
+accuracy,"Paderborn: new load or speed, same bearings | Rule, 2-5.5 kHz",28,plus two,0.7614,0.9085,0.0915,0,0.2186,0
+accuracy,"Paderborn: new load or speed, same bearings | Rule, strongest band",28,percentile,0.8062,0.881,0.044,0.075,0.1472,0
+accuracy,"Paderborn: new load or speed, same bearings | Rule, strongest band",28,wider,0.8062,0.9115,0.0295,0.059,0.1617,0
+accuracy,"Paderborn: new load or speed, same bearings | Rule, strongest band",28,t,0.8062,0.907,0.027,0.066,0.1627,0
+accuracy,"Paderborn: new load or speed, same bearings | Rule, strongest band",28,plus two,0.8062,0.8875,0.1125,0,0.2128,0
+accuracy,"Paderborn: windows shuffled | Boosting, lines + shape",28,percentile,0.9831,0.8625,0.0355,0.102,0.0146,0
+accuracy,"Paderborn: windows shuffled | Boosting, lines + shape",28,wider,0.9831,0.896,0.0245,0.0795,0.01611,0
+accuracy,"Paderborn: windows shuffled | Boosting, lines + shape",28,t,0.9831,0.8945,0.02,0.0855,0.01629,0
+accuracy,"Paderborn: windows shuffled | Boosting, lines + shape",28,plus two,0.9831,0.874,0.126,0,0.189,0
+accuracy,"Paderborn: windows shuffled | Rule, 2-5.5 kHz",28,percentile,0.762,0.869,0.0555,0.0755,0.1618,0
+accuracy,"Paderborn: windows shuffled | Rule, 2-5.5 kHz",28,wider,0.762,0.9025,0.041,0.0565,0.178,0
+accuracy,"Paderborn: windows shuffled | Rule, 2-5.5 kHz",28,t,0.762,0.894,0.039,0.067,0.1789,0
+accuracy,"Paderborn: windows shuffled | Rule, 2-5.5 kHz",28,plus two,0.762,0.907,0.093,0,0.2202,0
+accuracy,"Paderborn: windows shuffled | Rule, strongest band",28,percentile,0.807,0.864,0.0495,0.0865,0.1475,0
+accuracy,"Paderborn: windows shuffled | Rule, strongest band",28,wider,0.807,0.903,0.0305,0.0665,0.1616,0
+accuracy,"Paderborn: windows shuffled | Rule, strongest band",28,t,0.807,0.895,0.029,0.076,0.1628,0
+accuracy,"Paderborn: windows shuffled | Rule, strongest band",28,plus two,0.807,0.8925,0.1075,0,0.2138,0
+gain,"machined: Boosting, lines gains from a healthy reference",17,percentile,-0.03518,0.8325,0.0635,0.104,0.1116,0
+gain,"machined: Boosting, lines gains from a healthy reference",17,wider,-0.03518,0.901,0.035,0.064,0.1377,0
+gain,"machined: Boosting, lines gains from a healthy reference",17,t,-0.03518,0.896,0.035,0.069,0.1419,0
+gain,"machined: Boosting, lines gains from a healthy reference",17,plus two,-0.03518,1,0,0,0.4097,0
+gain,"machined: Logistic, lines gains from a healthy reference",17,percentile,-0.0384,0.7795,0.0485,0.172,0.0621,0
+gain,"machined: Logistic, lines gains from a healthy reference",17,wider,-0.0384,0.8375,0.0215,0.141,0.07765,0
+gain,"machined: Logistic, lines gains from a healthy reference",17,t,-0.0384,0.8415,0.0215,0.137,0.08098,0
+gain,"machined: Logistic, lines gains from a healthy reference",17,plus two,-0.0384,1,0,0,0.4016,0
+gain,"machined: Rule, 2-5.5 kHz gains from a healthy reference",17,percentile,0.06684,0.81,0.0785,0.1115,0.08096,0
+gain,"machined: Rule, 2-5.5 kHz gains from a healthy reference",17,wider,0.06684,0.877,0.0435,0.0795,0.1043,0
+gain,"machined: Rule, 2-5.5 kHz gains from a healthy reference",17,t,0.06684,0.887,0.035,0.078,0.1083,0
+gain,"machined: Rule, 2-5.5 kHz gains from a healthy reference",17,plus two,0.06684,1,0,0,0.4083,0
+gain,"machined: Rule, strongest band gains from a healthy reference",17,percentile,0.2253,0.8495,0.0825,0.068,0.1937,0
+gain,"machined: Rule, strongest band gains from a healthy reference",17,wider,0.2253,0.9105,0.048,0.0415,0.2366,0
+gain,"machined: Rule, strongest band gains from a healthy reference",17,t,0.2253,0.903,0.052,0.045,0.2394,0
+gain,"machined: Rule, strongest band gains from a healthy reference",17,plus two,0.2253,1,0,0,0.4449,0
+gain,"real: Boosting, lines gains from a healthy reference",17,percentile,0.02341,0.8375,0.089,0.0735,0.2516,0
+gain,"real: Boosting, lines gains from a healthy reference",17,wider,0.02341,0.9055,0.0565,0.038,0.306,0
+gain,"real: Boosting, lines gains from a healthy reference",17,t,0.02341,0.9105,0.055,0.0345,0.3087,0
+gain,"real: Boosting, lines gains from a healthy reference",17,plus two,0.02341,1,0,0,0.4544,0
+gain,"real: Logistic, lines gains from a healthy reference",17,percentile,-0.001386,0.8125,0.1245,0.063,0.2198,0
+gain,"real: Logistic, lines gains from a healthy reference",17,wider,-0.001386,0.8935,0.07,0.0365,0.2665,0
+gain,"real: Logistic, lines gains from a healthy reference",17,t,-0.001386,0.918,0.065,0.017,0.2716,0
+gain,"real: Logistic, lines gains from a healthy reference",17,plus two,-0.001386,1,0,0,0.4404,0
+gain,"real: Rule, 2-5.5 kHz gains from a healthy reference",17,percentile,0.08221,0.837,0.0775,0.0855,0.1061,0
+gain,"real: Rule, 2-5.5 kHz gains from a healthy reference",17,wider,0.08221,0.9045,0.052,0.0435,0.1307,0
+gain,"real: Rule, 2-5.5 kHz gains from a healthy reference",17,t,0.08221,0.888,0.0585,0.0535,0.133,0
+gain,"real: Rule, 2-5.5 kHz gains from a healthy reference",17,plus two,0.08221,1,0,0,0.4112,0
+gain,"real: Rule, strongest band gains from a healthy reference",17,percentile,0.1536,0.8455,0.06,0.0945,0.1499,0
+gain,"real: Rule, strongest band gains from a healthy reference",17,wider,0.1536,0.8925,0.0305,0.077,0.1855,0
+gain,"real: Rule, strongest band gains from a healthy reference",17,t,0.1536,0.8885,0.034,0.0775,0.1882,0
+gain,"real: Rule, strongest band gains from a healthy reference",17,plus two,0.1536,1,0,0,0.4262,0
+accuracy,"made up: accuracy (0.95, 0.9, 0.9), bearings (6, 5, 6)",17,percentile,0.9167,0.773,0.0285,0.1985,0.1529,0
+accuracy,"made up: accuracy (0.95, 0.9, 0.9), bearings (6, 5, 6)",17,wider,0.9167,0.8195,0.01,0.1705,0.1801,0
+accuracy,"made up: accuracy (0.95, 0.9, 0.9), bearings (6, 5, 6)",17,t,0.9167,0.8145,0.0075,0.178,0.1766,0
+accuracy,"made up: accuracy (0.95, 0.9, 0.9), bearings (6, 5, 6)",17,plus two,0.9167,0.8265,0.1735,0,0.2774,0
+accuracy,"made up: accuracy (0.95, 0.9, 0.9), bearings (6, 12, 12)",30,percentile,0.9167,0.82,0.032,0.148,0.1138,0
+accuracy,"made up: accuracy (0.95, 0.9, 0.9), bearings (6, 12, 12)",30,wider,0.9167,0.851,0.02,0.129,0.1264,0
+accuracy,"made up: accuracy (0.95, 0.9, 0.9), bearings (6, 12, 12)",30,t,0.9167,0.842,0.013,0.145,0.1264,0
+accuracy,"made up: accuracy (0.95, 0.9, 0.9), bearings (6, 12, 12)",30,plus two,0.9167,0.8355,0.1645,0,0.2045,0
+accuracy,"made up: accuracy (0.95, 0.5, 0.7), bearings (6, 5, 6)",17,percentile,0.7167,0.8395,0.069,0.0915,0.2395,0
+accuracy,"made up: accuracy (0.95, 0.5, 0.7), bearings (6, 5, 6)",17,wider,0.7167,0.9045,0.045,0.0505,0.2938,0
+accuracy,"made up: accuracy (0.95, 0.5, 0.7), bearings (6, 5, 6)",17,t,0.7167,0.9035,0.0415,0.055,0.2975,0
+accuracy,"made up: accuracy (0.95, 0.5, 0.7), bearings (6, 5, 6)",17,plus two,0.7167,0.9495,0.0505,0,0.2995,0
+accuracy,"made up: accuracy (0.95, 0.5, 0.7), bearings (6, 12, 12)",30,percentile,0.7167,0.8575,0.059,0.0835,0.17,0
+accuracy,"made up: accuracy (0.95, 0.5, 0.7), bearings (6, 12, 12)",30,wider,0.7167,0.8975,0.0405,0.062,0.1856,0
+accuracy,"made up: accuracy (0.95, 0.5, 0.7), bearings (6, 12, 12)",30,t,0.7167,0.8885,0.0395,0.072,0.1855,0
+accuracy,"made up: accuracy (0.95, 0.5, 0.7), bearings (6, 12, 12)",30,plus two,0.7167,0.927,0.073,0,0.2266,0
+accuracy,"made up: accuracy (0.3, 0.4, 0.6), bearings (6, 5, 6)",17,percentile,0.4333,0.859,0.083,0.058,0.2776,0
+accuracy,"made up: accuracy (0.3, 0.4, 0.6), bearings (6, 5, 6)",17,wider,0.4333,0.9105,0.0535,0.036,0.3298,0
+accuracy,"made up: accuracy (0.3, 0.4, 0.6), bearings (6, 5, 6)",17,t,0.4333,0.9095,0.055,0.0355,0.3343,0
+accuracy,"made up: accuracy (0.3, 0.4, 0.6), bearings (6, 5, 6)",17,plus two,0.4333,0.9665,0.0105,0.023,0.3128,0
+accuracy,"made up: accuracy (0.3, 0.4, 0.6), bearings (6, 12, 12)",30,percentile,0.4333,0.8555,0.0795,0.065,0.2241,0
+accuracy,"made up: accuracy (0.3, 0.4, 0.6), bearings (6, 12, 12)",30,wider,0.4333,0.8895,0.0675,0.043,0.2533,0
+accuracy,"made up: accuracy (0.3, 0.4, 0.6), bearings (6, 12, 12)",30,t,0.4333,0.8895,0.07,0.0405,0.2559,0
+accuracy,"made up: accuracy (0.3, 0.4, 0.6), bearings (6, 12, 12)",30,plus two,0.4333,0.948,0.013,0.039,0.2473,0
+Weibull shape,made up: Weibull lives,15,percentile,0.8,0.7585,0.009,0.2325,0.6467,0
+Weibull shape,made up: Weibull lives,15,exact,0.8,0.8935,0.052,0.0545,0.5664,0
+Weibull shape,made up: log-normal lives,15,percentile,0.6666,0.598,0.002,0.4,0.5536,0
+Weibull shape,made up: log-normal lives,15,exact,0.6666,0.869,0.0285,0.1025,0.4905,0
+P10 of warning,"made up: warninging, 0% missed",15,percentile,0.2145,0.775,0.0075,0.2175,0.4052,0
+P10 of warning,"made up: warninging, 0% missed",15,exact,0.2145,0.987,0.013,0,0.5392,0
+P25 of warning,"made up: warninging, 0% missed",15,percentile,0.4445,0.834,0.031,0.135,0.6191,0
+P25 of warning,"made up: warninging, 0% missed",15,exact,0.4445,0.965,0.021,0.014,0.8422,0
+P50 of warning,"made up: warninging, 0% missed",15,percentile,0.9975,0.879,0.069,0.052,1.259,0
+P50 of warning,"made up: warninging, 0% missed",15,exact,0.9975,0.964,0.022,0.014,1.879,0
+P75 of warning,"made up: warninging, 0% missed",15,percentile,2.245,0.854,0.1175,0.0285,2.66,0
+P75 of warning,"made up: warninging, 0% missed",15,exact,2.245,0.9685,0.014,0.0175,6.821,0
+P90 of warning,"made up: warninging, 0% missed",15,percentile,4.652,0.7815,0.2065,0.012,5.805,0
+P90 of warning,"made up: warninging, 0% missed",15,exact,4.652,0.988,0,0.012,inf,0
+P10 of warning,"made up: warninging, 7% missed",15,percentile,0.1088,0.7745,0.008,0.2175,0.4207,0.0005
+P10 of warning,"made up: warninging, 7% missed",15,exact,0.1088,0.986,0.014,0,0.4507,0.0045
+P25 of warning,"made up: warninging, 7% missed",15,percentile,0.3537,0.8475,0.0275,0.125,0.625,0
+P25 of warning,"made up: warninging, 7% missed",15,exact,0.3537,0.972,0.017,0.011,0.8395,0
+P50 of warning,"made up: warninging, 7% missed",15,percentile,0.8912,0.89,0.0495,0.0605,1.232,0
+P50 of warning,"made up: warninging, 7% missed",15,exact,0.8912,0.9745,0.01,0.0155,1.808,0
+P75 of warning,"made up: warninging, 7% missed",15,percentile,2.095,0.865,0.107,0.028,2.617,0
+P75 of warning,"made up: warninging, 7% missed",15,exact,2.095,0.9725,0.0125,0.015,6.338,0
+P90 of warning,"made up: warninging, 7% missed",15,percentile,4.423,0.772,0.2175,0.0105,5.351,0
+P90 of warning,"made up: warninging, 7% missed",15,exact,4.423,0.988,0,0.012,inf,0

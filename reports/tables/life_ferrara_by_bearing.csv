@@ -1,0 +1,97 @@
+bearing,model,trained_on,alarm_to_end_h,recordings,loss,covered,above,below,within_2x,log_error,width
+E1,"No vibration, survival only",XJTU-SY,6.5,79,0.3107,0.9615,0,0.03846,0.4103,0.9847,5.137
+E2,"No vibration, survival only",XJTU-SY,8.333,101,0.323,0.96,0,0.04,0.39,1.034,5.141
+E3,"No vibration, survival only",XJTU-SY,88.83,1067,0.4385,0.8405,0.1266,0.03283,0.3143,1.381,5.215
+E4,"No vibration, survival only",XJTU-SY,9.333,113,0.3289,0.9643,0,0.03571,0.375,1.056,5.142
+E5,"No vibration, survival only",XJTU-SY,5.5,67,0.3032,0.9697,0,0.0303,0.4242,0.9529,5.135
+E6,"No vibration, survival only",XJTU-SY,13.67,165,0.3488,0.9573,0.006098,0.03659,0.3598,1.131,5.148
+E1,"No vibration, survival only",both,6.5,79,0.3494,0.9359,0,0.0641,0.4615,1.05,5.565
+E2,"No vibration, survival only",both,8.333,101,0.3407,0.94,0,0.06,0.45,1.036,5.523
+E3,"No vibration, survival only",both,88.83,1067,0.4102,0.8583,0.1098,0.03189,0.3246,1.309,5.098
+E4,"No vibration, survival only",both,9.333,113,0.3384,0.9464,0,0.05357,0.4375,1.035,5.503
+E5,"No vibration, survival only",both,5.5,67,0.357,0.9394,0,0.06061,0.4848,1.07,5.592
+E6,"No vibration, survival only",both,13.67,165,0.3369,0.9512,0,0.04878,0.4207,1.049,5.433
+E1,"No vibration, survival only",other Ferrara tests,6.5,79,0.5104,0.859,0,0.141,0,1.755,5.308
+E2,"No vibration, survival only",other Ferrara tests,8.333,101,0.4489,0.89,0,0.11,0.2,1.516,5.48
+E3,"No vibration, survival only",other Ferrara tests,88.83,1067,0.5476,0.7289,0.2392,0.03189,0.2589,1.617,5.358
+E4,"No vibration, survival only",other Ferrara tests,9.333,113,0.4261,0.9018,0,0.09821,0.2768,1.41,5.539
+E5,"No vibration, survival only",other Ferrara tests,5.5,67,0.5652,0.8182,0,0.1818,0,1.921,5.153
+E6,"No vibration, survival only",other Ferrara tests,13.67,165,0.3639,0.9268,0,0.07317,0.4756,1.077,5.669
+E1,Brownian motion with drift,XJTU-SY,6.5,79,0.1787,0.9231,0.05128,0.02564,0.5897,0.6224,1.952
+E2,Brownian motion with drift,XJTU-SY,8.333,101,0.247,0.43,0.52,0.05,0.33,0.812,1.83
+E3,Brownian motion with drift,XJTU-SY,88.83,1067,1.115,0.04597,0.9475,0.006567,0.03002,2.586,1.622
+E4,Brownian motion with drift,XJTU-SY,9.333,113,0.284,0.4196,0.5179,0.0625,0.2768,0.9112,1.856
+E5,Brownian motion with drift,XJTU-SY,5.5,67,0.297,0.6818,0.2727,0.04545,0.3182,0.9855,2.261
+E6,Brownian motion with drift,XJTU-SY,13.67,165,0.4607,0.3232,0.6585,0.01829,0.1646,1.297,1.932
+E1,Brownian motion with drift,both,6.5,79,0.1213,0.9872,0,0.01282,0.9615,0.2102,3.017
+E2,Brownian motion with drift,both,8.333,101,0.1632,0.95,0,0.05,0.81,0.4222,2.788
+E3,Brownian motion with drift,both,88.83,1067,0.9454,0.08724,0.9071,0.005629,0.03377,2.343,2.069
+E4,Brownian motion with drift,both,9.333,113,0.1598,0.9196,0,0.08036,0.8571,0.4353,2.835
+E5,Brownian motion with drift,both,5.5,67,0.2282,0.9545,0,0.04545,0.5758,0.7329,3.513
+E6,Brownian motion with drift,both,13.67,165,0.2325,0.9878,0,0.0122,0.4207,0.8027,2.936
+E1,Brownian motion with drift,other Ferrara tests,6.5,79,0.2654,0.7308,0,0.2692,0.3333,0.8607,3.356
+E2,Brownian motion with drift,other Ferrara tests,8.333,101,0.344,0.53,0,0.47,0.24,1.125,2.696
+E3,Brownian motion with drift,other Ferrara tests,88.83,1067,0.6356,0.2148,0.7786,0.006567,0.1285,1.723,2.225
+E4,Brownian motion with drift,other Ferrara tests,9.333,113,0.3128,0.7411,0,0.2589,0.25,1.017,2.915
+E5,Brownian motion with drift,other Ferrara tests,5.5,67,0.3484,0.8939,0.07576,0.0303,0.2727,1.245,3.847
+E6,Brownian motion with drift,other Ferrara tests,13.67,165,0.169,0.9695,0,0.03049,0.7866,0.5469,2.968
+E1,Gamma process,XJTU-SY,6.5,79,0.15,0.8205,0.141,0.03846,0.8974,0.4913,1.707
+E2,Gamma process,XJTU-SY,8.333,101,0.2242,0.4,0.54,0.06,0.48,0.6806,1.622
+E3,Gamma process,XJTU-SY,88.83,1067,1.075,0.04128,0.9512,0.007505,0.04221,2.383,1.394
+E4,Gamma process,XJTU-SY,9.333,113,0.242,0.3839,0.5893,0.02679,0.375,0.7129,1.703
+E5,Gamma process,XJTU-SY,5.5,67,0.2798,0.4848,0.4848,0.0303,0.3939,0.8362,2.203
+E6,Gamma process,XJTU-SY,13.67,165,0.4356,0.25,0.7256,0.02439,0.2134,1.13,1.736
+E1,Gamma process,both,6.5,79,0.2505,0.9359,0,0.0641,0.5128,0.8936,2.032
+E2,Gamma process,both,8.333,101,0.2284,0.85,0,0.15,0.68,0.7414,1.92
+E3,Gamma process,both,88.83,1067,0.8885,0.07317,0.9184,0.008443,0.07129,2.028,1.569
+E4,Gamma process,both,9.333,113,0.1613,0.9464,0,0.05357,0.8036,0.5313,2.028
+E5,Gamma process,both,5.5,67,0.1872,0.9394,0,0.06061,0.7727,0.5649,2.621
+E6,Gamma process,both,13.67,165,0.1873,0.9146,0,0.08537,0.8171,0.6081,2.073
+E1,"Bayesian, own rate",XJTU-SY,6.5,79,0.2518,0.9615,0,0.03846,0.5256,0.8465,3.533
+E2,"Bayesian, own rate",XJTU-SY,8.333,101,0.3745,0.76,0,0.24,0.32,1.221,3.249
+E3,"Bayesian, own rate",XJTU-SY,88.83,1067,1.659,0.0197,0.009381,0.9709,0.002814,3.761,1.939
+E4,"Bayesian, own rate",XJTU-SY,9.333,113,0.4205,0.7857,0,0.2143,0.3929,1.312,3.484
+E5,"Bayesian, own rate",XJTU-SY,5.5,67,0.4125,0.6515,0.3333,0.01515,0.2424,1.314,3.694
+E6,"Bayesian, own rate",XJTU-SY,13.67,165,0.4623,0.5305,0.03659,0.4329,0.3232,1.362,2.936
+E1,"Bayesian, own rate",both,6.5,79,0.2991,0.9359,0,0.0641,0.5,0.9854,4.517
+E2,"Bayesian, own rate",both,8.333,101,0.4136,0.8,0,0.2,0.3,1.36,4.089
+E3,"Bayesian, own rate",both,88.83,1067,1.608,0.02158,0.007505,0.9709,0.003752,3.744,2.229
+E4,"Bayesian, own rate",both,9.333,113,0.475,0.8036,0,0.1964,0.3929,1.437,4.228
+E5,"Bayesian, own rate",both,5.5,67,0.4327,0.6364,0.3636,0,0.197,1.367,4.539
+E6,"Bayesian, own rate",both,13.67,165,0.3996,0.8902,0,0.1098,0.3659,1.272,4.291
+E1,"Bayesian, own rate",other Ferrara tests,6.5,79,0.3246,0.9103,0,0.08974,0.6667,0.9169,5.273
+E2,"Bayesian, own rate",other Ferrara tests,8.333,101,0.3626,0.87,0,0.13,0.51,1.065,4.813
+E3,"Bayesian, own rate",other Ferrara tests,88.83,1067,1.54,0.01782,0.01126,0.9709,0.0009381,3.62,2.455
+E4,"Bayesian, own rate",other Ferrara tests,9.333,113,0.5063,0.8125,0,0.1875,0.4018,1.44,4.94
+E5,"Bayesian, own rate",other Ferrara tests,5.5,67,0.772,0.2879,0.7121,0,0.1212,2.247,5.205
+E6,"Bayesian, own rate",other Ferrara tests,13.67,165,0.2572,0.9939,0,0.006098,0.4573,0.8166,4.892
+E1,Boosting,XJTU-SY,6.5,79,0.2348,0.4872,0.4872,0.02564,0.6026,0.6402,2.94
+E2,Boosting,XJTU-SY,8.333,101,0.2971,0.43,0.55,0.02,0.5,0.7808,3.096
+E3,Boosting,XJTU-SY,88.83,1067,1.058,0.05441,0.9437,0.001876,0.02908,2.314,3.484
+E4,Boosting,XJTU-SY,9.333,113,0.3015,0.5179,0.4643,0.01786,0.4286,0.7781,3.126
+E5,Boosting,XJTU-SY,5.5,67,0.4539,0.3788,0.5909,0.0303,0.3939,1.157,2.329
+E6,Boosting,XJTU-SY,13.67,165,0.4437,0.4939,0.4939,0.0122,0.3354,1.059,3.034
+E1,Boosting,both,6.5,79,0.1293,0.9872,0,0.01282,0.8333,0.4627,2.57
+E2,Boosting,both,8.333,101,0.1667,0.78,0.17,0.05,0.72,0.4862,2.228
+E3,Boosting,both,88.83,1067,0.8661,0.05066,0.9428,0.006567,0.09568,1.833,2.375
+E4,Boosting,both,9.333,113,0.1465,0.9196,0.02679,0.05357,0.75,0.4601,2.564
+E5,Boosting,both,5.5,67,0.403,0.4091,0.5303,0.06061,0.4394,1.11,2.121
+E6,Boosting,both,13.67,165,0.3548,0.3598,0.6341,0.006098,0.3659,0.8587,2.155
+E1,"Bayesian, two signals",XJTU-SY,6.5,79,0.285,0.8718,0.05128,0.07692,0.5,0.9206,3.315
+E2,"Bayesian, two signals",XJTU-SY,8.333,101,0.3411,0.84,0,0.16,0.57,1.058,2.872
+E3,"Bayesian, two signals",XJTU-SY,88.83,1067,0.972,0.01689,0.008443,0.9747,0.005629,2.364,1.834
+E4,"Bayesian, two signals",XJTU-SY,9.333,113,0.3777,0.8125,0,0.1875,0.625,1.101,3.05
+E5,"Bayesian, two signals",XJTU-SY,5.5,67,0.4342,0.5909,0.3939,0.01515,0.2424,1.352,3.635
+E6,"Bayesian, two signals",XJTU-SY,13.67,165,0.3025,0.7561,0.1524,0.09146,0.4024,1.018,2.64
+E1,"Bayesian, two signals",both,6.5,79,0.3478,0.8974,0,0.1026,0.4744,1.04,4.212
+E2,"Bayesian, two signals",both,8.333,101,0.3942,0.83,0,0.17,0.56,1.157,3.717
+E3,"Bayesian, two signals",both,88.83,1067,1.018,0.01782,0.006567,0.9756,0.005629,2.545,2.136
+E4,"Bayesian, two signals",both,9.333,113,0.4299,0.8393,0,0.1607,0.6071,1.24,3.836
+E5,"Bayesian, two signals",both,5.5,67,0.4327,0.6364,0.3636,0,0.2576,1.348,4.496
+E6,"Bayesian, two signals",both,13.67,165,0.2877,0.939,0.01829,0.04268,0.372,0.9829,4.081
+E1,"Bayesian, two signals",other Ferrara tests,6.5,79,0.4475,0.8846,0,0.1154,0.2051,1.394,4.995
+E2,"Bayesian, two signals",other Ferrara tests,8.333,101,0.4051,0.86,0,0.14,0.48,1.146,4.489
+E3,"Bayesian, two signals",other Ferrara tests,88.83,1067,1.064,0.01313,0.009381,0.9775,0.002814,2.65,2.385
+E4,"Bayesian, two signals",other Ferrara tests,9.333,113,0.4871,0.8304,0,0.1696,0.4107,1.342,4.558
+E5,"Bayesian, two signals",other Ferrara tests,5.5,67,0.7247,0.4091,0.5909,0,0.1212,2.123,5.182
+E6,"Bayesian, two signals",other Ferrara tests,13.67,165,0.2609,0.9939,0,0.006098,0.372,0.8512,4.744

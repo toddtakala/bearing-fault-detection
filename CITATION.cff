@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Bearing fault detection and warning time from vibration data"
+type: software
+authors:
+  - family-names: Takala
+    given-names: Todd
+repository-code: "https://github.com/toddtakala/bearing-fault-detection"
+license: MIT
+date-released: "2026-12-25"
+abstract: >-
+  How early can vibration show that a bearing is failing, and does the answer hold on a machine the model has never seen?
+  Alarms, diagnosis, remaining life and maintenance cost on public run-to-failure and seeded-fault datasets, scored on
+  bearings and whole test rigs held out of training.
+keywords:
+  - bearing
+  - vibration
+  - condition monitoring
+  - predictive maintenance
+  - run-to-failure

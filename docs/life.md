@@ -1,5 +1,7 @@
 # Will it fail soon, and how many hours are left? (Phase 4)
 
+> The 90% intervals on this page are the plain bootstrap, which is too narrow for so few bearings. [intervals.md](intervals.md) says by how much, and corrects the main ones.
+
 Code: `src/bvib/life.py`, `scripts/predict_life.py`, `scripts/finish_life.py`, `scripts/phase4_figures.py`. Tests: `tests/test_life.py`.
 
 **In short:** hours left can't be forecast usefully from these records. The same model, asked "will it fail within the hour?", gives a useful answer on the rig it learned from, and not on another.
@@ -136,6 +138,8 @@ Each IMS test is held out whole, because its bearings share a shaft. That leaves
 
 Two or three failures from the same rig help more than 14 from another rig, for each of the three vibration models tried both ways. The best of them beats ignoring vibration in calendar hours but not in running
 hours, and with four bearings neither difference means much. **A forecast needs failures from the machine it's used on.** An alarm didn't.
+
+**Later, on a fourth rig, that did not repeat.** The same models were scored unchanged on the six Ferrara tests ([fourth-rig.md](fourth-rig.md)). Fitted on XJTU-SY they again did worse than ignoring vibration. But the other Ferrara tests alone helped only one model of four, so the sentence above holds for IMS and not in general.
 
 ## Checked
 

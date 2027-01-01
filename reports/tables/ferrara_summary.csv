@@ -1,0 +1,9 @@
+start,limit,level,bearings,caught,median_warning_h,median_share_of_life,false_alarms,bearings_with_false,healthy_n,false_per_1000,healthy_time_in_alarm_pct,failures_left,changed_before_damage,cost_pct,cost_lo,cost_hi
+rms,x1.75 (chosen by cost),caution,6,6,6.25,0.03729,0,0,9912,0,0,0,0,10.33,10.18,10.71
+rms,x1.75 (chosen by cost),confirmed alarm,6,6,6.25,0.03729,0,0,9912,0,0,0,0,10.33,10.18,10.71
+rms,x1.29 (set in advance),caution,6,6,8.833,0.04439,15,4,9912,1.513,60.01,0,4,36.96,19.12,76.87
+rms,x1.29 (set in advance),confirmed alarm,6,6,6.875,0.03805,0,0,9912,0,0,0,0,10.96,10.2,12.95
+line,x1.75 (chosen by cost),caution,6,6,6.25,0.03729,0,0,11168,0,0,0,0,10.33,10.18,10.71
+line,x1.75 (chosen by cost),confirmed alarm,6,6,6.25,0.03729,0,0,11168,0,0,0,0,10.33,10.18,10.71
+line,x1.29 (set in advance),caution,6,6,10.96,0.05069,16,5,11168,1.433,60.23,0,5,36.96,19.12,76.87
+line,x1.29 (set in advance),confirmed alarm,6,6,6.875,0.03805,1,1,11168,0.08954,1.343,0,1,10.96,10.2,12.95

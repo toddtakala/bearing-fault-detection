@@ -10,6 +10,8 @@ Record length sets what can be told apart: a record of R shaft turns resolves ab
 """
 import numpy as np
 from scipy.fft import next_fast_len
+from scipy.linalg import solve_toeplitz
+from scipy.signal import lfilter, resample
 from scipy.signal.windows import hann, tukey
 
 HARMONICS = (1, 2, 3)
@@ -52,6 +54,51 @@ def kurtogram(X, n, fs, min_width, top=None):
             p = np.abs(z)**2
             rows.append((i * w, (i + 1) * w, (p**2).mean() / p.mean()**2 - 2))
     return np.array(rows)
+
+
+# --- impact level: how sharp is the sharpest band? ---------------------------------------------------------------------
+
+IMPACT_FS = 25600    # recordings sampled faster are brought down to this, the fastest of the life-test rigs
+IMPACT_WIDTH = 1000  # narrowest band, Hz: keeps the separate impacts of a bearing turning 25 to 40 times a second apart
+IMPACT_BLOCK = 1.0   # seconds
+IMPACT_ORDER = 200   # samples of past signal used to predict the next one
+IMPACT_EDGE = 0.05   # share dropped at each end of a band, where filtering rings
+
+
+def unpredictable(x, order=IMPACT_ORDER):
+    """What linear prediction can't foresee: gear and shaft tones go, while noise and impacts stay (Randall, 2021, sections 5.3 and 7.3.2)."""
+    x = x - x.mean()
+    m = next_fast_len(2 * x.size, real=True)
+    r = np.fft.irfft(np.abs(np.fft.rfft(x, m))**2, m)[:order + 1] / x.size
+    r[0] *= 1 + 1e-9
+    a = solve_toeplitz(r[:-1], r[1:])
+    return lfilter(np.r_[1, -a], [1], x)[order:]
+
+
+def impact_level(x, fs, clean=True):
+    """How sharp the sharpest frequency band is: fourth moment over squared second, 2 for noise. Returns the level and the band (lo, hi).
+
+    It needs no bearing geometry and no shaft speed. A recording of two seconds or more is read in one-second blocks, and each band takes the
+    median of its blocks, so that one knock from elsewhere doesn't set the value. `clean` takes out steady tones first.
+    """
+    x = np.asarray(x, float)
+    if fs > IMPACT_FS:
+        x, fs = resample(x - x.mean(), round(x.size * IMPACT_FS / fs)), IMPACT_FS
+    k = max(1, int(x.size / fs / IMPACT_BLOCK))
+    bands = [(i * w, (i + 1) * w) for parts in (2, 3, 4, 6, 8, 12) if (w := fs / 2 / parts) >= IMPACT_WIDTH for i in range(parts)]
+    levels = []
+    for block in np.split(x[:x.size // k * k], k):
+        _, X, n = prepare(unpredictable(block) if clean else block)
+        row = []
+        for lo, hi in bands:
+            z, _ = band_signal(X, n, fs, lo, hi)
+            d = int(IMPACT_EDGE * z.size)
+            p = np.abs(z[d:z.size - d])**2
+            row.append((p**2).mean() / p.mean()**2)
+        levels.append(row)
+    level = np.median(levels, axis=0)
+    i = int(level.argmax())
+    return float(level[i]), *bands[i]
 
 
 # --- envelope spectrum and defect lines --------------------------------------------------------------------------------

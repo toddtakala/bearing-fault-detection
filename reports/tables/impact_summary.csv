@@ -1,0 +1,29 @@
+alarm,rig,failures,caught,median_warning_h,false_alarms,false_per_1000,healthy_time_in_alarm_pct,failures_left,changed_before_damage,cost_pct
+"impacts, held out",XJTU,15,13,1.083,48,7.506,13.39,1,6,43.42
+"impacts, held out",IMS,4,4,36.69,14,0.4606,1.856,0,4,17.92
+"impacts, held out",FEMTO,17,17,0.1556,247,12.68,36.07,0,15,93.15
+"impacts, held out",FERRARA,6,5,5.792,17,1.715,10.34,1,2,34.41
+"impacts, x1.3",XJTU,15,13,1.083,48,7.506,13.39,1,6,43.42
+"impacts, x1.3",IMS,4,4,36.69,14,0.4606,1.856,0,4,17.92
+"impacts, x1.3",FEMTO,17,17,0.1556,247,12.68,36.07,0,15,93.15
+"impacts, x1.3",FERRARA,6,5,5.792,17,1.715,10.34,1,2,34.41
+either: overall x1.75 or impacts held out,XJTU,15,14,1.717,48,7.506,13.39,1,6,43.99
+either: overall x1.75 or impacts held out,IMS,4,4,36.69,14,0.4606,1.856,0,4,33.01
+either: overall x1.75 or impacts held out,FEMTO,17,17,0.1556,243,12.47,37.11,0,15,97.58
+either: overall x1.75 or impacts held out,FERRARA,6,6,7.583,17,1.715,10.34,0,2,13.94
+"impacts, tones left in, held out",XJTU,15,12,1.05,8,1.251,2.033,1,4,24.96
+"impacts, tones left in, held out",IMS,4,3,13.52,5,0.1645,0.5692,1,2,35.46
+"impacts, tones left in, held out",FEMTO,17,16,0.1417,183,9.395,16.63,2,12,83.06
+"impacts, tones left in, held out",FERRARA,6,0,0,2,0.2018,0.7667,5,1,94.65
+"impacts, tones left in, x2",XJTU,15,12,1.05,8,1.251,2.033,1,4,24.96
+"impacts, tones left in, x2",IMS,4,3,13.52,5,0.1645,0.5692,1,2,35.46
+"impacts, tones left in, x2",FEMTO,17,16,0.1528,170,8.727,16.47,1,12,53.85
+"impacts, tones left in, x2",FERRARA,6,0,0,2,0.2018,0.7667,5,1,94.65
+"either: overall x1.75 or impacts, tones left in held out",XJTU,15,14,1.417,8,1.251,2.033,1,4,25.38
+"either: overall x1.75 or impacts, tones left in held out",IMS,4,4,35.75,5,0.1645,0.5692,0,2,24.84
+"either: overall x1.75 or impacts, tones left in held out",FEMTO,17,17,0.1556,182,9.343,17.88,1,12,69.89
+"either: overall x1.75 or impacts, tones left in held out",FERRARA,6,6,6.25,2,0.2018,0.7667,0,1,11.5
+overall x1.75,XJTU,15,14,1.417,0,0,0,3,0,33.32
+overall x1.75,IMS,4,4,35.75,0,0,0,0,0,23.15
+overall x1.75,FEMTO,17,17,0.125,25,1.283,2.516,6,5,64.09
+overall x1.75,FERRARA,6,6,6.25,0,0,0,0,0,10.33

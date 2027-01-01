@@ -1,0 +1,21 @@
+detector,rig,cost,lo,hi,changes,failures_left,onset
+Caution,XJTU,0.4571,0.2031,1.088,12,3,rms
+Caution,IMS,0.3988,0.2299,1.025,12,0,rms
+Confirmed alarm,XJTU,0.4659,0.2387,0.767,11,4,rms
+Confirmed alarm,IMS,0.2817,0.1696,0.623,11,0,rms
+Caution,XJTU,0.4424,0.1949,0.9961,12,3,"rms, lasting rise"
+Caution,IMS,0.2863,0.1735,0.6235,11,0,"rms, lasting rise"
+Confirmed alarm,XJTU,0.5369,0.2935,0.8323,10,5,"rms, lasting rise"
+Confirmed alarm,IMS,0.2807,0.1693,0.6186,11,0,"rms, lasting rise"
+Caution,XJTU,0.4525,0.2003,1.047,12,3,line
+Caution,IMS,0.3985,0.2297,1.024,12,0,line
+Confirmed alarm,XJTU,0.615,0.3203,1.22,10,5,line
+Confirmed alarm,IMS,0.2816,0.1695,0.6228,11,0,line
+Caution,XJTU,0.5992,0.4145,0.7884,7,8,kurtosis
+Caution,IMS,1,1,1,0,4,kurtosis
+Confirmed alarm,XJTU,0.8304,0.6645,0.9466,3,12,kurtosis
+Confirmed alarm,IMS,1,1,1,0,4,kurtosis
+Caution,XJTU,0.4876,0.2984,0.6801,9,6,latest
+Caution,IMS,1,1,1,0,4,latest
+Confirmed alarm,XJTU,0.7234,0.5501,0.8894,5,10,latest
+Confirmed alarm,IMS,1,1,1,0,4,latest

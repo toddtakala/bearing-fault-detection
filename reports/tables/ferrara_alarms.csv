@@ -1,0 +1,49 @@
+detector,rig,bearing,fault,life_h,onset_h,limit,alarm_h,warning_h,recordings_left,false_alarms,healthy_n,healthy_in_alarm,level,start,changes,failures,hours_run,share
+x1.75 (chosen by cost),FERRARA,E1,outer,409.7,403.2,0.5,404.8,4.833,58,0,4828,0,caution,rms,1,0,405.1,0.0118
+x1.75 (chosen by cost),FERRARA,E1,outer,409.7,403.2,0.5,404.8,4.833,58,0,4828,0,confirmed alarm,rms,1,0,405.1,0.0118
+x1.75 (chosen by cost),FERRARA,E2,outer,165.3,157,0.5,159.3,6.083,73,0,1874,0,caution,rms,1,0,159.5,0.03679
+x1.75 (chosen by cost),FERRARA,E2,outer,165.3,157,0.5,159.3,6.083,73,0,1874,0,confirmed alarm,rms,1,0,159.5,0.03679
+x1.75 (chosen by cost),FERRARA,E3,outer,198.8,65.67,0.5,187.5,11.25,135,0,778,0,caution,rms,1,0,187.8,0.0566
+x1.75 (chosen by cost),FERRARA,E3,outer,198.8,65.67,0.5,187.5,11.25,135,0,778,0,confirmed alarm,rms,1,0,187.8,0.0566
+x1.75 (chosen by cost),FERRARA,E4,outer,470,460.7,0.5,463.6,6.417,77,0,546,0,caution,rms,1,0,463.8,0.01365
+x1.75 (chosen by cost),FERRARA,E4,outer,470,460.7,0.5,463.6,6.417,77,0,546,0,confirmed alarm,rms,1,0,463.8,0.01365
+x1.75 (chosen by cost),FERRARA,E5,outer,143.3,135.4,0.5,137.9,5.417,65,0,1615,0,caution,rms,1,0,138.2,0.03779
+x1.75 (chosen by cost),FERRARA,E5,outer,143.3,135.4,0.5,137.9,5.417,65,0,1615,0,confirmed alarm,rms,1,0,138.2,0.03779
+x1.75 (chosen by cost),FERRARA,E6,outer,42.33,23.42,0.5,28.75,13.58,163,0,271,0,caution,rms,1,0,29,0.3209
+x1.75 (chosen by cost),FERRARA,E6,outer,42.33,23.42,0.5,28.75,13.58,163,0,271,0,confirmed alarm,rms,1,0,29,0.3209
+x1.29 (set in advance),FERRARA,E1,outer,409.7,403.2,0.5,403.2,6.5,78,5,4828,4091,caution,rms,1,0,35.5,0.01587
+x1.29 (set in advance),FERRARA,E1,outer,409.7,403.2,0.5,404.7,5,60,0,4828,0,confirmed alarm,rms,1,0,404.9,0.01221
+x1.29 (set in advance),FERRARA,E2,outer,165.3,157,0.5,157,8.333,100,2,1874,1504,caution,rms,1,0,30.67,0.0504
+x1.29 (set in advance),FERRARA,E2,outer,165.3,157,0.5,159,6.333,76,0,1874,0,confirmed alarm,rms,1,0,159.3,0.03831
+x1.29 (set in advance),FERRARA,E3,outer,198.8,65.67,0.5,109.9,88.83,1066,0,778,0,caution,rms,1,0,110.2,0.447
+x1.29 (set in advance),FERRARA,E3,outer,198.8,65.67,0.5,109.9,88.83,1066,0,778,0,confirmed alarm,rms,1,0,110.2,0.447
+x1.29 (set in advance),FERRARA,E4,outer,470,460.7,0.5,460.7,9.333,112,4,546,335,caution,rms,1,0,69.25,0.01986
+x1.29 (set in advance),FERRARA,E4,outer,470,460.7,0.5,462.6,7.417,89,0,546,0,confirmed alarm,rms,1,0,462.8,0.01578
+x1.29 (set in advance),FERRARA,E5,outer,143.3,135.4,0.5,137.8,5.5,66,0,1615,0,caution,rms,1,0,138.1,0.03837
+x1.29 (set in advance),FERRARA,E5,outer,143.3,135.4,0.5,137.9,5.417,65,0,1615,0,confirmed alarm,rms,1,0,138.2,0.03779
+x1.29 (set in advance),FERRARA,E6,outer,42.33,23.42,0.5,28.67,13.67,164,4,271,18,caution,rms,1,0,3.083,0.3228
+x1.29 (set in advance),FERRARA,E6,outer,42.33,23.42,0.5,28.67,13.67,164,0,271,0,confirmed alarm,rms,1,0,28.92,0.3228
+x1.75 (chosen by cost),FERRARA,E1,outer,409.7,401.2,0.5,404.8,4.833,58,0,4804,0,caution,line,1,0,405.1,0.0118
+x1.75 (chosen by cost),FERRARA,E1,outer,409.7,401.2,0.5,404.8,4.833,58,0,4804,0,confirmed alarm,line,1,0,405.1,0.0118
+x1.75 (chosen by cost),FERRARA,E2,outer,165.3,154.9,0.5,159.3,6.083,73,0,1849,0,caution,line,1,0,159.5,0.03679
+x1.75 (chosen by cost),FERRARA,E2,outer,165.3,154.9,0.5,159.3,6.083,73,0,1849,0,confirmed alarm,line,1,0,159.5,0.03679
+x1.75 (chosen by cost),FERRARA,E3,outer,198.8,181,0.5,187.5,11.25,135,0,2162,0,caution,line,1,0,187.8,0.0566
+x1.75 (chosen by cost),FERRARA,E3,outer,198.8,181,0.5,187.5,11.25,135,0,2162,0,confirmed alarm,line,1,0,187.8,0.0566
+x1.75 (chosen by cost),FERRARA,E4,outer,470,458.5,0.5,463.6,6.417,77,0,520,0,caution,line,1,0,463.8,0.01365
+x1.75 (chosen by cost),FERRARA,E4,outer,470,458.5,0.5,463.6,6.417,77,0,520,0,confirmed alarm,line,1,0,463.8,0.01365
+x1.75 (chosen by cost),FERRARA,E5,outer,143.3,133.6,0.5,137.9,5.417,65,0,1593,0,caution,line,1,0,138.2,0.03779
+x1.75 (chosen by cost),FERRARA,E5,outer,143.3,133.6,0.5,137.9,5.417,65,0,1593,0,confirmed alarm,line,1,0,138.2,0.03779
+x1.75 (chosen by cost),FERRARA,E6,outer,42.33,20.83,0.5,28.75,13.58,163,0,240,0,caution,line,1,0,29,0.3209
+x1.75 (chosen by cost),FERRARA,E6,outer,42.33,20.83,0.5,28.75,13.58,163,0,240,0,confirmed alarm,line,1,0,29,0.3209
+x1.29 (set in advance),FERRARA,E1,outer,409.7,401.2,0.5,401.2,8.5,102,5,4804,4067,caution,line,1,0,35.5,0.02075
+x1.29 (set in advance),FERRARA,E1,outer,409.7,401.2,0.5,404.7,5,60,0,4804,0,confirmed alarm,line,1,0,404.9,0.01221
+x1.29 (set in advance),FERRARA,E2,outer,165.3,154.9,0.5,154.9,10.42,125,2,1849,1479,caution,line,1,0,30.67,0.063
+x1.29 (set in advance),FERRARA,E2,outer,165.3,154.9,0.5,159,6.333,76,0,1849,0,confirmed alarm,line,1,0,159.3,0.03831
+x1.29 (set in advance),FERRARA,E3,outer,198.8,181,0.5,181,17.75,213,1,2162,853,caution,line,1,0,110.2,0.08931
+x1.29 (set in advance),FERRARA,E3,outer,198.8,181,0.5,187.2,11.58,139,1,2162,150,confirmed alarm,line,1,0,110.2,0.05828
+x1.29 (set in advance),FERRARA,E4,outer,470,458.5,0.5,458.5,11.5,138,4,520,309,caution,line,1,0,69.25,0.02447
+x1.29 (set in advance),FERRARA,E4,outer,470,458.5,0.5,462.6,7.417,89,0,520,0,confirmed alarm,line,1,0,462.8,0.01578
+x1.29 (set in advance),FERRARA,E5,outer,143.3,133.6,0.5,137.8,5.5,66,0,1593,0,caution,line,1,0,138.1,0.03837
+x1.29 (set in advance),FERRARA,E5,outer,143.3,133.6,0.5,137.9,5.417,65,0,1593,0,confirmed alarm,line,1,0,138.2,0.03779
+x1.29 (set in advance),FERRARA,E6,outer,42.33,20.83,0.5,28.67,13.67,164,4,240,18,caution,line,1,0,3.083,0.3228
+x1.29 (set in advance),FERRARA,E6,outer,42.33,20.83,0.5,28.67,13.67,164,0,240,0,confirmed alarm,line,1,0,28.92,0.3228

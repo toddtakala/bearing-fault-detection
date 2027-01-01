@@ -11,6 +11,8 @@ Audited December 24, 2026. Numbers come from `scripts/audit_*.py`; the fixes liv
 | XJTU-SY | 15 run-to-failure tests, 9,216 files, one per minute | 25.6 kHz, 1.28 s per file | 2,100 / 2,250 / 2,400 rpm at 12 / 11 / 10 kN | LDK UER204 | "Publicly available", with citation requested; no formal license found |
 | Paderborn | 32 bearings: 6 healthy, 12 machined damage, 14 real damage; 80 files each | 64 kHz, 4 s per file | 900 or 1,500 rpm, 4 settings | 6203 | CC BY-NC 4.0 |
 | FEMTO (PRONOSTIA), added after the study | 17 run-to-failure tests, 24,889 files, one every 10 s | 25.6 kHz, 0.1 s per file | 1,800 / 1,650 / 1,500 rpm at 4,000 / 4,200 / 5,000 N | 13 balls of 3.5 mm on a 25.6 mm pitch circle | None stated; citation requested |
+| Ferrara, added for the frozen test | 6 run-to-failure tests, 12,187 files, one every 5 minutes (the first 453 of E4 hourly) | 25.6 kHz, 5 s per file | 2,400 rpm at 3 to 5 kN | SKF 1205 ETN9, self-aligning, two rows of 12 balls | CC BY 4.0 |
+| Wind turbine, added for the frozen test | 1 bearing on a 2 MW turbine in service, 50 daily files | 97,656 Hz, 6 s per file | not used | not given | CC BY-NC-SA 4.0 |
 
 Nothing raw is committed or republished.
 
@@ -27,6 +29,12 @@ life test*, IEEE PHM 2012. What `scripts/audit_femto.py` found:
 - The documentation says tests were stopped at 20 g. Runs 1_5, 2_4, 2_6 and 3_3 never reach it. Runs 1_1, 1_3, 1_4 and 2_3 reach the
   sensor's ceiling of 48 g.
 - The kind of failure is not recorded for any run.
+
+**Ferrara and wind turbine sources.** Both were downloaded only after the rule in [fourth-rig.md](fourth-rig.md) was committed. Ferrara
+is on Mendeley Data in two parts (DOI 10.17632/htk59pp5wx and 10.17632/zz8hpyx939); cite Arpa, Gabrielli, Battarra and Mucchi, *Data in
+Brief* 55 (2024) 110620. Mendeley Data refuses scripted downloads, so the six archives were fetched in a browser and checked against its
+SHA-256 values. The wind turbine record is at github.com/mathworks/WindTurbineHighSpeedBearingPrognosis-Data; cite Bechhoefer, Van Hecke
+and He, PHM Society conference, 2013. Its terms are non-commercial and share-alike, so `reports/tables/windturbine.csv` carries them too.
 
 **Paderborn source.** The university's server is offline to the public until about January 4, 2027. The files come from a
 Zenodo copy (record 15845309), checked against Zenodo's checksums. It lacks **KA08** (drilled outer race). Zenodo labels

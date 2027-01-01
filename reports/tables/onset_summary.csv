@@ -1,0 +1,71 @@
+detector,rig,failures,caught,median_warning_h,median_share,false_alarms,bearings_with_false,healthy_n,false_per_1000,healthy_time_in_alarm_pct,median_limit,onset
+RMS,XJTU,15,14,1.583,0.4631,15,3,6395,2.346,3.643,0.2552,rms
+RMS,IMS,4,4,42,0.1405,6,4,30392,0.1974,1.073,0.2551,rms
+"Defect line, 2-6 kHz",XJTU,15,13,1.583,0.3577,10,2,6395,1.564,2.017,5.317,rms
+"Defect line, 2-6 kHz",IMS,4,4,25.1,0.02513,2,2,30392,0.06581,0.1579,5.317,rms
+T2 chart,XJTU,15,14,1.717,0.4053,25,4,6395,3.909,30.01,28.86,rms
+T2 chart,IMS,4,4,55.33,0.1122,6,4,30392,0.1974,0.9476,28.86,rms
+Isolation forest,XJTU,15,14,1.717,0.4631,10,4,6395,1.564,21.25,0.6358,rms
+Isolation forest,IMS,4,4,48.58,0.1122,2,2,30392,0.06581,0.9213,0.6324,rms
+Kurtosis,XJTU,15,10,0.5667,0.06925,5,4,6395,0.7819,2.314,0.1623,rms
+Kurtosis,IMS,4,4,37.35,0.1362,19,3,30392,0.6252,2.158,0.162,rms
+Caution,XJTU,15,14,1.583,0.4631,15,3,6395,2.346,3.643,0.2552,rms
+Confirmed alarm,XJTU,15,13,1.583,0.3577,6,2,6395,0.9382,0.6568,0.2552,rms
+Caution,IMS,4,4,42,0.1405,6,4,30392,0.1974,1.073,0.2551,rms
+Confirmed alarm,IMS,4,4,20.6,0.02093,0,0,30392,0,0,0.2551,rms
+RMS,XJTU,15,14,1.567,0.347,13,1,6862,1.894,6.5,0.356,"rms, lasting rise"
+RMS,IMS,4,4,45.9,0.106,0,0,30629,0,0,0.356,"rms, lasting rise"
+"Defect line, 2-6 kHz",XJTU,15,11,1.583,0.347,15,3,6862,2.186,3.804,6.777,"rms, lasting rise"
+"Defect line, 2-6 kHz",IMS,4,4,24.27,0.02435,3,3,30629,0.09795,0.5028,6.777,"rms, lasting rise"
+T2 chart,XJTU,15,14,1.617,0.347,8,4,6862,1.166,26.45,25.27,"rms, lasting rise"
+T2 chart,IMS,4,4,70.36,0.1434,4,4,30629,0.1306,0.4897,25.27,"rms, lasting rise"
+Isolation forest,XJTU,15,14,1.617,0.347,10,4,6862,1.457,26.11,0.6393,"rms, lasting rise"
+Isolation forest,IMS,4,4,69.61,0.1437,1,1,30629,0.03265,0.1077,0.642,"rms, lasting rise"
+Kurtosis,XJTU,15,10,0.5667,0.06925,5,4,6862,0.7287,2.113,0.1581,"rms, lasting rise"
+Kurtosis,IMS,4,4,65.69,0.1705,20,3,30629,0.653,1.27,0.1581,"rms, lasting rise"
+Caution,XJTU,15,14,1.567,0.347,13,1,6862,1.894,6.5,0.356,"rms, lasting rise"
+Confirmed alarm,XJTU,15,11,1.567,0.347,9,1,6862,1.312,3.191,0.356,"rms, lasting rise"
+Caution,IMS,4,4,45.9,0.106,0,0,30629,0,0,0.356,"rms, lasting rise"
+Confirmed alarm,IMS,4,4,19.69,0.02008,0,0,30629,0,0,0.356,"rms, lasting rise"
+RMS,XJTU,15,14,1.4,0.2885,8,4,5443,1.47,2.719,0.2613,line
+RMS,IMS,4,4,38.26,0.04623,9,4,31640,0.2845,2.987,0.2613,line
+"Defect line, 2-6 kHz",XJTU,15,12,1.183,0.1538,15,3,5443,2.756,2.737,6.237,line
+"Defect line, 2-6 kHz",IMS,4,4,27.1,0.02699,0,0,31640,0,0,6.237,line
+T2 chart,XJTU,15,14,1.067,0.2885,6,4,5443,1.102,24.66,41.18,line
+T2 chart,IMS,4,4,43.9,0.04729,6,2,31640,0.1896,1.207,41.25,line
+Isolation forest,XJTU,15,15,1.333,0.2692,4,3,5443,0.7349,26.13,0.6166,line
+Isolation forest,IMS,4,4,43.9,0.04729,7,2,31640,0.2212,1.754,0.6139,line
+Kurtosis,XJTU,15,11,0.5667,0.07547,6,4,5443,1.102,1.084,0.1082,line
+Kurtosis,IMS,4,4,38.26,0.04623,26,4,31640,0.8217,5.367,0.1078,line
+Caution,XJTU,15,14,1.4,0.2885,8,4,5443,1.47,2.719,0.2613,line
+Confirmed alarm,XJTU,15,12,1.183,0.1538,3,2,5443,0.5512,1.139,0.2613,line
+Caution,IMS,4,4,38.26,0.04623,9,4,31640,0.2845,2.987,0.2613,line
+Confirmed alarm,IMS,4,4,20.52,0.02086,0,0,31640,0,0,0.2613,line
+RMS,XJTU,15,7,0.01667,0.00591,9,7,8091,1.112,2.151,1.995,kurtosis
+RMS,IMS,4,0,0,0,0,0,30144,0,0,1.991,kurtosis
+"Defect line, 2-6 kHz",XJTU,15,1,0,0,8,5,8091,0.9888,3.226,17.9,kurtosis
+"Defect line, 2-6 kHz",IMS,4,1,0,0,6,2,30144,0.199,0.3218,17.9,kurtosis
+T2 chart,XJTU,15,5,0,0,18,6,8091,2.225,2.002,41.44,kurtosis
+T2 chart,IMS,4,4,68.02,0.1207,3,2,30144,0.09952,0.1128,41.21,kurtosis
+Isolation forest,XJTU,15,3,0,0,9,6,8091,1.112,2.249,0.6622,kurtosis
+Isolation forest,IMS,4,4,58.69,0.1154,1,1,30144,0.03317,0.0763,0.6577,kurtosis
+Kurtosis,XJTU,15,6,0,0,6,4,8091,0.7416,2.311,0.2046,kurtosis
+Kurtosis,IMS,4,4,76.43,0.159,5,4,30144,0.1659,0.7895,0.2033,kurtosis
+Caution,XJTU,15,7,0.01667,0.00591,9,7,8091,1.112,2.151,1.995,kurtosis
+Confirmed alarm,XJTU,15,1,0,0,5,3,8091,0.618,1.421,1.995,kurtosis
+Caution,IMS,4,0,0,0,0,0,30144,0,0,1.991,kurtosis
+Confirmed alarm,IMS,4,0,0,0,0,0,30144,0,0,1.991,kurtosis
+RMS,XJTU,15,7,0.01667,0.006211,9,8,8434,1.067,4.944,1.923,latest
+RMS,IMS,4,0,0,0,0,0,33866,0,0,1.968,latest
+"Defect line, 2-6 kHz",XJTU,15,2,0,0,10,6,8434,1.186,3.96,10.55,latest
+"Defect line, 2-6 kHz",IMS,4,3,8.27,0.009348,9,4,33866,0.2658,1.231,9.781,latest
+T2 chart,XJTU,15,5,0,0,17,7,8434,2.016,2.229,41.36,latest
+T2 chart,IMS,4,3,6.02,0.006998,6,4,33866,0.1772,1.184,41.47,latest
+Isolation forest,XJTU,15,3,0,0,10,6,8434,1.186,2.146,0.6611,latest
+Isolation forest,IMS,4,3,15.1,0.01784,6,2,33866,0.1772,1.181,0.6772,latest
+Kurtosis,XJTU,15,6,0,0,8,5,8434,0.9485,2.94,0.1803,latest
+Kurtosis,IMS,4,3,15.19,0.01794,24,4,33866,0.7087,3.537,0.173,latest
+Caution,XJTU,15,7,0.01667,0.006211,9,8,8434,1.067,4.944,1.923,latest
+Confirmed alarm,XJTU,15,2,0,0,8,5,8434,0.9485,3.201,1.923,latest
+Caution,IMS,4,0,0,0,0,0,33866,0,0,1.968,latest
+Confirmed alarm,IMS,4,0,0,0,0,0,33866,0,0,1.968,latest

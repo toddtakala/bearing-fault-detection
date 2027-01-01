@@ -1,0 +1,61 @@
+experiment,model,bearings,balanced,lo,hi,seed
+"CWRU to Paderborn, machined",Network,17,0.1874,0.08489,0.2926,0
+"CWRU to Paderborn, machined","Network, scrambled",17,0.3003,0.2292,0.3686,0
+"CWRU to Paderborn, real damage",Network,17,0.189,0.08095,0.2933,0
+"CWRU to Paderborn, real damage","Network, scrambled",17,0.2197,0.1217,0.3164,0
+CWRU: new bearings,Network,30,0.4477,0.3307,0.564,0
+CWRU: new bearings,"Network, scrambled",30,0.2716,0.161,0.3813,0
+"CWRU: new load or speed, same bearings",Network,30,0.9685,0.936,0.9923,0
+"CWRU: new load or speed, same bearings","Network, scrambled",30,0.6785,0.6034,0.7586,0
+CWRU: windows shuffled,Network,30,0.9995,0.9984,1,0
+CWRU: windows shuffled,"Network, scrambled",30,0.6988,0.6226,0.7793,0
+Paderborn to CWRU,Network,23,0.5716,0.4861,0.6488,0
+Paderborn to CWRU,"Network, scrambled",23,0.5435,0.4459,0.6289,0
+Paderborn: machined to real damage,Network,17,0.5801,0.439,0.7145,0
+Paderborn: machined to real damage,"Network, scrambled",17,0.4826,0.3678,0.5916,0
+Paderborn: new bearings,Network,28,0.6083,0.4683,0.739,0
+Paderborn: new bearings,"Network, scrambled",28,0.4336,0.3221,0.5478,0
+"Paderborn: new load or speed, same bearings",Network,28,0.8778,0.8416,0.9148,0
+"Paderborn: new load or speed, same bearings","Network, scrambled",28,0.783,0.7183,0.8443,0
+Paderborn: windows shuffled,Network,28,0.9835,0.9739,0.9915,0
+Paderborn: windows shuffled,"Network, scrambled",28,0.8452,0.7724,0.9144,0
+"CWRU to Paderborn, machined",Network,17,0.2787,0.1757,0.3862,1
+"CWRU to Paderborn, machined","Network, scrambled",17,0.4092,0.2958,0.5147,1
+"CWRU to Paderborn, real damage",Network,17,0.1677,0.06246,0.2752,1
+"CWRU to Paderborn, real damage","Network, scrambled",17,0.181,0.08979,0.2776,1
+CWRU: new bearings,Network,30,0.3951,0.2901,0.4996,1
+CWRU: new bearings,"Network, scrambled",30,0.2485,0.1595,0.3362,1
+"CWRU: new load or speed, same bearings",Network,30,0.9668,0.9344,0.9917,1
+"CWRU: new load or speed, same bearings","Network, scrambled",30,0.7129,0.6339,0.7903,1
+CWRU: windows shuffled,Network,30,1,1,1,1
+CWRU: windows shuffled,"Network, scrambled",30,0.7239,0.6379,0.8124,1
+Paderborn to CWRU,Network,23,0.6357,0.5255,0.7354,1
+Paderborn to CWRU,"Network, scrambled",23,0.6265,0.5161,0.7355,1
+Paderborn: machined to real damage,Network,17,0.5742,0.4376,0.7017,1
+Paderborn: machined to real damage,"Network, scrambled",17,0.4693,0.3658,0.5657,1
+Paderborn: new bearings,Network,28,0.6394,0.5091,0.7599,1
+Paderborn: new bearings,"Network, scrambled",28,0.5081,0.3957,0.619,1
+"Paderborn: new load or speed, same bearings",Network,28,0.873,0.8378,0.9099,1
+"Paderborn: new load or speed, same bearings","Network, scrambled",28,0.794,0.7388,0.8435,1
+Paderborn: windows shuffled,Network,28,0.9844,0.9752,0.9926,1
+Paderborn: windows shuffled,"Network, scrambled",28,0.8893,0.8348,0.9364,1
+"CWRU to Paderborn, machined",Network,17,0.2246,0.1112,0.3496,2
+"CWRU to Paderborn, machined","Network, scrambled",17,0.3621,0.253,0.4781,2
+"CWRU to Paderborn, real damage",Network,17,0.1909,0.08162,0.3028,2
+"CWRU to Paderborn, real damage","Network, scrambled",17,0.2347,0.1651,0.3076,2
+CWRU: new bearings,Network,30,0.3486,0.2637,0.4338,2
+CWRU: new bearings,"Network, scrambled",30,0.1982,0.1322,0.2657,2
+"CWRU: new load or speed, same bearings",Network,30,0.9544,0.921,0.9817,2
+"CWRU: new load or speed, same bearings","Network, scrambled",30,0.6964,0.6304,0.7664,2
+CWRU: windows shuffled,Network,30,0.9992,0.9981,1,2
+CWRU: windows shuffled,"Network, scrambled",30,0.7494,0.67,0.8306,2
+Paderborn to CWRU,Network,23,0.4676,0.3304,0.6035,2
+Paderborn to CWRU,"Network, scrambled",23,0.4488,0.3,0.5906,2
+Paderborn: machined to real damage,Network,17,0.564,0.4254,0.6978,2
+Paderborn: machined to real damage,"Network, scrambled",17,0.4282,0.3098,0.5488,2
+Paderborn: new bearings,Network,28,0.6162,0.477,0.7465,2
+Paderborn: new bearings,"Network, scrambled",28,0.3931,0.2806,0.5145,2
+"Paderborn: new load or speed, same bearings",Network,28,0.8725,0.8361,0.9096,2
+"Paderborn: new load or speed, same bearings","Network, scrambled",28,0.7127,0.6402,0.7829,2
+Paderborn: windows shuffled,Network,28,0.985,0.9761,0.9926,2
+Paderborn: windows shuffled,"Network, scrambled",28,0.7569,0.6671,0.8492,2

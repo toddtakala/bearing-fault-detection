@@ -1,0 +1,21 @@
+experiment,model,mean,lowest,highest,spread,published
+"CWRU to Paderborn, machined",Network,0.2302,0.1874,0.2787,0.09135,0.2302
+"CWRU to Paderborn, machined","Network, scrambled",0.3572,0.3003,0.4092,0.1088,0.3572
+"CWRU to Paderborn, real damage",Network,0.1825,0.1677,0.1909,0.02322,0.1825
+"CWRU to Paderborn, real damage","Network, scrambled",0.2118,0.181,0.2347,0.05365,0.2118
+CWRU: new bearings,Network,0.3972,0.3486,0.4477,0.09916,0.4477
+CWRU: new bearings,"Network, scrambled",0.2394,0.1982,0.2716,0.07338,0.2716
+"CWRU: new load or speed, same bearings",Network,0.9632,0.9544,0.9685,0.01411,0.9685
+"CWRU: new load or speed, same bearings","Network, scrambled",0.696,0.6785,0.7129,0.03437,0.6785
+CWRU: windows shuffled,Network,0.9996,0.9992,1,0.0008087,0.9995
+CWRU: windows shuffled,"Network, scrambled",0.724,0.6988,0.7494,0.05054,0.6988
+Paderborn to CWRU,Network,0.5583,0.4676,0.6357,0.1681,0.5583
+Paderborn to CWRU,"Network, scrambled",0.5396,0.4488,0.6265,0.1777,0.5396
+Paderborn: machined to real damage,Network,0.5727,0.564,0.5801,0.01611,0.5801
+Paderborn: machined to real damage,"Network, scrambled",0.46,0.4282,0.4826,0.05439,0.4826
+Paderborn: new bearings,Network,0.6213,0.6083,0.6394,0.03112,0.6083
+Paderborn: new bearings,"Network, scrambled",0.4449,0.3931,0.5081,0.1149,0.4336
+"Paderborn: new load or speed, same bearings",Network,0.8744,0.8725,0.8778,0.005379,0.8778
+"Paderborn: new load or speed, same bearings","Network, scrambled",0.7632,0.7127,0.794,0.0813,0.783
+Paderborn: windows shuffled,Network,0.9843,0.9835,0.985,0.001515,0.9835
+Paderborn: windows shuffled,"Network, scrambled",0.8305,0.7569,0.8893,0.1323,0.8452

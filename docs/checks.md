@@ -1,7 +1,9 @@
 # Checks and experiments made after the study
 
+> The 90% intervals on this page are the plain bootstrap, which is too narrow for so few bearings. [intervals.md](intervals.md) says by how much, and corrects the main ones.
+
 Code: `scripts/check_measurement.py`, `detect_memory.py`, `uncertainty.py`, `detect_drift.py`, `extract_windows_conditioned.py` and
-`compare_conditioning.py`, and those named in sections 6 to 12. Tests: `tests/test_detect.py`, `tests/test_features.py`.
+`compare_conditioning.py`, and those named in sections 6 to 14. Tests: `tests/test_detect.py`, `tests/test_features.py`.
 Tables in `reports/tables/`: `measurement_chain.csv`, `cwru_folding.csv`, `aliasing_experiment.csv`, `memory_charts*.csv`, `uncertainty.csv`,
 `speed_sensitivity.csv`, `drift_baseline*.csv`, `conditioning.csv`.
 
@@ -10,7 +12,10 @@ first recordings. Three checks ask what the phases left open. Can the sensors an
 with memory beat the median of five? How large is the alarm limit against the uncertainty of what it measures? Two experiments then try to
 improve on the published methods: a baseline that follows drift, and conditioning the signal before the fault is named. Three more ask how far
 the alarm reaches: on a third rig, with less measurement, and with the shaft speed in doubt. The last three follow the third rig up:
-where a limit should come from, low-frequency vibration, temperature, and a limit chosen by cost.
+where a limit should come from, low-frequency vibration, temperature, and a limit chosen by cost. Two more were made
+later: the start of damage judged without overall vibration (section 13), and the network trained three times (section 14).
+A fourth rig and a machine in service, scored by a rule frozen first, have [their own page](fourth-rig.md). So does [an alarm on impacts](impact-alarm.md), tried
+because the alarm on overall vibration missed that machine.
 
 None of them changes the alarm. Neither experiment gave a clear improvement. **The third rig narrows the main claim:** the limits that carried
 to IMS unchanged did not carry to FEMTO (section 6), and a looser limit than the published one is cheaper on all three rigs (sections 9 and 12).
@@ -420,6 +425,82 @@ The limit that all three rigs choose, by what a failure costs:
 **What it means.** The limit should be set from what a failure costs, on as many machines as there are records for. For a failure at ten
 to twenty planned changes that is a rise of about 75% in the median of five. The published 47% is what the pre-set rule did. About 33% is
 what the same data supports for a limit chosen without the scored bearing.
+
+## 13. When did damage begin, judged without overall vibration?
+
+Every false-alarm rate depends on when damage is said to begin, and both rules for that in Phase 2 read log RMS, the same number the
+caution reads. That favors RMS. Three more rules were written down before any result. Code: `scripts/detect_onset.py`. Tables:
+`onset_rules.csv`, `onset_summary.csv`, `onset_cost.csv`.
+
+- **Fault line:** where a flat line fitted to the 2–6 kHz fault line best turns upward.
+- **Kurtosis:** the same, fitted to log kurtosis.
+- **Latest:** the latest of the RMS, fault-line and kurtosis starts, which is the hardest on any detector.
+
+For each rule every limit was learned again, with the scored bearing left out, on the healthy running that rule defines. Cost is the
+Phase 5 replay with a failure at ten planned changes. The start of damage enters it only through the limits.
+
+| Start of damage judged from | RMS (published) | RMS, lasting rise | Fault line | Kurtosis | Latest of three |
+|---|---|---|---|---|---|
+| Start, median share of life | 55% | 65% | 47% | 99% | 99% |
+| Vibration limit learned | ×1.29 | ×1.43 | ×1.30 | ×7.4 | ×6.8 |
+| **XJTU-SY caution:** caught | 14 of 15 | 14 | 14 | 7 | 7 |
+| Median warning, share of life | 46% | 35% | 29% | 0.6% | 0.6% |
+| False alarms per 1,000 | 2.35 | 1.89 | 1.47 | 1.11 | 1.07 |
+| Healthy time in alarm | 3.6% | 6.5% | 2.7% | 2.2% | 4.9% |
+| Cost (90% interval) | 46% (20–109) | 44% (19–100) | 45% (20–105) | 60% (41–79) | 49% (30–68) |
+| **XJTU-SY alarm:** caught | 13 of 15 | 11 | 12 | 1 | 2 |
+| False alarms per 1,000 | 0.94 | 1.31 | 0.55 | 0.62 | 0.95 |
+| Cost | 47% (24–77) | 54% (29–83) | 62% (32–122) | 83% (66–95) | 72% (55–89) |
+| **IMS caution:** caught | 4 of 4 | 4 | 4 | 0 | 0 |
+| False alarms per 1,000 | 0.20 | 0 | 0.28 | 0 | 0 |
+| Cost | 40% (23–102) | 29% (17–62) | 40% (23–102) | 100% | 100% |
+| **IMS alarm:** caught | 4 of 4 | 4 | 4 | 0 | 0 |
+
+The intervals here are recomputed with 5,000 resamples, so they differ by a point from those in [decision.md](decision.md).
+
+- **The caution's result does not rest on RMS judging itself.** With the start of damage read from the fault line, which never looks
+  at RMS, the caution catches the same 14 of 15 and 4 of 4, the limit learned is the same to a point (×1.30), and the cost is 45%
+  against 46%. False alarms fall from 2.35 to 1.47 per 1,000. The fault line puts the start a little earlier on most bearings, so some
+  alarms that were false become early.
+- **The warning is shorter by that measure:** a median of 29% of life against 46%, and 1.4 hours against 1.6. Two bearings move a long
+  way. On 3_5 the fault line turns at 90% of life where RMS turns at 9%, and on 1_4, the cage failure, at 10% where RMS turns at 99%.
+- **The confirmed alarm is less sure than Phase 5 made it look.** With the fault-line start it catches 12 of 15, and its cost is 62%
+  with an interval that passes 100% (32–122), against 47% (24–77). Its limit on the fault line moves from 5.3 to 6.2 dB, because more of
+  the fault line's own rise now counts as healthy. The advice in [decision.md](decision.md) to prefer the confirmed alarm rests on
+  the RMS start.
+- **Kurtosis does not find a start of damage.** It turns in the last 1% of life on 9 of the 15 XJTU-SY bearings, so nearly all of the
+  damage counts as healthy running. The limit learned from that is a sevenfold rise, and the alarm then catches 7 of 15 on XJTU-SY and
+  none on IMS. That is what any alarm does when its limit is learned from damaged running. It agrees with Phase 2, where kurtosis
+  alone missed 5 of 15, and it was one of the rules set in advance, so it is reported as it came out.
+
+**Conclusion.** The published caution stands with a start of damage that does not use RMS. The confirmed alarm's advantage does not. No rule can stand in for a record of when damage really began, which none of these datasets has.
+
+## 14. The network, trained three times
+
+Phase 3 trained the network once for most splits. Here every split was trained three times, with seeds 0, 1 and 2 fixed in advance,
+and each seed scored by itself. Seed 0 repeats the published runs and gives the published numbers. Code: `scripts/network_seeds.py`.
+Tables: `network_seeds.csv`, `network_seeds_summary.csv`.
+
+| Balanced accuracy | Published (seed 0) | Three runs: lowest to highest | Rule, strongest band |
+|---|---|---|---|
+| CWRU, shuffled windows | 100% | 100% | 61% |
+| CWRU, new load, same bearings | 97% | 95–97% | 60% |
+| CWRU, new bearings | 45% | **35–45%** | 61% |
+| Paderborn, shuffled windows | 98% | 98% | 81% |
+| Paderborn, new setting, same bearings | 88% | 87–88% | 81% |
+| Paderborn, new bearings | 61% | 61–64% | 80% |
+| Paderborn, machined to real damage | 58% | 56–58% | 77% |
+| Trained on CWRU, Paderborn real damage | 18% | 17–19% | 60% |
+| Trained on Paderborn, tested on CWRU | 56% | 47–64% | 74% |
+
+The cross-rig rows were already averages of three runs in Phase 3, so their published figure is the mean.
+
+- **No conclusion changes.** On bearings it has not seen, and across rigs, the network stays below the rule in every run.
+- **Where the network has met the bearing, the runs agree** to within a point or two.
+- **On new CWRU bearings the published 45% was the best of three.** The mean is 40%. With 30 bearings and four classes, one run moves
+  by ten points.
+- **Across rigs one run means little:** from Paderborn to CWRU the three runs span 17 points.
+
 
 ## Limits of these checks
 

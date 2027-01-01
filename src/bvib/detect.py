@@ -11,7 +11,7 @@ import pandas as pd
 
 from bvib import io
 
-N0 = {"XJTU": 10, "IMS": 144, "FEMTO": 10}
+N0 = {"XJTU": 10, "IMS": 144, "FEMTO": 10, "FERRARA": 10}
 SMOOTH = 5
 TARGET = 1 / 1000  # false alarms per healthy recording allowed on the training bearings
 INDICATORS = ["log_rms", "log_kurt", "log_crest", "f_line", "b_line"]
