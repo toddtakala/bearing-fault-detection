@@ -15,6 +15,7 @@ from a machine in service, scored on bearings and rigs held out from training.
 | Does it carry to a third rig? | **Not cleanly.** On FEMTO, added afterwards, the same limits gave 3.4 false alarms per 1,000 and acting on them cost as much as running to failure. Damage there ran its course in a median of 9 minutes | [Later checks](docs/checks.md) |
 | Does a limit chosen by cost hold on new data? | **On a fourth rig, yes; on a machine in service, no.** The rule was frozen first. On six Ferrara tests a 75% limit caught 6 of 6 with no false alarms and cost 10% of running to failure, against 37% for the 29% limit. On one wind turbine bearing the alarm never sounded | [Fourth rig](docs/fourth-rig.md) |
 | Would an alarm on impacts have caught the turbine? | **Yes, 15 recordings before the last, at a price.** The limit came from the test rigs and was frozen first, though the fault was already published. On the rigs, adding it to overall vibration costs 14 points more on average, and 10% of healthy records pass the same test. | [impact-alarm.md](docs/impact-alarm.md) |
+| Do the alarms hold on machines in service? | **Not known yet.** The rules and pass marks for six wind turbines and a pulp mill were set before any of their data was downloaded. | [in-service.md](docs/in-service.md) |
 | How much warning does it give? | Median 1.6 hours in accelerated tests. 13 of 15 bearings gave at least 15 minutes, and only 5 gave two hours | [Alarms](docs/detection.md) |
 | How often is it wrong? | 2.35 false alarms per 1,000 healthy recordings, or 0.94 if the fault line must agree, which misses one more failure | [Alarms](docs/detection.md) |
 | Can it name the damaged part? | A classifier that scores 97% on shuffled windows scores 44% on new bearings, where guessing gets 33%. A simple fault-line rule holds at about 80% | [Diagnosis](docs/diagnosis.md) |
@@ -26,6 +27,7 @@ These are test rigs with accelerated wear, and 19 failures is a small number (36
 
 **Two rules were frozen before they were scored,** the limit chosen by cost and the alarm on impacts. They were committed to a private working repository first,
 and this public copy was updated afterwards. So its history can't prove the order.
+The rules for [machines in service](docs/in-service.md) were published here before that data was downloaded.
 
 ## Where to start
 
