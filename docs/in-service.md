@@ -123,3 +123,39 @@ Again written before any vibration level was computed, from dates, shaft speeds,
 - **Case 11's normal data comes first,** a year before its fault, and not after a repair. It is scored the same way, still with no prediction.
 - **"After the repair" isn't always right after.** It starts within 15 days in seven of the ten cases, but 2 months later in case 3, 4 months in case 7 and 9 months in case 5.
 - **How much can be scored,** worked out from dates and speeds alone: all 10 bearing faults for overall vibration and 7 for impacts. To pass, an alarm has to catch at least 6 of 10, or 4 of 7.
+
+## Results (January 1, 2027)
+
+Scored once, after the two notes above were published. **One prediction of four held.** A separate script, working from the raw files, gave the same catches and the same passes.
+
+| | Catches the fault | Quiet when healthy | Prediction |
+|---|---|---|---|
+| Turbines, overall vibration ×1.75 | No: on for 0% of the last 30 days | Yes: 0% | Failed |
+| Turbines, impacts ×1.3 | No: on for 0% of the last 30 days | Yes: 0% | Failed |
+| Mill, overall vibration ×1.75 | Yes: 6 of 10 (90% limits 30% to 85%) | Yes: 1.4% | **Held** |
+| Mill, impacts ×1.3 | No: 1 of 7 (1% to 52%) | Yes: 0% | Failed |
+
+![Overall vibration on the wind turbines and at the pulp mill against the limit](../reports/figures/25_in_service.png)
+
+**The turbines.** Compared at the same speed, neither alarm gave a false alarm worth the name in about 3.5 years on each of five healthy turbines. Neither saw the fault. In the 30 days before the report, overall
+vibration was within 5% of its baseline, and it never rose more than 11%. Impacts never rose more than 25%. The planet bearing wasn't seen either.
+
+**The mill.** Overall vibration was on at the repair in cases 2, 3, 5, 7, 8 and 9, and had been for 85, 40, 113, 5, 2 and 75 days. Three things weaken that pass:
+
+- It passes by one case. Six is the fewest that could.
+- In cases 2 and 5 the alarm was on from the first recording it could judge. In case 5 the authors label those recordings normal until 9 days before the repair, and the healthy data comes from 9 months later. So that alarm may not be about the
+  bearing. Counted as a miss, it leaves 5 of 10, and the prediction fails.
+- In five of the seven bearing cases with a second bearing, the alarm was also on for that one, which had no reported fault. It points to a machine, not to a bearing.
+
+It missed cases 1, 4, 6 and 10. Case 10's vibration was lower before the repair than after it. Impacts caught only case 4, which overall vibration missed. On the misaligned shaft of case 11, impacts sounded throughout and overall vibration didn't.
+
+**Reported beside them, with no prediction:**
+
+- **The lower limit, ×1.29,** caught 8 of 10 at the mill and was on for 8% of healthy time, nearly all of it in cases 3 and 9. On the turbines it caught nothing.
+- **The study's rule unchanged** was expected to fail on the turbines. For overall vibration it did: on for 20% of healthy time, and never for the fault. For impacts it didn't. They were on for
+  51% of the last 30 days and 7% of healthy time, which would have met both marks. But that healthy time is nearly all on turbine 4, where they were on for 35% of it. It had no prediction, so it counts as an idea to test on other machines and not as a pass.
+
+**What this says about the study.** An alarm on overall vibration can work on machines in service, but on these it missed four mill faults of ten and both faults on the turbine. Together with the first turbine, that is none of three
+faults on wind turbines. The alarm on impacts, which did catch the first turbine, did not repeat it. Matching speeds removed the false alarms, and the cost is that it scores only recordings at 1,000 rpm or more.
+
+Tables: `reports/tables/service_turbines.csv`, `service_mill.csv`, `service_mill_other.csv`, and `service_levels.csv` for the figure. After the notes were published, the reading code had one fix, for times written without fractions of a second.

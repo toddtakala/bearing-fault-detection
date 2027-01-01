@@ -15,7 +15,7 @@ from a machine in service, scored on bearings and rigs held out from training.
 | Does it carry to a third rig? | **Not cleanly.** On FEMTO, added afterwards, the same limits gave 3.4 false alarms per 1,000 and acting on them cost as much as running to failure. Damage there ran its course in a median of 9 minutes | [Later checks](docs/checks.md) |
 | Does a limit chosen by cost hold on new data? | **On a fourth rig, yes; on a machine in service, no.** The rule was frozen first. On six Ferrara tests a 75% limit caught 6 of 6 with no false alarms and cost 10% of running to failure, against 37% for the 29% limit. On one wind turbine bearing the alarm never sounded | [Fourth rig](docs/fourth-rig.md) |
 | Would an alarm on impacts have caught the turbine? | **Yes, 15 recordings before the last, at a price.** The limit came from the test rigs and was frozen first, though the fault was already published. On the rigs, adding it to overall vibration costs 14 points more on average, and 10% of healthy records pass the same test. | [impact-alarm.md](docs/impact-alarm.md) |
-| Do the alarms hold on machines in service? | **Not known yet.** The rules and pass marks for six wind turbines and a pulp mill were set before any of their data was downloaded. | [in-service.md](docs/in-service.md) |
+| Do the alarms hold on machines in service? | **Mostly not.** Of four predictions published before the data was downloaded, one held. Overall vibration caught 6 of 10 bearing faults at a pulp mill. Neither alarm saw the fault on a wind turbine. Both were quiet on healthy machines, once recordings were compared at the same speed | [in-service.md](docs/in-service.md) |
 | How much warning does it give? | Median 1.6 hours in accelerated tests. 13 of 15 bearings gave at least 15 minutes, and only 5 gave two hours | [Alarms](docs/detection.md) |
 | How often is it wrong? | 2.35 false alarms per 1,000 healthy recordings, or 0.94 if the fault line must agree, which misses one more failure | [Alarms](docs/detection.md) |
 | Can it name the damaged part? | A classifier that scores 97% on shuffled windows scores 44% on new bearings, where guessing gets 33%. A simple fault-line rule holds at about 80% | [Diagnosis](docs/diagnosis.md) |
@@ -95,6 +95,7 @@ python scripts/decide.py; python scripts/finish_decision.py; python scripts/phas
 python scripts/detect_onset.py; python scripts/network_seeds.py          # the second takes about an hour on 22 cores
 python scripts/extract_ferrara.py; python scripts/detect_ferrara.py; python scripts/detect_windturbine.py; python scripts/fourth_rig_figure.py   # docs/fourth-rig.md says where the data comes from
 python scripts/extract_impacts.py xjtu ims femto ferrara windturbine; python scripts/detect_impacts.py; python scripts/detect_windturbine_impacts.py; python scripts/check_impacts.py; python scripts/impact_figure.py   # docs/impact-alarm.md
+python scripts/extract_service.py turbines; python scripts/extract_service.py mill; python scripts/score_service.py turbines; python scripts/score_service.py mill; python scripts/service_levels.py; python scripts/in_service_figure.py   # docs/in-service.md
 python scripts/check_intervals.py; python scripts/paper_intervals.py      # docs/intervals.md
 python scripts/export_machines.py; python scripts/check_stream.py; python scripts/gate.py
 python scripts/check_container.py; python scripts/check_first_start.py   # these need Docker and edge/make_secrets.sh (docs/edge.md)
@@ -115,6 +116,8 @@ gate's indicator file are results computed from them.
 - **Ferrara** (Arpa and others, *Data in Brief* 55, 2024) is licensed CC BY 4.0.
 - **The wind turbine record** (Bechhoefer and others, PHM Society conference, 2013) is licensed CC BY-NC-SA 4.0. `windturbine.csv`, `windturbine_impacts.csv` and the
   figures drawn from them carry the same terms, not the MIT License.
+- **The six wind turbines** (Martin del Campo Barraza and others, Luleå University of Technology) are open access, but I found no reuse license. Only results computed from them are here.
+- **The pulp mill data** (Lundström and O'Nils, *Data* 8, 2023) is licensed CC BY 4.0.
 - **IMS** comes from NASA's data repository, and **CWRU** from the Case Western Reserve University Bearing Data Center.
 
 This is an independent study and isn't affiliated with any of them. [docs/data.md](docs/data.md) has each source and its terms.

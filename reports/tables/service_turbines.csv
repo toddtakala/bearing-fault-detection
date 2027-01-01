@@ -1,0 +1,49 @@
+turbine,stretch,part,comparison,alarm,limit,recordings,not_scored,share_on,on_in_last_30_days,healthy_30_day_stretches_that_pass
+1,healthy,healthy,like with like,rms,1.75,1049,0.1935,0,,0
+1,healthy,healthy,like with like,impact,1.3,1049,0.1935,0.001192,,0
+1,healthy,healthy,like with like,rms,1.29,1049,0.1935,0,,0
+1,healthy,healthy,as on the rigs,rms,1.75,2972,0,0.3255,,0.1116
+1,healthy,healthy,as on the rigs,impact,1.3,2972,0,0.002695,,0
+1,healthy,healthy,as on the rigs,rms,1.29,2972,0,0.4127,,0.2473
+2,healthy,healthy,like with like,rms,1.75,942,0.2208,0,,0
+2,healthy,healthy,like with like,impact,1.3,942,0.2208,0,,0
+2,healthy,healthy,like with like,rms,1.29,942,0.2208,0,,0
+2,healthy,healthy,as on the rigs,rms,1.75,2805,0,0.5469,,0.6431
+2,healthy,healthy,as on the rigs,impact,1.3,2805,0,0,,0
+2,healthy,healthy,as on the rigs,rms,1.29,2805,0,0.7183,,0.9148
+3,healthy,healthy,like with like,rms,1.75,648,0.4059,0,,0
+3,healthy,healthy,like with like,impact,1.3,648,0.4059,0,,0
+3,healthy,healthy,like with like,rms,1.29,648,0.4059,0,,0
+3,healthy,healthy,as on the rigs,rms,1.75,2660,0,0.02598,,0
+3,healthy,healthy,as on the rigs,impact,1.3,2660,0,0.000753,,0
+3,healthy,healthy,as on the rigs,rms,1.29,2660,0,0.03389,,0
+4,healthy,healthy,like with like,rms,1.75,653,0.3262,0,,0
+4,healthy,healthy,like with like,impact,1.3,653,0.3262,0,,0
+4,healthy,healthy,like with like,rms,1.29,653,0.3262,0.002398,,0
+4,healthy,healthy,as on the rigs,rms,1.75,2657,0,0.02375,,0
+4,healthy,healthy,as on the rigs,impact,1.3,2657,0,0.3532,,0.184
+4,healthy,healthy,as on the rigs,rms,1.29,2657,0,0.03053,,0
+6,healthy,healthy,like with like,rms,1.75,1041,0.293,0,,0
+6,healthy,healthy,like with like,impact,1.3,1041,0.293,0,,0
+6,healthy,healthy,like with like,rms,1.29,1041,0.293,0,,0
+6,healthy,healthy,as on the rigs,rms,1.75,2943,0,0.05784,,0
+6,healthy,healthy,as on the rigs,impact,1.3,2943,0,0.001021,,0
+6,healthy,healthy,as on the rigs,rms,1.29,2943,0,0.1024,,0
+5,first bearing,fault,like with like,rms,1.75,276,0.2862,0,0,
+5,first bearing,fault,like with like,impact,1.3,276,0.2862,0,0,
+5,first bearing,fault,like with like,rms,1.29,276,0.2862,0,0,
+5,first bearing,fault,as on the rigs,rms,1.75,1109,0,0,0,
+5,first bearing,fault,as on the rigs,impact,1.3,1109,0,0.2498,0.5135,
+5,first bearing,fault,as on the rigs,rms,1.29,1109,0,0,0,
+5,planet bearing,reported,like with like,rms,1.75,90,0.4333,0,0,
+5,planet bearing,reported,like with like,impact,1.3,90,0.4333,0,0,
+5,planet bearing,reported,like with like,rms,1.29,90,0.4333,0,0,
+5,planet bearing,reported,as on the rigs,rms,1.75,486,0,0.2448,0.3091,
+5,planet bearing,reported,as on the rigs,impact,1.3,486,0,0.02697,0,
+5,planet bearing,reported,as on the rigs,rms,1.29,486,0,0.444,0.5273,
+5,new gearbox,reported,like with like,rms,1.75,304,0.4572,0,,
+5,new gearbox,reported,like with like,impact,1.3,304,0.4572,0,,
+5,new gearbox,reported,like with like,rms,1.29,304,0.4572,0,,
+5,new gearbox,reported,as on the rigs,rms,1.75,1192,0,0.04545,,
+5,new gearbox,reported,as on the rigs,impact,1.3,1192,0,0,,
+5,new gearbox,reported,as on the rigs,rms,1.29,1192,0,0.06818,,

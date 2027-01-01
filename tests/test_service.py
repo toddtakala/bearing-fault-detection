@@ -119,7 +119,7 @@ def test_mill_reader_takes_the_changed_bearing_and_the_lowest_rate(tmp_path, mon
         for i, fs in enumerate(rates):
             raw[0, i] = 2 * rng.standard_normal((1, 4 * fs))
         n = len(rates)
-        return {"rawData": raw, "samplingRate": np.array([rates], float), "RPM": np.full((1, n), 1000.0), "time": np.array([f"2022-01-{i + 1:02d}T00:00:00" for i in range(n)]), "label": np.array([label])}
+        return {"rawData": raw, "samplingRate": np.array([rates], float), "RPM": np.full((1, n), 1000.0), "time": np.array([f"2022-01-{i + 1:02d}T00:00:00" + ".083" * (i == 0) for i in range(n)]), "label": np.array([label])}
 
     (tmp_path / "sca/9").mkdir(parents=True)
     savemat(tmp_path / "sca/9/test.mat", {"faultOrigin": "FS", "DS": side([5120, 5120, 5120], [0, 0, 0]), "FS": side([5120, 2560, 5120], [3, 3, -1])})

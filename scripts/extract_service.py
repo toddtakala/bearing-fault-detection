@@ -49,7 +49,7 @@ def _mill_case(case):
         for after, b in parts:
             raw, fs, rpm = b["rawData"], b["samplingRate"].ravel(), b["RPM"].ravel().astype(float)
             signals = [np.ravel(x) for x in (raw.ravel() if raw.dtype == object else raw)]
-            time = pd.to_datetime([str(v).strip() for v in b["time"].ravel()])
+            time = pd.to_datetime([str(v).strip() for v in b["time"].ravel()], format="ISO8601")
             for i in np.flatnonzero((b["label"].ravel() != -1) & np.isfinite(rpm) & (rpm > 0)):
                 out.append((case, place == changed, after, time[i], rpm[i], *S.levels(signals[i], fs[i], lowest)))
     return out

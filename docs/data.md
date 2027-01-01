@@ -13,6 +13,8 @@ Audited December 24, 2026. Numbers come from `scripts/audit_*.py`; the fixes liv
 | FEMTO (PRONOSTIA), added after the study | 17 run-to-failure tests, 24,889 files, one every 10 s | 25.6 kHz, 0.1 s per file | 1,800 / 1,650 / 1,500 rpm at 4,000 / 4,200 / 5,000 N | 13 balls of 3.5 mm on a 25.6 mm pitch circle | None stated; citation requested |
 | Ferrara, added for the frozen test | 6 run-to-failure tests, 12,187 files, one every 5 minutes (the first 453 of E4 hourly) | 25.6 kHz, 5 s per file | 2,400 rpm at 3 to 5 kN | SKF 1205 ETN9, self-aligning, two rows of 12 balls | CC BY 4.0 |
 | Wind turbine, added for the frozen test | 1 bearing on a 2 MW turbine in service, 50 daily files | 97,656 Hz, 6 s per file | not used | not given | CC BY-NC-SA 4.0 |
+| Six wind turbines, Luleå, added for the in-service test | 17,253 recordings over 3.5 to 4.2 years, about one every 12 hours | 12.8 kHz, 1.28 s per file | 700 to 1,220 rpm | not given | Open access; no reuse license found |
+| Pulp mill, SCA, added for the in-service test | 11 cases, 10 with a bearing fault, each before and after a repair | 512 Hz to 12.8 kHz, 1.3 to 26 s per file | 11 to 2,799 rpm | given for each case | CC BY 4.0 |
 
 Nothing raw is committed or republished.
 
@@ -35,6 +37,10 @@ is on Mendeley Data in two parts (DOI 10.17632/htk59pp5wx and 10.17632/zz8hpyx93
 Brief* 55 (2024) 110620. Mendeley Data refuses scripted downloads, so the six archives were fetched in a browser and checked against its
 SHA-256 values. The wind turbine record is at github.com/mathworks/WindTurbineHighSpeedBearingPrognosis-Data; cite Bechhoefer, Van Hecke
 and He, PHM Society conference, 2013. Its terms are non-commercial and share-alike, so `reports/tables/windturbine.csv` carries them too.
+
+**In-service sources.** Both were downloaded only after the rules in [in-service.md](in-service.md) were published. The turbine data is by Martin del Campo Barraza, Sandin and Strömbergsson,
+doi:10.5878/bcmv-wq08 (files `DATASET02.csv` to `DATASET07.csv`, turbines 1 to 6). The mill data is by Lundström and O'Nils, doi:10.17632/tdn96mkkpt, version 2, which has to be downloaded in a browser. All 28 files matched their
+published SHA-256 values. They go in `data/raw/lulea` and `data/raw/sca/<case>`.
 
 **Paderborn source.** The university's server is offline to the public until about January 4, 2027. The files come from a
 Zenodo copy (record 15845309), checked against Zenodo's checksums. It lacks **KA08** (drilled outer race). Zenodo labels
