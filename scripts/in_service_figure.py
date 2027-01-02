@@ -3,7 +3,7 @@
 import pandas as pd
 from matplotlib.ticker import NullLocator
 
-from phase0_figures import BLUE, GRID, INK, MUTED, OUT, plt
+from phase0_figures import BLUE, GRID, INK, MUTED, OUT, SURFACE, plt
 
 d = pd.read_csv("reports/tables/service_levels.csv")
 d = d[d.alarm == "rms"]
@@ -28,7 +28,7 @@ for y, c in enumerate(order):
     g = m[m.machine == c]
     end, top = g[g.stretch == "before repair"].times_baseline.iloc[-1], g[g.stretch == "healthy"].times_baseline.max()
     b.plot([top, end], [y, y], color=GRID, lw=2, zorder=1)
-    b.plot(top, y, marker="o", ms=7, mfc="white", mec=MUTED, mew=1.5, lw=0, zorder=2, label="highest when healthy" if y == 0 else None)
+    b.plot(top, y, marker="o", ms=7, mfc=SURFACE, mec=MUTED, mew=1.5, lw=0, zorder=2, label="highest when healthy" if y == 0 else None)
     b.plot(end, y, marker="o", ms=8, color=BLUE, lw=0, zorder=3, label="at the repair" if y == 0 else None)
 b.set_yticks(range(10), [f"case {c}" for c in order])
 b.invert_yaxis()
