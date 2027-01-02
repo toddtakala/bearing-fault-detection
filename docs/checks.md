@@ -137,7 +137,7 @@ How big is the limit against the error in what it is compared with? Three parts 
 
 Bearings with enough healthy running: 10 at XJTU-SY and 12 at IMS, of which 8 and 12 ran long enough to measure drift.
 
-- **The measurement is not what limits the alarm.** A median of five repeats to about 1%. The limit sits 22 to 36 random standard deviations out.
+- **The measurement is not what limits the alarm.** A median of five scatters by about 1.2%, which holds real minute-to-minute change as well as instrument noise. The limit sits 22 to 36 random standard deviations out.
 - **Drift is.** A typical healthy XJTU-SY bearing wandered 19% from its baseline, which is most of the way to a 29% limit. The rule that keeps false
   alarms to 1 in 1,000 had to put the limit there.
 - **With drift taken out of the healthy data, the same rule sets the limit at ×1.10** and 2.5 dB, about a third and a half of what it is. That

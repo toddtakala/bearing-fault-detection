@@ -5,7 +5,7 @@ import pandas as pd
 from phase0_figures import BLUE, DARK, GRID, MUTED, ORANGE, OUT, SURFACE, plt
 
 AQUA = "#00a888" if DARK else "#00b894"
-SHOW = [("RMS", BLUE, "o", "RMS"), ("Defect line, 2-6 kHz", ORANGE, "s", "Defect line"), ("T2 chart", AQUA, "D", "T² chart")]
+SHOW = [("RMS", BLUE, "o", "RMS"), ("Defect line, 2-6 kHz", ORANGE, "s", "Fault line"), ("T2 chart", AQUA, "D", "T² chart")]
 a = pd.read_csv("reports/tables/alarms.csv")
 a = a[a.fault.notna()]
 fig, axes = plt.subplots(2, 1, figsize=(8.5, 7.6), sharex=True, height_ratios=[15, 4.6])

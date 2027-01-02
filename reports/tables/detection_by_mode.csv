@@ -1,0 +1,19 @@
+alarm,mode,failures,caught,in_time
+impacts x1.3,ball,1,1,1
+impacts x1.3,cage,2,1,1
+impacts x1.3,inner,4,4,4
+impacts x1.3,more than one part,2,1,0
+impacts x1.3,outer,16,15,15
+overall x1.29,ball,1,1,1
+overall x1.29,cage,2,1,1
+overall x1.29,inner,4,4,4
+overall x1.29,more than one part,2,2,1
+overall x1.29,outer,16,16,15
+overall x1.75,ball,1,1,1
+overall x1.75,cage,2,1,1
+overall x1.75,inner,4,4,4
+overall x1.75,more than one part,2,2,1
+overall x1.75,outer,16,16,15
+impacts x1.3,all,25,22,21
+overall x1.29,all,25,24,22
+overall x1.75,all,25,24,22

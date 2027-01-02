@@ -1,0 +1,6 @@
+rig,counted,failures,shape
+XJTU,every failure,15,1.654
+XJTU,cage failures as suspensions,13,1.465
+XJTU,outer race only,8,1.343
+FEMTO,every failure,17,2.087
+FEMTO,runs that never reached 20 g as suspensions,13,2.327

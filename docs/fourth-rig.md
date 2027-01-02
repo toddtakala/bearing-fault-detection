@@ -96,7 +96,8 @@ Code: `scripts/extract_ferrara.py`, `detect_ferrara.py`, `fourth_rig_figure.py`.
 `ferrara_sweep.csv`. The six archives matched Mendeley Data's SHA-256 values. They hold 12,187 recordings, numbered without gaps, each
 128,000 samples at 25.6 kHz. Lives ran from 42 to 470 hours.
 
-**Both predictions held.**
+**Both predictions held, and neither was demanding.** At a failure cost of ten, an alarm at a random moment of each life would also have cost less than running to failure, in 99.98% of draws and typically 20%.
+A looser limit can cost more than a tighter one only by preventing fewer failures. What the test adds is no missed failure in six, no false alarm, and half the cost of a random alarm.
 
 | Caution, six tests | Rise of 75% (under test) | Rise of 29% (set in advance) |
 |---|---|---|
@@ -113,7 +114,7 @@ Code: `scripts/extract_ferrara.py`, `detect_ferrara.py`, `fourth_rig_figure.py`.
 
 ![Vibration against each bearing's own baseline, on the Ferrara tests and the wind turbine](../reports/figures/23_fourth_rig.png)
 
-- **Why 10%.** Every failure became a planned change, which costs a tenth of a failure, and each bearing gave up about 4% of its life.
+- **Why 10%.** Every failure became a planned change, which costs a tenth of a failure, and the median bearing gave up about 4% of its life. One, E6, gave up 31%.
   That is close to the least this replay can cost.
 - **Why ×1.29 did badly.** Healthy vibration on this rig rose slowly to 1.1 to 1.6 times the baseline before any damage, as it did on
   XJTU-SY. The 29% limit sat inside that drift on four of the six bearings.

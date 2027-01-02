@@ -35,16 +35,16 @@ def main():
         w = I.weights(len(v), 20000)
         add(where, what, np.exp(I.log_cost(v)[0]) / price, *(np.array(I.cost_interval(v, how, w, price=price)) / price for how in ("percentile", "misses")))
 
-    # Table 3: four rules for when damage began
+    # Table S1: four rules for when damage began
     recs = D.load_records()
     xj, ims = [r for r in recs if r.rig == "XJTU"], [r for r in recs if r.rig == "IMS"]
     table = {(r.rig, r.name): O.starts(r) for r in recs if r.fault}
     for rule in O.RULES:
         O.apply(recs, table, rule)
         for level, v in O.both_levels(xj, ims)[1].items():
-            cost("Table 3", f"XJTU-SY {level}, start from {rule}", lives([b for g, b in v if g == "XJTU"]))
+            cost("Table S1", f"XJTU-SY {level}, start from {rule}", lives([b for g, b in v if g == "XJTU"]))
 
-    # Table 4: warning times
+    # Table S2: warning times
     x = pd.read_csv(TABLES + "alarms.csv").query("detector == 'RMS' and rig == 'XJTU'")
     missed = (x.recordings_left.fillna(0) < 2).to_numpy()
     old = pd.read_csv(TABLES + "warning_distribution.csv").set_index(["measure", "what"])
@@ -52,42 +52,42 @@ def main():
         v = np.where(missed, 0, v)
         for q in (0.1, 0.25, 0.5, 0.75, 0.9):
             o = old.loc[(name, f"P{int(100 * q)}")]
-            add("Table 4", f"{name} P{int(100 * q)}", np.quantile(v, q), (o.lo, o.hi), I.percentile_interval(v, q, ceiling=top))
+            add("Table S2", f"{name} P{int(100 * q)}", np.quantile(v, q), (o.lo, o.hi), I.percentile_interval(v, q, ceiling=top))
 
-    # Table 5 and 7: FEMTO and Ferrara
+    # Table 4 and Table 6: FEMTO and Ferrara
     f = pd.read_csv(TABLES + "femto_alarms.csv").query("level == 'caution'")
     for k, g in f.groupby("detector", sort=False):
-        cost("Table 5", k, np.stack([g.changes + 10 * g.failures, g.hours_run, np.ones(len(g)), g.life_h], -1))
+        cost("Table 4", k, np.stack([g.changes + 10 * g.failures, g.hours_run, np.ones(len(g)), g.life_h], -1))
     f = pd.read_csv(TABLES + "ferrara_alarms.csv").query("start == 'rms'")
     for (k, level), g in f.groupby(["detector", "level"], sort=False):
-        cost("Table 7", f"{level}, {k}", np.stack([g.changes + 10 * g.failures, g.hours_run, np.ones(len(g)), g.life_h], -1))
+        cost("Table 6", f"{level}, {k}", np.stack([g.changes + 10 * g.failures, g.hours_run, np.ones(len(g)), g.life_h], -1))
 
-    # Table 6: acting on the two alarms
+    # Table 5: acting on the two alarms
     v = P.alarms(0.001)
     for level, b in v.items():
         for price in (2, 3, 5, 10, 20, 50):
-            cost("Table 6", f"XJTU-SY {level}, a failure costs {price}", lives([y for g, y in b if g == "XJTU"], price), price)
+            cost("Table 5", f"XJTU-SY {level}, a failure costs {price}", lives([y for g, y in b if g == "XJTU"], price), price)
     b = np.array([y.hours[-1] for g, y in v["RMS alarm"] if g == "XJTU"])
     pick = np.random.default_rng(0).integers(0, 15, (4000, 15))
-    add("Section 4.4", "Weibull shape of life, all loads on one line", I.weibull_shape(b), np.quantile(I.weibull_shape(b[pick]), [0.05, 0.95]), I.shape_interval(b))
+    add("Section S8", "Weibull shape of life, all loads on one line", I.weibull_shape(b), np.quantile(I.weibull_shape(b[pick]), [0.05, 0.95]), I.shape_interval(b))
 
-    # Table 10: balanced accuracy. The network has one run for each split; repeats are averaged as in diagnose_faults.summary
+    # Table S3: balanced accuracy. The network has one run for each split; repeats are averaged as in diagnose_faults.summary
     d = pd.concat([pd.read_csv(TABLES + n) for n in ("diagnosis_by_bearing.csv", "network_by_bearing.csv")])
     was = pd.concat([pd.read_csv(TABLES + n) for n in ("diagnosis.csv", "network.csv")]).drop_duplicates(["experiment", "model"]).set_index(["experiment", "model"])
     for (e, m), g in d.groupby(["experiment", "model"], sort=False):
         cls = [c.to_numpy() for _, c in g.groupby(["fault", "bearing"]).right.mean().groupby("fault")]
         if (e, m) in was.index and min(map(len, cls)) > 1:
             o = was.loc[(e, m)]
-            add("Table 10", f"{e} | {m}", np.mean([c.mean() for c in cls]), (o.lo, o.hi), I.balanced_interval(cls))
+            add("Table S3", f"{e} | {m}", np.mean([c.mean() for c in cls]), (o.lo, o.hi), I.balanced_interval(cls))
     h = pd.read_csv(TABLES + "healthy_reference_by_bearing.csv").groupby(["experiment", "model", "fault", "bearing"]).right.mean().unstack(0)
     e = (h["real|with"] - h["real|without"]).loc["Rule, strongest band"].dropna()
     cls = [c.to_numpy() for _, c in e.groupby("fault")]
-    add("Section 4.8", "gain from a healthy reference, real damage", np.mean([c.mean() for c in cls]), I.balanced_interval(cls, "percentile"), I.balanced_interval(cls, "t", bounds=(-1, 1)))
+    add("Section S10", "gain from a healthy reference, real damage", np.mean([c.mean() for c in cls]), I.balanced_interval(cls, "percentile"), I.balanced_interval(cls, "t", bounds=(-1, 1)))
 
     t = pd.DataFrame(rows)
     t.to_csv(TABLES + "paper_intervals.csv", index=False, float_format="%.4g")
     pd.set_option("display.width", 250, "display.max_rows", 500, "display.max_colwidth", 90)
-    print(t[(t["where"] != "Table 10") | t.what.str.contains("Paderborn")].round(3).to_string(index=False))
+    print(t[(t["where"] != "Table S3") | t.what.str.contains("Paderborn")].round(3).to_string(index=False))
 
     # Differences between two alarms: no method holds, so count the bearings instead
     recs = D.load_records() + FE.records()

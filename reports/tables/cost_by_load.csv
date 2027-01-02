@@ -1,0 +1,7 @@
+level,condition,bearings,cost_pct
+alarm,1,5,65.14
+alarm,2,5,43.41
+alarm,3,5,37.3
+caution,1,5,77.63
+caution,2,5,45.58
+caution,3,5,16.29

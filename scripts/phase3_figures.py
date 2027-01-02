@@ -4,15 +4,15 @@ import pandas as pd
 from phase0_figures import BLUE, DARK, GRID, MUTED, ORANGE, OUT, SURFACE, plt
 
 AQUA = "#00a888" if DARK else "#00b894"
-SHOW = [("Boosting, shape only", ORANGE, "s", "Classifier on signal shape"), ("Boosting, lines + shape", AQUA, "D", "Classifier on fault lines and shape"),
-        ("Rule, strongest band", BLUE, "o", "Analyst's rule on fault lines")]
+SHOW = [("Boosting, shape only", ORANGE, "s", "Classifier on signal shape"), ("Logistic, lines", AQUA, "D", "Logistic regression on fault lines"),
+        ("Rule, strongest band", BLUE, "o", "Rule on fault lines")]
 PANELS = [("CWRU", 4, "CWRU: 4 classes, 30 bearings", ["CWRU: windows shuffled", "CWRU: new load or speed, same bearings", "CWRU: new bearings"],
            ["shuffled\nwindows", "new load,\nsame bearings", "new\nbearings"]),
           ("Paderborn", 3, "Paderborn: 3 classes, 28 bearings (17 in the last two)",
            ["Paderborn: windows shuffled", "Paderborn: new load or speed, same bearings", "Paderborn: new bearings", "Paderborn: machined to real damage", "CWRU to Paderborn, real damage"],
            ["shuffled\nwindows", "new setting,\nsame bearings", "new\nbearings", "machined to\nreal damage", "trained on\nCWRU"])]
 s = pd.read_csv("reports/tables/diagnosis.csv").set_index(["model", "experiment"])
-p = pd.read_csv("reports/tables/paper_intervals.csv").query("where == 'Table 10'")      # the corrected intervals (docs/intervals.md)
+p = pd.read_csv("reports/tables/paper_intervals.csv").query("where == 'Table S3'")      # the corrected intervals (docs/intervals.md)
 p[["experiment", "model"]] = p.what.str.split(" | ", regex=False, expand=True).to_numpy()
 p = p.set_index(["model", "experiment"])
 s[["lo", "hi"]] = p[["lo", "hi"]].reindex(s.index)

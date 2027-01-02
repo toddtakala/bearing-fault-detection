@@ -12,7 +12,7 @@ s["limit"] = s.version.str.extract(r"x([\d.]+)").astype(float)
 fig, ax = plt.subplots(figsize=(8.5, 4.6))
 ax.axhline(100, color=MUTED, lw=1)
 ax.text(3.0, 103, "running every bearing to failure", ha="right", va="bottom", fontsize=8, color=MUTED)
-for x, label in ((PUBLISHED, "published limit:\na 29% rise"), (CHOSEN, "chosen by cost on\nother bearings: 75%")):
+for x, label in ((PUBLISHED, "set in advance:\na 29% rise"), (CHOSEN, "chosen by cost on\nother bearings: 75%")):
     ax.axvline(x, color=MUTED, lw=1, ls=":")
     ax.text(x + 0.02, 196, label, ha="left", va="top", fontsize=8, color=INK)
 for rig, color, mark, name in (("FEMTO", AQUA, "D", "FEMTO, 17 failures"), ("XJTU-SY", BLUE, "o", "XJTU-SY, 15 failures"), ("IMS", ORANGE, "s", "IMS, 4 failures")):

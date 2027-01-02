@@ -25,7 +25,7 @@ Code: `src/bvib/detect.py`, `scripts/detect_faults.py`, `scripts/detect_sensitiv
 | Defect line, 2–6 kHz | 13 of 15 | 1.6 h | 36% | 1.6 | 2% | 4 of 4 | 25 h | 0.07 |
 | Defect line, strongest band | 13 of 15 | 1.4 h | 36% | 1.9 | 14% | 3 of 4 | 25 h | 0.07 |
 | Kurtosis | 10 of 15 | 0.6 h | 7% | 0.8 | 2% | 4 of 4 | 37 h | 0.63 |
-| ISO-style, 4.5 mm/s | – | – | – | – | **65%** | 0 of 4 | – | 0 |
+| ISO-style, 4.5 mm/s | 14 of 15 | 1.4 h | 40% | 1.4 | **65%** | 0 of 4 | – | 0 |
 | ISO-style, 1.8 mm/s | – | – | – | – | **99.7%** | 1 of 4 (last minutes) | – | 0 |
 
 Share of life and hours are medians over all failures, with a miss counted as zero. IMS hours are calendar time. Test 1 stood still, or wasn't recorded, for 486 of its 828 hours. Counting
@@ -36,12 +36,13 @@ each gap as one 10-minute step cuts RMS warning on bearing 1-3 from 27 to 10 h a
 
 ## What it says
 
-- **Overall vibration, trended against the bearing's own start, is hard to beat.** No detector gave more warning than RMS beyond the
+- **Overall vibration, trended against the bearing's own start, did as well as anything tried.** This does not rank the methods: the T² chart and the isolation forest each had one untuned setting, and no limit chosen by cost. No detector gave more warning than RMS beyond the
   noise. The T² chart is level (−0.6 points of life, 90% interval −2.6 to +1.1). The defect line is a little later (−3.9, −6.8 to −1.0).
 - **This doesn't contradict Phase 1.** RMS failed there at comparing *different* bearings. Here each bearing is its own reference, which
   removes what made RMS useless across bearings.
 - **The limits carried over to another rig.** On IMS, with nothing retuned, RMS caught all four failures with 0.2 false alarms per 1,000
   recordings, or about one per 5,000.
+- **A catch means little without the healthy time in alarm.** An alarm that is always on catches every failure. The 4.5 mm/s limit "caught" 14 of 15 while on for 65% of healthy time.
 - **Fixed severity limits failed in both directions.** One rig runs above them when healthy, and the other fails below them. The ISO classes are for
   whole machines, not small test rigs, so this argues for trending, not against the standard. The IMS files state no unit, so the
   velocity values assume g.
@@ -54,7 +55,11 @@ each gap as one 10-minute step cuts RMS warning on bearing 1-3 from 27 to 10 h a
 The target was missed on held-out XJTU-SY bearings: RMS gave 2.3 per 1,000, not 1. Twelve of its 15 false alarms are on one bearing, 3_2, whose vibration
 climbs slowly for half its life. Without it the rate is 0.6. Whether those are false or early depends on when damage is said to begin.
 
+The cause is partly the learning of the limit. Bearing 3_2 is also the one that holds the limit up: learned without it, the limit was ×1.20 and not ×1.29. At ×1.29 it would have given 3
+false alarms, and the rig 0.94 per 1,000.
+
 T² and the isolation forest have few separate false alarms, but some last for hours: they are in alarm for 21–30% of healthy time, against 4% for RMS.
+Most of that is on one bearing, 3_4. Without it the shares are 13% for T², 3.7% for the forest and 4.7% for RMS, and on IMS both were in alarm slightly less than RMS.
 
 ## Do the fixed choices matter?
 

@@ -7,7 +7,7 @@ Code: `src/bvib/decision.py`, `src/bvib/bayes.py`, `scripts/decide.py`, `scripts
 ## Rules, set before looking at results
 
 - **Costs are relative.** A planned change costs 1 and a failure costs *r*, from 1.5 to 100. An inspection round costs 0.01. Results are cost per running hour, as a share of
-  running every bearing to failure. The price of sensors is not included.
+  running every bearing to failure. The cost of monitoring is not included. A failure cost of 10 is an illustration, not an estimate, and a change made at 15 minutes' notice is priced as a planned one ([corrections.md](corrections.md) has what follows from that).
 - **Every alarm means a change,** right or wrong. A false alarm costs a planned change and throws away the bearing's remaining life.
 - **Reaction time** is 15 minutes from alarm to change (0 and 60 are also tried). If the bearing fails first, it counts as a failure.
 - **Replay on the real records.** Misses and false alarms are the ones that happened, with alarm limits learned from the other bearings.
@@ -29,7 +29,7 @@ XJTU-SY, 15-minute reaction time, cost against run to failure (100%):
 ![Policy cost](../reports/figures/50_policy_cost.png)
 
 - **Acting on the alarm pays once a failure costs about twice a planned change.** At 10 times, it halves the cost.
-- **The two alarms cost about the same, but the confirmed one is the safer bet.** From a cost of 5 upward its 90% interval stays below 100%. The RMS alarm's reaches past
+- **The two alarms cost about the same.** From a cost of 5 upward the confirmed one's 90% interval stays below 100%, which does not show that it is the better alarm: with damage dated from the fault line its cost is 62% (31–123). The RMS alarm's reaches past
   100% until a failure costs 20 (and still does at 20 with the corrected intervals), because its false alarms on one long-lived bearing (3_2) throw away much of the running time.
 - **Changing at a fixed age didn't pay dependably.** Tuning one on 14 bearings can cost far more than doing nothing. Setting the age load by load was no more dependable
   ([Do these bearings wear out?](#do-these-bearings-wear-out)).
@@ -101,6 +101,7 @@ The Phase 2 setting and limits, unchanged, on the 12 IMS bearings:
 | RMS alarm | 199% | 133% | 80% | 40% | 8% |
 
 All four failures are prevented. The price is 7 or 8 changes of bearings that had not failed when their test ended, so it pays only once a failure costs about 3 to 4 times a planned change.
+All 7 of the confirmed alarm's came after a failing bearing on the same shaft had set off its own alarm, when a plant would have stopped the machine. So these costs are probably too high.
 
 ## How often to look
 

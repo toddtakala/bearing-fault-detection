@@ -1,0 +1,10 @@
+alarm,rig,false_alarms,healthy_n,hours,per_bearing_year,lower,upper
+impacts x1.3,FERRARA,17,9912,826,180.4,115,270.6
+impacts x1.3,IMS,14,30392,5065,24.23,14.65,37.88
+impacts x1.3,XJTU,48,6395,106.6,3948,3060,5021
+overall x1.29,FERRARA,15,9912,826,159.2,98.13,245.1
+overall x1.29,IMS,6,30392,5065,10.38,4.522,20.49
+overall x1.29,XJTU,15,6395,106.6,1234,760.5,1900
+overall x1.75,FERRARA,0,9912,826,0,0,31.79
+overall x1.75,IMS,0,30392,5065,0,0,5.184
+overall x1.75,XJTU,0,6395,106.6,0,0,246.4

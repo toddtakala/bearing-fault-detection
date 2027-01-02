@@ -45,7 +45,7 @@ Code: `src/bvib/windows.py`, `src/bvib/diagnose.py`, `scripts/extract_windows.py
 
 - **Across rigs, finding the fault is harder than naming it.** Trained on CWRU, the rule keeps all six healthy Paderborn bearings quiet but calls 7 of the 11
   damaged ones healthy, because the limit learned on CWRU is too high. When asked only "inner or outer?", it is right for 90% of windows. This is the case for
-  giving each machine its own healthy reference, as in Phase 2.
+  giving each machine its own healthy reference, as in Phase 2, for the rule at least. It did not help the classifiers (below).
 - **Small real outer race damage.** Even with training on the same rig, KA22 (small pit) is named right in at most 17% of windows by the rule and logistic regression, and KA15 and
   KA30 (indentations) in 14–60%. Phase 1 found their lines barely show.
 - **Ball faults.** The rule finds 3% of them on CWRU and logistic regression 60%, on 7 bearings. Neither has been tested on another rig, because Paderborn has none.

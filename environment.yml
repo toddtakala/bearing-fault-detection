@@ -1,5 +1,6 @@
 # conda env create -f environment.yml && conda activate bvib
 # Then run from the repository root with PYTHONPATH=src (or `pip install -e .`).
+# Versions in the environment used for the heavy runs, January 2027: python 3.12.16, numpy 2.5.5, scipy 1.18.1, pandas 3.1.2, scikit-learn 1.10.0.
 name: bvib
 channels:
   - conda-forge

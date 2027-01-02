@@ -1,0 +1,4 @@
+method,bearings,auc,lo,hi,held_in_simulation,mean_width
+percentile,14,0.813,0.7076,0.899,0.868,0.1843
+"t, log odds",14,0.813,0.6784,0.8996,0.922,0.218
+"bootstrap-t, log odds",14,0.813,0.7004,0.8999,0.898,0.2043
