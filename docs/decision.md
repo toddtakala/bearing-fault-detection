@@ -28,6 +28,8 @@ XJTU-SY, 15-minute reaction time, cost against run to failure (100%):
 
 ![Policy cost](../reports/figures/50_policy_cost.png)
 
+The bands in this figure are the corrected 90% intervals.
+
 - **Acting on the alarm pays once a failure costs about twice a planned change.** At 10 times, it halves the cost.
 - **The two alarms cost about the same.** From a cost of 5 upward the confirmed one's 90% interval stays below 100%, which does not show that it is the better alarm: with damage dated from the fault line its cost is 62% (31–123). The RMS alarm's reaches past
   100% until a failure costs 20 (and still does at 20 with the corrected intervals), because its false alarms on one long-lived bearing (3_2) throw away much of the running time.
@@ -133,6 +135,8 @@ A perfect check always knows whether damage has begun. An imperfect one finds 80
 | RMS and fault line, perfect check | 45% (25–70) | 13% (12–20) |
 
 ![Checks and alarm levels](../reports/figures/51_check_before_change.png)
+
+The bars are plain bootstrap intervals, which are too narrow for so few bearings.
 
 - **On IMS a check is clearly worth it.** A perfect one cuts changes from 12 (RMS) or 11 (both) to the 4 bearings that failed, and all four are still caught.
 - **On XJTU-SY an imperfect check saves nothing on average.** The damage it misses costs as much as the false alarms it stops. It does remove the risk of the RMS alarm costing more than running to failure.

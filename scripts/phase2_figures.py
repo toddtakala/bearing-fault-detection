@@ -1,6 +1,7 @@
 """Phase 2 figure: when each detector first alarmed, over each bearing's life. BVIB_THEME and BVIB_FIG_DIR as before."""
 import numpy as np
 import pandas as pd
+from scipy.stats import beta
 
 from phase0_figures import BLUE, DARK, GRID, MUTED, ORANGE, OUT, SURFACE, plt
 
@@ -51,9 +52,8 @@ r = a[(a.rig == "XJTU") & (a.detector == "RMS")]
 w = np.sort(np.where(r.recordings_left.fillna(0) >= 2, r.warning_h.fillna(0) * 60, 0))
 grid = np.geomspace(5, 1500, 400)
 share = np.array([(w >= m).mean() for m in grid])
-rng = np.random.default_rng(0)
-boot = np.array([(b[:, None] >= grid).mean(0) for b in w[rng.integers(0, 15, (3000, 15))]])
-lo, hi = np.percentile(boot, [5, 95], axis=0)
+n, k = len(w), share * len(w)                                      # 90% limits for a share of 15 bearings, at each warning by itself (Clopper and Pearson)
+lo, hi = np.nan_to_num(beta.ppf(0.05, k, n - k + 1)), np.nan_to_num(beta.ppf(0.95, k + 1, n - k), nan=1)
 q.fill_between(grid, 100 * lo, 100 * hi, color=BLUE, alpha=0.18, lw=0)
 q.plot(grid, 100 * share, color=BLUE, lw=2)
 q.set_xscale("log")

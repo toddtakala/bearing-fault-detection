@@ -1,17 +1,30 @@
 """Phase 5 figures: cost against the price of a failure, and against the time between inspections.
 Then what a check, or a second alarm level, does to the cost. BVIB_THEME and BVIB_FIG_DIR as before."""
+import numpy as np
 import pandas as pd
 
+from bvib import intervals as I
 from phase0_figures import BLUE, DARK, GRID, MUTED, ORANGE, OUT, SURFACE, plt
 
 AQUA = "#00a888" if DARK else "#00b894"
 p = pd.read_csv("reports/tables/policy_cost.csv").query("lead_min == 15")
+each = pd.read_csv("reports/tables/alarm_variants_by_bearing.csv").query("detector == 'Median of 5 (Phase 2)' and rig == 'XJTU'")
+
+
+def band(level, ratios):
+    """90% interval of the cost at each price of a failure, by the method docs/intervals.md chose, as shares of running to failure."""
+    g, w = each[each.level == level], I.weights(15, 20000)
+    return np.array([np.array(I.cost_interval(np.stack([g.changes + r * g.failures, g.hours_run, np.ones(len(g)), g.life_h], -1), "misses", w, price=r)) / r for r in ratios]).T
+
+
 fig, (a, b) = plt.subplots(1, 2, figsize=(8.5, 5.6), sharey=True)
-for name, color, mark, label in (("Change at a fixed age", AQUA, "D", "Change at a fixed age"), ("RMS alarm, Phase 2 setting", BLUE, "o", "RMS alarm"),
+for name, color, mark, label in (("Change at a fixed age", AQUA, "D", "Change at one age for all loads"), ("RMS alarm, Phase 2 setting", BLUE, "o", "RMS alarm"),
                                  ("Confirmed alarm, Phase 2 setting", ORANGE, "s", "RMS and fault line")):
     g = p[p.policy == name].sort_values("ratio")
     if name != "Change at a fixed age":
-        a.fill_between(g.ratio, 100 * g.lo, 100 * g.hi, color=color, alpha=0.13, lw=0)
+        lo, hi = band("caution" if name.startswith("RMS") else "alarm", g.ratio)
+        a.fill_between(g.ratio, 100 * lo, 100 * hi, color=color, alpha=0.13, lw=0)
+        print(name, {float(r): (round(100 * x), round(100 * y)) for r, x, y in zip(g.ratio, lo, hi)})
     a.plot(g.ratio, 100 * g.cost_vs_failure, color=color, lw=1.8, marker=mark, ms=5.5, mec=SURFACE, mew=0.8, label=label)
 a.set_xscale("log")
 a.set_xticks([1.5, 3, 5, 10, 20, 50, 100], ["1.5", "3", "5", "10", "20", "50", "100"])
@@ -59,6 +72,6 @@ for ax, rig, title in zip(axes, ("XJTU", "IMS"), ("XJTU-SY, 15 bearings", "IMS, 
     ax.grid(axis="x", color=GRID, lw=0.6)
     ax.set_axisbelow(True)
     ax.tick_params(length=0)
-    ax.set_xlabel("cost, run to failure = 100% (bars: 90% interval)", fontsize=8.5)
+    ax.set_xlabel("cost, run to failure = 100% (bars: plain bootstrap)", fontsize=8.5)
 fig.tight_layout()
 fig.savefig(OUT / "51_check_before_change.png", dpi=150)
