@@ -58,6 +58,10 @@ The growth curves had been looked at first, so the choice of models is informed 
 Every forecast is shown, on linear axes scaled to the true time from alarm to failure. **They are poor point forecasts.** The median is typically off by a factor of 2.2 on XJTU-SY and 3.9 on IMS, swings widely in the
 first third, and leaves the chart on several bearings. An earlier version showed four bearings on a log axis, which made the misses look smaller than they are. The model wasn't changed in response, because these bearings are its test set.
 
+The linear axis cuts off every forecast above three times the true time, so this version shows the same forecasts on a log axis. Each grid line is a tenfold difference, so read the misses from the scale and not from the gap.
+
+![Forecasts on a log scale](../reports/figures/40_life_forecasts_log.png)
+
 - **Vibration helps, later rather than sooner.** The Bayesian model beats the baseline by 0.19 (90% interval 0.09–0.30). The gain is in the second half of the
   time after the alarm, where its median is typically off by a factor of 2.2 against 7.9. In the first half, no model's median beats the baseline's (2.5).
 - **Only the Bayesian model's interval is close to honest.** The others claim 90% and deliver 59–82%.
